@@ -210,11 +210,11 @@ La solution doit être capable, après calcul de la quantité requise pour une r
 
   **Exigences :**
 
-  * **-EF-08.1 :** La solution doit connaitre les prix de chaque ingrédient.
-  * **-EF-08.2 :** La solution doit connaitre les quantités de sachet d’ingrédient à acheter.
-  * **-EF-08.3 :** La solution doit calculer le prix total de la recette une fois choisie.
-  * **-EF-08.4 :** La solution doit soustraire le prix de la recette au reste du budget.
-  * **-EF-08.5 :** Calcul du maximum de dépense journalière en fonction du budget restant. *(Note: identifié sous -EF-08.4 sur l'image)*
+  * **EF-08.1 :** La solution doit connaitre les prix de chaque ingrédient.
+  * **EF-08.2 :** La solution doit connaitre les quantités de sachet d’ingrédient à acheter.
+  * **EF-08.3 :** La solution doit calculer le prix total de la recette une fois choisie.
+  * **EF-08.4 :** La solution doit soustraire le prix de la recette au reste du budget.
+  * **EF-08.5 :** Calcul du maximum de dépense journalière en fonction du budget restant. *(Note: identifié sous -EF-08.4 sur l'image)*
 
   **Données impliquées :** **D-06**.
 
@@ -231,9 +231,9 @@ La solution doit être capable, après calcul de la quantité requise pour une r
 
   **Exigences :**
 
-  * **-EF-09.1 :** La solution doit permettre la modification de la liste d’aliments.
-  * **-EF-09.2 :** Les ingrédients doivent être disponibles pour les recettes une fois créés.
-  * **-EF-09.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
+  * **EF-09.1 :** La solution doit permettre la modification de la liste d’aliments.
+  * **EF-09.2 :** Les ingrédients doivent être disponibles pour les recettes une fois créés.
+  * **EF-09.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
 
   **Données impliquées :** **D-06, D-04**.
 
