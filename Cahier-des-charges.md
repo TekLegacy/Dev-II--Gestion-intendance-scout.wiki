@@ -306,14 +306,15 @@ Madame Delhaye, lors de son camp, disposera de peu de connexion Internet ; la so
 
 ## 5. Enveloppe budgétaire : 
 
-Le budget global alloué pour le développement de ce projet est estimé à **150 €**. 
+Le budget global alloué pour le développement de ce projet est estimé à **150 €**.
+
 Nous estimons 3 mois de travail. 
 
 ## 6. Planification et livrables : 
 
-* **L-01 :** Le cahier des charges sera rendu le 19/10/2026 à 08h30
-* **L-02 :** La démo MVP sur GitHub sera rendu le 09/11
-* **L-03 :** La mise en production de la solution de Mme Delhaye sera déployée pour le 07/12
+* **L-01 :** Le cahier des charges sera rendu le **19/10/2026** à 08h30
+* **L-02 :** La démo MVP sur GitHub sera rendu le **09/11**
+* **L-03 :** La mise en production de la solution de Mme Delhaye sera déployée pour le **07/12**
 
 Les dates indiquées ci-dessus sont à titre indicatif elles seront probablement ajustées au fur et à mesure du dialogue avec Mme Delhaye. 
 
