@@ -3,7 +3,7 @@
 ## Informations sur le document : 
 
 * **Titre :** Cahier des charges – Intendance Scoute Célestine Delhaye 
-* **Auteurs :** Fonteyn Antonin, Jebbour El Mahfouf Hatim, Meeus Nathan, Vanlippelvelde Louis 
+* **Auteurs :** **Fonteyn** Antonin, **Jebbour El Mahfouf** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
 * **Validation par le client :** En attente de réponse à la suite de la prise de contact avec Mme Delhaye
 
 | Version | Date | Modification |
@@ -82,6 +82,7 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 
 * **D-01 :** Allergies/Régime alimentaire : 2 végétariens, 1 sans-gluten et 1 allergie aux fruits à coque
 * **D-02 :** Les portions se font en fonction de l'âge des scouts :
+  
   * Les enfants de 12 - 13 ans : 0.8 d'une portion d'adulte
   * Les enfants de 14 – 16 ans : 1.1 d'une portion d'adulte
   * Les adultes : 1.0 portion
