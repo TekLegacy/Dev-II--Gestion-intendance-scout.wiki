@@ -214,7 +214,7 @@ La solution doit être capable, après calcul de la quantité requise pour une r
   * **EF-08.2 :** La solution doit connaitre les quantités de sachet d’ingrédient à acheter.
   * **EF-08.3 :** La solution doit calculer le prix total de la recette une fois choisie.
   * **EF-08.4 :** La solution doit soustraire le prix de la recette au reste du budget.
-  * **EF-08.5 :** Calcul du maximum de dépense journalière en fonction du budget restant. *(Note: identifié sous -EF-08.4 sur l'image)*
+  * **EF-08.5 :** Calcul du maximum de dépense journalière en fonction du budget restant.
 
   **Données impliquées :** **D-06**.
 
