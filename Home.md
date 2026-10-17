@@ -2,4 +2,4 @@ Ce wiki reprendra toute la documentation du projet Gestion-intendance-scout de M
 
 Il contient :
 
-Le [cahier des charges](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Cahier-des-charges) du projet
+* Le [cahier des charges](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Cahier-des-charges) du projet
