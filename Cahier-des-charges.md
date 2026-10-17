@@ -73,8 +73,40 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 * **RM-07 :** Les ressources en eau se font via une source qui est proche du camp.
 * **RM_08 :** Les courses concernant les aliments frais se font généralement tous les deux jours.
 
+## 2.5 Donnée :
 
-<!-- point de repère pour Nathan : Nathan quand t'as fini d'ajouter ta partie au-dessus de moi  enlève ce commentaire -->
+* **D-01 :** Allergies/Régime alimentaire : 2 végétariens, 1 sans-gluten et 1 allergie aux fruits à coque
+* **D-02 :** Les portions se font en fonction de l'âge des scouts :
+  * Les enfants de 12 - 13 ans : 0.8 d'une portion d'adulte
+  * Les enfants de 14 – 16 ans : 1.1 d'une portion d'adulte
+  * Les adultes : 1.0 portion
+* **D-03 :** Une quarantaine de recettes préexistantes (QO-01)
+* **D-04 :** Liste des aliments frais et secs (QO - 02)
+* **D-05 :** 3 différentes boissons achetées : sirop, lait et chocolat en poudre
+* **D-06 :** Un aliment est caractérisé par un nom, un prix, une taille de sachet (QO-03)
+* **D-07 :** La durée du camp est de 12 jours
+
+# 3. Exigences
+
+## 3.1 Exigences fonctionnelles :
+
+### 3.1.1 Vue d'ensemble :
+
+| ID | Fonctionnalité | Acteurs | Priorité |
+| --- | --- | --- | --- |
+| F-01 | Liste et choix des différentes recettes | Mme Delhaye | Indispensable |
+| F-02 | Calcul du budget en fonction du nombre de personnes | Mme Delhaye | Indispensable |
+| F-03 | Calcul du nombre de portions afin d'acheter les quantités exactes | Mme Delhaye | Indispensable |
+| F-04 | Alerte sur la présence d'aliment frais | Mme Delhaye | Indispensable |
+| F-05 | Création et modification de recette | Mme Delhaye | Optionnel |
+| F-06 | Modification du prix d'un aliment | Mme Delhaye | Optionnel |
+| F-07 | Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entiers) | Mme Delhaye | Optionnel |
+| F-08 | Déduction du coût de la recette sur le budget restant | Mme Delhaye | Indispensable |
+| F-09 | Ajout/suppression de nouveaux ingrédients | Mme Delhaye | Indispensable |
+
+Le minimum viable du produit sera une interface fonctionnelle qui permettra de choisir une recette parmi la liste entière de celles-ci. Il sera également possible de choisir le nombre de personnes pour une recette et de calculer le coût total qu'il faudra payer pour préparer ce même plat.
+
+
 
 ### F-02 : Calcul du budget en fonction du nombre de personne : (Hatim)
 
@@ -130,3 +162,39 @@ La solution doit analyser la recette sélectionnée par Mme Delhaye et avertir e
 **Critère de validation :**  
 La fonctionnalité sera validée si l’application est capable d’identifier les aliments frais dans la liste d’ingrédients de la recette choisie. Et ensuite avertir l’utilisateur que la recette contient des aliments frais.
 
+
+* ### **F-08 : Déduction du cout de la recette sur le budget restant** : 
+
+  * **Acteur :** M. Delhaye  
+  * **Priorité :** Optionnel  
+
+  La solution doit être capable de calculer le prix total d’une recette et de soustraire ce coût du budget restant une fois la recette validée.
+
+  **Exigences :**
+
+  * **-EF-08.1 :** La solution doit connaitre les prix de chaque ingrédient.
+  * **-EF-08.2 :** La solution doit connaitre les quantités de sachet d’ingrédient à acheter.
+  * **-EF-08.3 :** La solution doit calculer le prix total de la recette une fois choisie.
+  * **-EF-08.4 :** La solution doit soustraire le prix de la recette au reste du budget.
+  * **-EF-08.5 :** Calcul du maximum de dépense journalière en fonction du budget restant. *(Note: identifié sous -EF-08.4 sur l'image)*
+
+  **Données impliquées :** D-06.
+
+  La fonctionnalité sera validée quand la solution sera capable de donner le prix total que coûtera une recette et par conséquent de mettre à jour le budget restant en fonction de ce même prix. Le reste des dépenses journalières devra également être mis à jour en corrélation avec le budget.
+
+---
+
+* ### **F-09 : Ajout/surpression de nouveaux ingrédients** : 
+
+  * **Acteur :** M. Delhaye  
+  * **Priorité :** Optionnel  
+
+  La solution doit être capable d’ajouter ou de supprimer un ingrédient dans la liste d’aliments si l’utilisateur le souhaite.
+
+  **Exigences :**
+
+  * **-EF-09.1 :** La solution doit permettre la modification de la liste d’aliments.
+  * **-EF-09.2 :** Les ingrédients doivent être disponibles pour les recettes une fois créés.
+  * **-EF-09.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
+
+  **Données impliquées :** D-06, D-04.
