@@ -54,16 +54,16 @@ Le risque en cas de non-réalisation du projet est que Madame Delhaye continue �
 
 ## 2. Description générale
 
-### 2.1 : Vue d’ensemble du produit
+**2.1 : Vue d’ensemble du produit**
 Ce produit est créé afin de remplacer le cahier à spirale et un fichier Excel appartenant à Mme Delhaye. L’interface proposée permettra de superviser le budget nourriture ainsi que la gestion des courses à faire pour éviter le gaspillage.
 
-### 2.2 : Profils utilisateur
+**2.2 : Profils utilisateur**
 Le produit est destiné seulement à Madame Delhaye, qui est plutôt à l’aise avec les applications qui ont une interface simple d’utilisation et intuitive, contrairement à un programme complexe ou spécialisé.
 
-### 2.3 Périmètre
+**2.3 Périmètre**
 La solution développée permettra une gestion du budget nourriture. L’application permettra également de calculer la quantité de nourriture ainsi que le choix des recettes pour les scouts. Une attention sera également portée aux scouts ayant des allergies. Elle permettra également de savoir si une recette contient des aliments frais. La gestion des stocks sera gérée par la cliente directement de son côté
 
-### 2.4 Règles métier
+**2.4 Règles métier**
 * **RM-01 :** Un aliment frais (viande, lait, légumes, pain, …) doit être conservé au maximum deux jours.
 * **RM-02 :** Le budget est de 6,50 euros par jour et par personnes chaque année.
 * **RM-03 :** Chaque enfant ou adulte reçois une portion précise en fonction de l’âge.
@@ -73,7 +73,7 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 * **RM-07 :** Les ressources en eau se font via une source qui est proche du camp.
 * **RM_08 :** Les courses concernant les aliments frais se font généralement tous les deux jours.
 
-## 2.5 Donnée :
+**2.5 Donnée :**
 
 * **D-01 :** Allergies/Régime alimentaire : 2 végétariens, 1 sans-gluten et 1 allergie aux fruits à coque
 * **D-02 :** Les portions se font en fonction de l'âge des scouts :
@@ -86,9 +86,9 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 * **D-06 :** Un aliment est caractérisé par un nom, un prix, une taille de sachet (QO-03)
 * **D-07 :** La durée du camp est de 12 jours
 
-# 3. Exigences
-
-## 3.1 Exigences fonctionnelles :
+## 3. Exigences
+ 
+**3.1 Exigences fonctionnelles :**
 
 ### 3.1.1 Vue d'ensemble :
 
@@ -196,7 +196,7 @@ La solution doit être capable, après calcul de la quantité requise pour une r
 
 ---
 
-* ### **F-08 : Déduction du cout de la recette sur le budget restant** : (Nathan)
+### F-08 : Déduction du cout de la recette sur le budget restant : (Nathan)
 
   * **Acteur :** M. Delhaye  
   * **Priorité :** Optionnel  
@@ -211,13 +211,13 @@ La solution doit être capable, après calcul de la quantité requise pour une r
   * **-EF-08.4 :** La solution doit soustraire le prix de la recette au reste du budget.
   * **-EF-08.5 :** Calcul du maximum de dépense journalière en fonction du budget restant. *(Note: identifié sous -EF-08.4 sur l'image)*
 
-  **Données impliquées :** D-06.
+  **Données impliquées :** **D-06**.
 
   La fonctionnalité sera validée quand la solution sera capable de donner le prix total que coûtera une recette et par conséquent de mettre à jour le budget restant en fonction de ce même prix. Le reste des dépenses journalières devra également être mis à jour en corrélation avec le budget.
 
 ---
 
-* ### **F-09 : Ajout/surpression de nouveaux ingrédients** : (Nathan)
+### F-09 : Ajout/surpression de nouveaux ingrédients : (Nathan)
 
   * **Acteur :** M. Delhaye  
   * **Priorité :** Optionnel  
@@ -230,26 +230,26 @@ La solution doit être capable, après calcul de la quantité requise pour une r
   * **-EF-09.2 :** Les ingrédients doivent être disponibles pour les recettes une fois créés.
   * **-EF-09.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
 
-  **Données impliquées :** D-06, D-04.
+  **Données impliquées :** **D-06, D-04**.
 
 ---
 
-## 3.2 Exigences non fonctionnelles :
+**3.2 Exigences non fonctionnelles :**
 
 * **ENF-01 :** L’application doit fonctionner sur l’ordinateur portable de Madame Delhaye.
 * **ENF-02 :** L’application doit retenir le budget nourriture restant au fur et à mesure des dépenses du camp.
 * **ENF-03 :** L’application doit proposer une interface simple d’utilisation et intuitive 
 
-# 4. Contraintes : 
+## 4. Contraintes : 
 
 Madame Delhaye, lors de son camp, disposera de peu de connexion Internet ; la solution développée doit pouvoir fonctionner en mode hors ligne.
 
-# 5. Enveloppe budgétaire : 
+## 5. Enveloppe budgétaire : 
 
 Le budget global alloué pour le développement de ce projet est estimé à 150 €. 
 Nous estimons 3 mois de travail. 
 
-# 6. Planification et livrables : 
+## 6. Planification et livrables : 
 
 * **L-01 :** Le cahier des charges sera rendu le 19/10/2026 à 08h30
 * **L-02 :** La démo MVP sur GitHub sera rendu le 09/11
@@ -257,7 +257,7 @@ Nous estimons 3 mois de travail.
 
 Les dates indiquées ci-dessus sont à titre indicatif elles seront probablement ajustées au fur et à mesure du dialogue avec Mme Delhaye. 
 
-# 7. Question Ouverte : 
+## 7. Question Ouverte : 
 
 | ID | Question | À poser à | Éléments impactés | Statut |
 | QO-01 | Quelles sont les principales recettes provenant de votre cahier à intégrer au programme afin de pouvoir les choisir comme menu ? | Mme Delhaye | D-03 | Ouverte |
@@ -266,11 +266,11 @@ Les dates indiquées ci-dessus sont à titre indicatif elles seront probablement
 | QO-04 | Si une recette a été sélectionnée par inadvertance, que se passe-t-il? | Mme Delhaye | D-03 | Ouverte |
 | QO-05 | Si un ingrédient est supprimé et qu’il est présent dans une recette, que se passe-t-il ? | Mme Delhaye | D-06 | Ouverte |
 
-# 8. Maintenance : 
+## 8. Maintenance : 
 
 Madame Delhaye nous annonce ne pas avoir spécialement besoin de maintenance prévue pour toute l’année sur le système, car elle ne l’utilisera que pendant ses périodes de camp. Cependant, elle voudrait pouvoir nous joindre par téléphone pour que l’on puisse dépanner en cas de problèmes sur l’application.
 
-# 9. Glossaire : 
+## 9. Glossaire : 
 
 * MVP : Minimum Viable Product ; première itération du projet.
 * Système et application : Dans ce cahier des charges l’utilisation des mots « système » et « application » correspond à la solution crées.
