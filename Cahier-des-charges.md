@@ -202,7 +202,7 @@ La fonctionnalité sera validée si l’application est capable d’identifier l
 
 ### F-05 : Création et modification de recette : (Antonin) 
 
-* **Acteur :** M.Delhaye
+* **Acteur :** Mme Delhaye
 * **Priorité :** Optionnel
 
 **Description :**
@@ -218,7 +218,7 @@ L’application doit permettre à Madame Delhaye de créer une nouvelle recette 
 
 ### F-06 : Modification du prix d'un aliment : (Louis)
 
-* **Acteur :** M.Delhaye
+* **Acteur :** Mme Delhaye
 * **Priorité :** Optionnel
 
 **Description :**  
@@ -236,7 +236,7 @@ L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix a
 
 ### F-07 : Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entier) : (Louis)
 
-* **Acteur :** M.Delhaye
+* **Acteur :** Mme Delhaye
 * **Priorité :** Optionnel
 
 **Description :**  
@@ -254,7 +254,7 @@ La solution doit être capable, après calcul de la quantité requise pour une r
 
 ### F-08 : Déduction du cout de la recette sur le budget restant : (Nathan)
 
-  * **Acteur :** M. Delhaye  
+  * **Acteur :** Mme Delhaye  
   * **Priorité :** Optionnel  
 
 **Description :**
@@ -278,7 +278,7 @@ La fonctionnalité sera validée quand la solution sera capable de donner le pri
 
 ### F-09 : Ajout/surpression de nouveaux ingrédients : (Nathan)
 
-  * **Acteur :** M. Delhaye  
+  * **Acteur :** Mme Delhaye  
   * **Priorité :** Optionnel  
 
 **Description :**
@@ -292,7 +292,6 @@ La solution doit être capable d’ajouter ou de supprimer un ingrédient dans l
 
   **Données impliquées :** **D-06, D-04**.
 
----
 
 **3.2 Exigences non fonctionnelles :**
 
