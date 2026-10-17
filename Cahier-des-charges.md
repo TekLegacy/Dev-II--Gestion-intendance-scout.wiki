@@ -128,6 +128,7 @@ Madame Delhaye voudrait parcourir la liste des recettes disponibles afin de pouv
 
 **Données impliquées :** **D-01 , D-04**.
 
+**Critère de validation :**  
 
 La fonctionnalité sera validée dès que l’ensemble des recettes s’affichera sous forme de liste. Ainsi que la possibilité de choisir l’une d’entre elles pour le menu. Et ensuite avoir un détail de celle-ci afin de voir les aliments qui la composent. 
 
@@ -142,6 +143,7 @@ La fonctionnalité sera validée dès que l’ensemble des recettes s’afficher
 La solution devra calculer automatiquement le budget alloué à la troupe pour l’intendance afin d’avoir le montant exact de celui-ci. Le calcul est fait en fonction de la durée du camp et du nombre de personnes s’y trouvant **(RM-02)**.
 
 **Exigences :**
+
 * **EF-02.1 :** L’application doit utiliser un montant de référence du budget par jour et par personne défini dans **(RM-02)**.
 * **EF-02.2 :** L’application doit tenir compte du nombre de personnes présente au camp.
 * **EF-02.3 :** L’application doit multiplier le nombre de personnes par le budget journalier **(RM-02)** et la durée du camp pour pouvoir calculer automatiquement le budget global.
@@ -149,6 +151,7 @@ La solution devra calculer automatiquement le budget alloué à la troupe pour l
 **Données impliquées :** **D-07**.
 
 **Critère de validation :**  
+
 La fonctionnalité sera validée si l’application calcule instantanément le budget total du camp lors de l’insertion du nombre de participants et du nombre de jours que dure le camp. Tout cela en appliquant le tarif journalier par personne **(RM-02)**.
 
 ---
@@ -161,13 +164,15 @@ La fonctionnalité sera validée si l’application calcule instantanément le b
 La solution doit permettre de calculer automatiquement le nombre total de portions à distribuer pour un repas en tenant compte du nombre de personnes. Ce nombre de portions permettra de calculer les quantités exactes pour les courses.
 
 **Exigences :**
+
 * **EF-03.1 :** L’application doit identifier le nombre de personne mais aussi les tranches d’âge des différents enfants.
 * **EF-03.2 :** L’application doit distribuer le bon nombre de portions en fonction de l’âge des personnes **(EF-03.1)**.
 * **EF-03.3 :** L’application doit additionner l’ensemble de ces différentes tailles de portions afin d’afficher à Mme Delhaye le nombre total de portions. Pour ensuite calculer les quantités d’ingrédient à acheter.
 
 **Données impliquées :** **D-02**.
 
-**Critère de validation :**  
+**Critère de validation :** 
+ 
 La fonctionnalité sera validée si l’application calcule le bon nombre de portions en fonction de la tranche d’âge. Et ensuite en donnant exactement les quantités d’ingrédients à acheter. L’application doit prendre en compte un arrondissement vers l’unité supérieure.
 
 ---
@@ -180,13 +185,30 @@ La fonctionnalité sera validée si l’application calcule le bon nombre de por
 La solution doit analyser la recette sélectionnée par Mme Delhaye et avertir explicitement si celle-ci contient des produits frais afin d’aider Mme Delhaye à anticiper leur achat et la conservation de courte durée de l’aliment **(RM-01)**.
 
 **Exigences :**
+
 * **EF-04.1 :** L’application doit identifier et lister les ingrédients de la recette sélectionnée qui sont défini comme aliment frais **(RM-01)**.
 * **EF-04.2 :** L’application doit afficher une alerte visuelle à Mme Delhaye si la recette comporte au moins un aliment frais afin de planifier ses courses.
 
 **Données impliquées :** **D-04**.
 
 **Critère de validation :**  
+
 La fonctionnalité sera validée si l’application est capable d’identifier les aliments frais dans la liste d’ingrédients de la recette choisie. Et ensuite avertir l’utilisateur que la recette contient des aliments frais.
+
+---
+
+### F-05 : Création et modification de recette : (Antonin) 
+
+* **Acteur :** M.Delhaye
+* **Priorité :** Optionnel
+
+L’application doit permettre à Madame Delhaye de créer une nouvelle recette qu’elle désire faire ou de pouvoir en modifier une déjà existante. 
+
+**Exigences :**
+
+* **EF-05.1 :** L’application doit pouvoir insérer une nouvelle recette dans la liste. 
+* **EF-05.1 :** Lors d’une création de recette, l’utilisateur doit pouvoir y insérer les ingrédients nécessaires pour la confection de celle-ci  
+* **EF-05.3 :** L’application doit pouvoir donner la possibilité d’altérer une recette en cas d’ajout/suppression d’un ingrédient. **(F-09)**
 
 ---
 
@@ -197,7 +219,8 @@ La fonctionnalité sera validée si l’application est capable d’identifier l
   
 L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix actuel d’un aliment en particulier ce qui aurait comme conséquence de mettre à jour toute les recettes contenant ce même aliment.
 
-**Exigences :**
+**Exigences :** 
+
 * **EF-06.1 :** L’application doit permettre de voir une liste de tous les aliments déjà existants.
 * **EF-06.2 :** L’application doit laisser la possibilité de pouvoir modifier les prix liés aux aliments.
 * **EF-06.3 :** L’application doit posséder un lien entre ses aliments et ses recettes.
@@ -214,6 +237,7 @@ L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix a
 La solution doit être capable, après calcul de la quantité requise pour une recette, de donner le nombre de sachets qu’il faudra acheter pour avoir assez de nourriture. (Ex. : 3 sachets de 500 g de pâtes). **(RM-04)**
 
 **Exigences :**
+
 * **EF-07.1 :** La solution doit connaitre au préalable la taille des sachets de chaque aliment disponible en magasin.
 * **EF-07.2 :** La solution doit arrondir vers le haut la quantité calculée pour connaitre le nombre de sachets d’aliments requis.
 * **EF-07.3 :** La solution doit prévenir Mme Delhaye de la valeur du surplus généré par cet arrondi pour chaque aliment.
@@ -239,7 +263,9 @@ La solution doit être capable, après calcul de la quantité requise pour une r
 
   **Données impliquées :** **D-06**.
 
-  La fonctionnalité sera validée quand la solution sera capable de donner le prix total que coûtera une recette et par conséquent de mettre à jour le budget restant en fonction de ce même prix. Le reste des dépenses journalières devra également être mis à jour en corrélation avec le budget.
+**Critère de validation :**  
+
+La fonctionnalité sera validée quand la solution sera capable de donner le prix total que coûtera une recette et par conséquent de mettre à jour le budget restant en fonction de ce même prix. Le reste des dépenses journalières devra également être mis à jour en corrélation avec le budget.
 
 ---
 
