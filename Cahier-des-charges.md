@@ -111,7 +111,27 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 
 Le minimum viable du produit sera une interface fonctionnelle qui permettra de choisir une recette parmi la liste entière de celles-ci. Il sera également possible de choisir le nombre de personnes pour une recette et de calculer le coût total qu'il faudra payer pour préparer ce même plat.
 
+---
 
+ ### F-01 : Liste et choix des différentes recettes : (Antonin)
+
+* **Acteur :** Mme Delhaye  
+* **Priorité :** Indispensable
+
+Madame Delhaye voudrait parcourir la liste des recettes disponibles afin de pouvoir sélectionner celles qu’elle souhaiterait préparer pour la troupe de scouts. 
+
+**Exigences :**
+
+* **EF-01.1:** L’application doit afficher la liste des recettes sous forme de liste. 
+* **EF-01.2:** L’utilisateur doit pouvoir consulter la liste des ingrédients que contient cette recette. 
+* **EF-01.3:** L’application doit permettre de pouvoir sélectionner la recette voulue 
+
+**Données impliquées :** **D-01 , D-04**.
+
+
+La fonctionnalité sera validée dès que l’ensemble des recettes s’affichera sous forme de liste. Ainsi que la possibilité de choisir l’une d’entre elles pour le menu. Et ensuite avoir un détail de celle-ci afin de voir les aliments qui la composent. 
+
+---
 
 ### F-02 : Calcul du budget en fonction du nombre de personne : (Hatim)
 
