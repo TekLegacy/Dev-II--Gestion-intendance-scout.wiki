@@ -99,15 +99,15 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 
 | ID | Fonctionnalité | Acteurs | Priorité |
 | --- | --- | --- | --- |
-| F-01 | Liste et choix des différentes recettes | Mme Delhaye | Indispensable |
-| F-02 | Calcul du budget en fonction du nombre de personnes | Mme Delhaye | Indispensable |
-| F-03 | Calcul du nombre de portions afin d'acheter les quantités exactes | Mme Delhaye | Indispensable |
-| F-04 | Alerte sur la présence d'aliment frais | Mme Delhaye | Indispensable |
-| F-05 | Création et modification de recette | Mme Delhaye | Optionnel |
-| F-06 | Modification du prix d'un aliment | Mme Delhaye | Optionnel |
-| F-07 | Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entiers) | Mme Delhaye | Optionnel |
-| F-08 | Déduction du coût de la recette sur le budget restant | Mme Delhaye | Indispensable |
-| F-09 | Ajout/suppression de nouveaux ingrédients | Mme Delhaye | Indispensable |
+| F-01  | Liste et choix des différentes recettes | Mme Delhaye | Indispensable |
+| F-02  | Calcul du budget en fonction du nombre de personnes | Mme Delhaye | Indispensable |
+| F-03  | Calcul du nombre de portions afin d'acheter les quantités exactes | Mme Delhaye | Indispensable |
+| F-04  | Alerte sur la présence d'aliment frais | Mme Delhaye | Indispensable |
+| F-05  | Création et modification de recette | Mme Delhaye | Optionnel |
+| F-06  | Modification du prix d'un aliment | Mme Delhaye | Optionnel |
+| F-07  | Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entiers) | Mme Delhaye | Optionnel |
+| F-08  | Déduction du coût de la recette sur le budget restant | Mme Delhaye | Indispensable |
+| F-09  | Ajout/suppression de nouveaux ingrédients | Mme Delhaye | Indispensable |
 
 Le minimum viable du produit sera une interface fonctionnelle qui permettra de choisir une recette parmi la liste entière de celles-ci. Il sera également possible de choisir le nombre de personnes pour une recette et de calculer le coût total qu'il faudra payer pour préparer ce même plat.
 
