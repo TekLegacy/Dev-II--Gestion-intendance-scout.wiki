@@ -76,7 +76,7 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 * **RM-05 :** L’achat d’aliment sec se fait en amont du camp.
 * **RM-06 :** La fréquence journalière de distribution de repas est de 4.
 * **RM-07 :** Les ressources en eau se font via une source qui est proche du camp.
-* **RM_08 :** Les courses concernant les aliments frais se font généralement tous les deux jours.
+* **RM-08 :** Les courses concernant les aliments frais se font généralement tous les deux jours.
 
 **2.5 Donnée :**
 
@@ -136,8 +136,9 @@ La fonctionnalité sera validée dès que l’ensemble des recettes s’afficher
 ### F-02 : Calcul du budget en fonction du nombre de personne : (Hatim)
 
 * **Acteur :** Mme Delhaye  
-* **Priorité :** Indispensable  
-
+* **Priorité :** Indispensable 
+ 
+**Description :**
 La solution devra calculer automatiquement le budget alloué à la troupe pour l’intendance afin d’avoir le montant exact de celui-ci. Le calcul est fait en fonction de la durée du camp et du nombre de personnes s’y trouvant **(RM-02)**.
 
 **Exigences :**
