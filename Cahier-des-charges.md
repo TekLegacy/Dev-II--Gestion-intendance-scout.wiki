@@ -163,7 +163,7 @@ La solution doit analyser la recette sélectionnée par Mme Delhaye et avertir e
 La fonctionnalité sera validée si l’application est capable d’identifier les aliments frais dans la liste d’ingrédients de la recette choisie. Et ensuite avertir l’utilisateur que la recette contient des aliments frais.
 
 
-* ### **F-08 : Déduction du cout de la recette sur le budget restant** : 
+* ### **F-08 : Déduction du cout de la recette sur le budget restant** : (Nathan)
 
   * **Acteur :** M. Delhaye  
   * **Priorité :** Optionnel  
@@ -184,7 +184,7 @@ La fonctionnalité sera validée si l’application est capable d’identifier l
 
 ---
 
-* ### **F-09 : Ajout/surpression de nouveaux ingrédients** : 
+* ### **F-09 : Ajout/surpression de nouveaux ingrédients** : (Nathan)
 
   * **Acteur :** M. Delhaye  
   * **Priorité :** Optionnel  
