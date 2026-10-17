@@ -162,6 +162,8 @@ La solution doit analyser la recette sélectionnée par Mme Delhaye et avertir e
 **Critère de validation :**  
 La fonctionnalité sera validée si l’application est capable d’identifier les aliments frais dans la liste d’ingrédients de la recette choisie. Et ensuite avertir l’utilisateur que la recette contient des aliments frais.
 
+---
+
 ### F-06 : Modification du prix d'un aliment : (Louis)
 
 * **Acteur :** M.Delhaye
@@ -176,6 +178,8 @@ L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix a
 
 **Données impliquées :** **D-06**.
 
+---
+
 ### F-07 : Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entier) : (Louis)
 
 * **Acteur :** M.Delhaye
@@ -189,6 +193,8 @@ La solution doit être capable, après calcul de la quantité requise pour une r
 * **EF-07.3 :** La solution doit prévenir Mme Delhaye de la valeur du surplus généré par cet arrondi pour chaque aliment.
 
 **Données impliquées :** **D-06**.
+
+---
 
 * ### **F-08 : Déduction du cout de la recette sur le budget restant** : (Nathan)
 
@@ -225,6 +231,8 @@ La solution doit être capable, après calcul de la quantité requise pour une r
   * **-EF-09.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
 
   **Données impliquées :** D-06, D-04.
+
+---
 
 ## 3.2 Exigences non fonctionnelles :
 
