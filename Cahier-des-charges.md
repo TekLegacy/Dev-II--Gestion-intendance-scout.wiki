@@ -74,4 +74,59 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 * **RM_08 :** Les courses concernant les aliments frais se font généralement tous les deux jours.
 
 
+<!-- point de repère pour Nathan : Nathan quand t'as fini d'ajouter ta partie au-dessus de moi  enlève ce commentaire -->
+
+### F-02 : Calcul du budget en fonction du nombre de personne : (Hatim)
+
+* **Acteur :** Mme Delhaye  
+* **Priorité :** Indispensable  
+
+La solution devra calculer automatiquement le budget alloué à la troupe pour l’intendance afin d’avoir le montant exact de celui-ci. Le calcul est fait en fonction de la durée du camp et du nombre de personnes s’y trouvant **(RM-02)**.
+
+**Exigences :**
+* **EF-02.1 :** L’application doit utiliser un montant de référence du budget par jour et par personne défini dans **(RM-02)**.
+* **EF-02.2 :** L’application doit tenir compte du nombre de personnes présente au camp.
+* **EF-02.3 :** L’application doit multiplier le nombre de personnes par le budget journalier **(RM-02)** et la durée du camp pour pouvoir calculer automatiquement le budget global.
+
+**Données impliquées :** **D-07**.
+
+**Critère de validation :**  
+La fonctionnalité sera validée si l’application calcule instantanément le budget total du camp lors de l’insertion du nombre de participants et du nombre de jours que dure le camp. Tout cela en appliquant le tarif journalier par personne **(RM-02)**.
+
+---
+
+### F-03 : Calcul du nombre de portion afin d’acheter les quantités exactes : (Hatim)
+
+* **Acteur :** Mme Delhaye  
+* **Priorité :** Indispensable  
+
+La solution doit permettre de calculer automatiquement le nombre total de portions à distribuer pour un repas en tenant compte du nombre de personnes. Ce nombre de portions permettra de calculer les quantités exactes pour les courses.
+
+**Exigences :**
+* **EF-03.1 :** L’application doit identifier le nombre de personne mais aussi les tranches d’âge des différents enfants.
+* **EF-03.2 :** L’application doit distribuer le bon nombre de portions en fonction de l’âge des personnes **(EF-03.1)**.
+* **EF-03.3 :** L’application doit additionner l’ensemble de ces différentes tailles de portions afin d’afficher à Mme Delhaye le nombre total de portions. Pour ensuite calculer les quantités d’ingrédient à acheter.
+
+**Données impliquées :** **D-02**.
+
+**Critère de validation :**  
+La fonctionnalité sera validée si l’application calcule le bon nombre de portions en fonction de la tranche d’âge. Et ensuite en donnant exactement les quantités d’ingrédients à acheter. L’application doit prendre en compte un arrondissement vers l’unité supérieure.
+
+---
+
+### F-04 : Alerte sur la présence d’aliment frais : (Hatim)
+
+* **Acteur :** Mme Delhaye  
+* **Priorité :** Indispensable  
+
+La solution doit analyser la recette sélectionnée par Mme Delhaye et avertir explicitement si celle-ci contient des produits frais afin d’aider Mme Delhaye à anticiper leur achat et la conservation de courte durée de l’aliment **(RM-01)**.
+
+**Exigences :**
+* **EF-04.1 :** L’application doit identifier et lister les ingrédients de la recette sélectionnée qui sont défini comme aliment frais **(RM-01)**.
+* **EF-04.2 :** L’application doit afficher une alerte visuelle à Mme Delhaye si la recette comporte au moins un aliment frais afin de planifier ses courses.
+
+**Données impliquées :** **D-04**.
+
+**Critère de validation :**  
+La fonctionnalité sera validée si l’application est capable d’identifier les aliments frais dans la liste d’ingrédients de la recette choisie. Et ensuite avertir l’utilisateur que la recette contient des aliments frais.
 
