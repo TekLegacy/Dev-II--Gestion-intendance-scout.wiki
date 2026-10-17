@@ -70,7 +70,7 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 **2.4 Règles métier :**
 
 * **RM-01 :** Un aliment frais (viande, lait, légumes, pain, …) doit être conservé au maximum deux jours.
-* **RM-02 :** Le budget est de 6,50 euros par jour et par personnes chaque année.
+* **RM-02 :** Le budget est de **6,50 euros** par jour et par personnes chaque année.
 * **RM-03 :** Chaque enfant ou adulte reçois une portion précise en fonction de l’âge.
 * **RM-04 :** Lors du calcul de la quantité de nourriture, celle-ci est arrondie vers le haut.
 * **RM-05 :** L’achat d’aliment sec se fait en amont du camp.
@@ -85,10 +85,10 @@ La solution développée permettra une gestion du budget nourriture. L’applica
   * Les enfants de 12 - 13 ans : 0.8 d'une portion d'adulte
   * Les enfants de 14 – 16 ans : 1.1 d'une portion d'adulte
   * Les adultes : 1.0 portion
-* **D-03 :** Une quarantaine de recettes préexistantes (QO-01)
-* **D-04 :** Liste des aliments frais et secs (QO-02)
+* **D-03 :** Une quarantaine de recettes préexistantes **(QO-01)**
+* **D-04 :** Liste des aliments frais et secs **(QO-02)**
 * **D-05 :** 3 différentes boissons achetées : sirop, lait et chocolat en poudre
-* **D-06 :** Un aliment est caractérisé par un nom, un prix, une taille de sachet (QO-03)
+* **D-06 :** Un aliment est caractérisé par un nom, un prix, une taille de sachet **(QO-03)**
 * **D-07 :** La durée du camp est de 12 jours
 
 ## 3. Exigences
@@ -334,9 +334,9 @@ Madame Delhaye nous annonce ne pas avoir spécialement besoin de maintenance pr�
 
 ## 9. Glossaire : 
 
-* MVP : Minimum Viable Product ; première itération du projet.
-* Système et application : Dans ce cahier des charges l’utilisation des mots « système » et « application » correspond à la solution crées.
-* Mise en production : Étape où le projet est utilisable entièrement et rendu à Madame Delhaye.
+* **MVP :** Minimum Viable Product ; première itération du projet.
+* **Système et application :** Dans ce cahier des charges l’utilisation des mots **« système »** et **« application »** correspond à la solution crées.
+* **Mise en production :** Étape où le projet est utilisable entièrement et rendu à Madame Delhaye.
 
 
 Orthographe et ponctuation corrigée sur Grammarly.com
