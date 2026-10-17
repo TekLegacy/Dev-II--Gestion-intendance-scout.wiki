@@ -265,6 +265,7 @@ Les dates indiquées ci-dessus sont à titre indicatif elles seront probablement
 ## 7. Question Ouverte : 
 
 | ID | Question | À poser à | Éléments impactés | Statut |
+| :--: | :--: | :--: | :--: | :--: |
 | QO-01 | Quelles sont les principales recettes provenant de votre cahier à intégrer au programme afin de pouvoir les choisir comme menu ? | Mme Delhaye | D-03 | Ouverte |
 | QO-02 | Pouvez-vous nous définir exactement ce qui, pour vous, lors du camp, est défini comme aliment frais ou sec ? | Mme Delhaye | D-04 | Ouverte |
 | QO-03 | Savez-vous quelles sont les tailles de sachets d’aliments que vous prenez généralement lorsque vous faites les courses pour le camp afin de vous faire une idée précise ? | Mme Delhaye | D-06 | Ouverte |
