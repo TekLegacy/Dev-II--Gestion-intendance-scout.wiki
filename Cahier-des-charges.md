@@ -81,7 +81,7 @@ La solution développée permettra une gestion du budget nourriture. L’applica
   * Les enfants de 14 – 16 ans : 1.1 d'une portion d'adulte
   * Les adultes : 1.0 portion
 * **D-03 :** Une quarantaine de recettes préexistantes (QO-01)
-* **D-04 :** Liste des aliments frais et secs (QO - 02)
+* **D-04 :** Liste des aliments frais et secs (QO-02)
 * **D-05 :** 3 différentes boissons achetées : sirop, lait et chocolat en poudre
 * **D-06 :** Un aliment est caractérisé par un nom, un prix, une taille de sachet (QO-03)
 * **D-07 :** La durée du camp est de 12 jours
@@ -162,6 +162,33 @@ La solution doit analyser la recette sélectionnée par Mme Delhaye et avertir e
 **Critère de validation :**  
 La fonctionnalité sera validée si l’application est capable d’identifier les aliments frais dans la liste d’ingrédients de la recette choisie. Et ensuite avertir l’utilisateur que la recette contient des aliments frais.
 
+### F-06 : Modification du prix d'un aliment : (Louis)
+
+* **Acteur :** M.Delhaye
+* **Priorité :** Optionnel
+  
+L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix actuel d’un aliment en particulier ce qui aurait comme conséquence de mettre à jour toute les recettes contenant ce même aliment.
+
+**Exigences :**
+* **EF-06.1 :** L’application doit permettre de voir une liste de tous les aliments déjà existants.
+* **EF-06.2 :** L’application doit laisser la possibilité de pouvoir modifier les prix liés aux aliments.
+* **EF-06.3 :** L’application doit posséder un lien entre ses aliments et ses recettes.
+
+**Données impliquées :** **D-06**.
+
+### F-07 : Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entier) : (Louis)
+
+* **Acteur :** M.Delhaye
+* **Priorité :** Optionnel
+  
+La solution doit être capable, après calcul de la quantité requise pour une recette, de donner le nombre de sachets qu’il faudra acheter pour avoir assez de nourriture. (Ex. : 3 sachets de 500 g de pâtes). **(RM-04)**
+
+**Exigences :**
+* **EF-07.1 :** La solution doit connaitre au préalable la taille des sachets de chaque aliment disponible en magasin.
+* **EF-07.2 :** La solution doit arrondir vers le haut la quantité calculée pour connaitre le nombre de sachets d’aliments requis.
+* **EF-07.3 :** La solution doit prévenir Mme Delhaye de la valeur du surplus généré par cet arrondi pour chaque aliment.
+
+**Données impliquées :** **D-06**.
 
 * ### **F-08 : Déduction du cout de la recette sur le budget restant** : (Nathan)
 
@@ -198,3 +225,49 @@ La fonctionnalité sera validée si l’application est capable d’identifier l
   * **-EF-09.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
 
   **Données impliquées :** D-06, D-04.
+
+## 3.2 Exigences non fonctionnelles :
+
+* **ENF-01 :** L’application doit fonctionner sur l’ordinateur portable de Madame Delhaye.
+* **ENF-02 :** L’application doit retenir le budget nourriture restant au fur et à mesure des dépenses du camp.
+* **ENF-03 :** L’application doit proposer une interface simple d’utilisation et intuitive 
+
+# 4. Contraintes : 
+
+Madame Delhaye, lors de son camp, disposera de peu de connexion Internet ; la solution développée doit pouvoir fonctionner en mode hors ligne.
+
+# 5. Enveloppe budgétaire : 
+
+Le budget global alloué pour le développement de ce projet est estimé à 150 €. 
+Nous estimons 3 mois de travail. 
+
+# 6. Planification et livrables : 
+
+* **L-01 :** Le cahier des charges sera rendu le 19/10/2026 à 08h30
+* **L-02 :** La démo MVP sur GitHub sera rendu le 09/11
+* **L-03 :** La mise en production de la solution de Mme Delhaye sera déployée pour le 07/12
+
+Les dates indiquées ci-dessus sont à titre indicatif elles seront probablement ajustées au fur et à mesure du dialogue avec Mme Delhaye. 
+
+# 7. Question Ouverte : 
+
+| ID | Question | À poser à | Éléments impactés | Statut |
+| QO-01 | Quelles sont les principales recettes provenant de votre cahier à intégrer au programme afin de pouvoir les choisir comme menu ? | Mme Delhaye | D-03 | Ouverte |
+| QO-02 | Pouvez-vous nous définir exactement ce qui, pour vous, lors du camp, est défini comme aliment frais ou sec ? | Mme Delhaye | D-04 | Ouverte |
+| QO-03 | Savez-vous quelles sont les tailles de sachets d’aliments que vous prenez généralement lorsque vous faites les courses pour le camp afin de vous faire une idée précise ? | Mme Delhaye | D-06 | Ouverte |
+| QO-04 | Si une recette a été sélectionnée par inadvertance, que se passe-t-il? | Mme Delhaye | D-03 | Ouverte |
+| QO-05 | Si un ingrédient est supprimé et qu’il est présent dans une recette, que se passe-t-il ? | Mme Delhaye | D-06 | Ouverte |
+
+# 8. Maintenance : 
+
+Madame Delhaye nous annonce ne pas avoir spécialement besoin de maintenance prévue pour toute l’année sur le système, car elle ne l’utilisera que pendant ses périodes de camp. Cependant, elle voudrait pouvoir nous joindre par téléphone pour que l’on puisse dépanner en cas de problèmes sur l’application.
+
+# 9. Glossaire : 
+
+* MVP : Minimum Viable Product ; première itération du projet.
+* Système et application : Dans ce cahier des charges l’utilisation des mots « système » et « application » correspond à la solution crées.
+* Mise en production : Étape où le projet est utilisable entièrement et rendu à Madame Delhaye.
+
+
+Orthographe et ponctuation corrigée sur Grammarly.com
+
