@@ -118,6 +118,7 @@ Le minimum viable du produit sera une interface fonctionnelle qui permettra de c
 * **Acteur :** Mme Delhaye  
 * **Priorité :** Indispensable
 
+**Description :**
 Madame Delhaye voudrait parcourir la liste des recettes disponibles afin de pouvoir sélectionner celles qu’elle souhaiterait préparer pour la troupe de scouts. 
 
 **Exigences :**
@@ -161,6 +162,7 @@ La fonctionnalité sera validée si l’application calcule instantanément le b
 * **Acteur :** Mme Delhaye  
 * **Priorité :** Indispensable  
 
+**Description :**
 La solution doit permettre de calculer automatiquement le nombre total de portions à distribuer pour un repas en tenant compte du nombre de personnes. Ce nombre de portions permettra de calculer les quantités exactes pour les courses.
 
 **Exigences :**
@@ -182,6 +184,7 @@ La fonctionnalité sera validée si l’application calcule le bon nombre de por
 * **Acteur :** Mme Delhaye  
 * **Priorité :** Indispensable  
 
+**Description :**
 La solution doit analyser la recette sélectionnée par Mme Delhaye et avertir explicitement si celle-ci contient des produits frais afin d’aider Mme Delhaye à anticiper leur achat et la conservation de courte durée de l’aliment **(RM-01)**.
 
 **Exigences :**
@@ -202,6 +205,7 @@ La fonctionnalité sera validée si l’application est capable d’identifier l
 * **Acteur :** M.Delhaye
 * **Priorité :** Optionnel
 
+**Description :**
 L’application doit permettre à Madame Delhaye de créer une nouvelle recette qu’elle désire faire ou de pouvoir en modifier une déjà existante. 
 
 **Exigences :**
@@ -216,7 +220,8 @@ L’application doit permettre à Madame Delhaye de créer une nouvelle recette 
 
 * **Acteur :** M.Delhaye
 * **Priorité :** Optionnel
-  
+
+**Description :**  
 L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix actuel d’un aliment en particulier ce qui aurait comme conséquence de mettre à jour toute les recettes contenant ce même aliment.
 
 **Exigences :** 
@@ -233,7 +238,8 @@ L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix a
 
 * **Acteur :** M.Delhaye
 * **Priorité :** Optionnel
-  
+
+**Description :**  
 La solution doit être capable, après calcul de la quantité requise pour une recette, de donner le nombre de sachets qu’il faudra acheter pour avoir assez de nourriture. (Ex. : 3 sachets de 500 g de pâtes). **(RM-04)**
 
 **Exigences :**
@@ -251,7 +257,8 @@ La solution doit être capable, après calcul de la quantité requise pour une r
   * **Acteur :** M. Delhaye  
   * **Priorité :** Optionnel  
 
-  La solution doit être capable de calculer le prix total d’une recette et de soustraire ce coût du budget restant une fois la recette validée.
+**Description :**
+La solution doit être capable de calculer le prix total d’une recette et de soustraire ce coût du budget restant une fois la recette validée.
 
   **Exigences :**
 
@@ -274,7 +281,8 @@ La fonctionnalité sera validée quand la solution sera capable de donner le pri
   * **Acteur :** M. Delhaye  
   * **Priorité :** Optionnel  
 
-  La solution doit être capable d’ajouter ou de supprimer un ingrédient dans la liste d’aliments si l’utilisateur le souhaite.
+**Description :**
+La solution doit être capable d’ajouter ou de supprimer un ingrédient dans la liste d’aliments si l’utilisateur le souhaite.
 
   **Exigences :**
 
@@ -298,7 +306,7 @@ Madame Delhaye, lors de son camp, disposera de peu de connexion Internet ; la so
 
 ## 5. Enveloppe budgétaire : 
 
-Le budget global alloué pour le développement de ce projet est estimé à 150 €. 
+Le budget global alloué pour le développement de ce projet est estimé à **150 €**. 
 Nous estimons 3 mois de travail. 
 
 ## 6. Planification et livrables : 
