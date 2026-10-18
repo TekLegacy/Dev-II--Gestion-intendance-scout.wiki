@@ -8,7 +8,7 @@
 
 | Version | Date | Modification |
 | :--: | :--: | :--: |
-| v0.1 | 12/10/2026 | Version initial  |
+| v0.1 | 12/10/2026 | Version initiale  |
 | v0.2 | 13/10/2026 | Ajout de la description du produit |
 | v0.3 | 14/10/2026 | Identification des fonctionnalités |
 | v0.4 | 15/10/2026 | Identification de zones d'ombre et ajout des contraintes |
@@ -70,8 +70,8 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 **2.4 Règles métier :**
 
 * **RM-01 :** Un aliment frais (viande, lait, légumes, pain, …) doit être conservé au maximum deux jours.
-* **RM-02 :** Le budget est de **6,50 euros** par jour et par personnes chaque année.
-* **RM-03 :** Chaque enfant ou adulte reçois une portion précise en fonction de l’âge.
+* **RM-02 :** Le budget est de **6,50 euros** par jour et par personne chaque année.
+* **RM-03 :** Chaque enfant ou adulte reçoit une portion précise en fonction de l’âge.
 * **RM-04 :** Lors du calcul de la quantité de nourriture, celle-ci est arrondie vers le haut.
 * **RM-05 :** L’achat d’aliment sec se fait en amont du camp.
 * **RM-06 :** La fréquence journalière de distribution de repas est de 4.
@@ -136,7 +136,7 @@ La fonctionnalité sera validée dès que l’ensemble des recettes s’afficher
 
 ---
 
-### F-02 : Calcul du budget en fonction du nombre de personne : (Hatim)
+### F-02 : Calcul du budget en fonction du nombre de personnes : (Hatim)
 
 * **Acteur :** Mme Delhaye  
 * **Priorité :** Indispensable 
@@ -147,7 +147,7 @@ La solution devra calculer automatiquement le budget alloué à la troupe pour l
 **Exigences :**
 
 * **EF-02.1 :** L’application doit utiliser un montant de référence du budget par jour et par personne défini dans **(RM-02)**.
-* **EF-02.2 :** L’application doit tenir compte du nombre de personnes présente au camp.
+* **EF-02.2 :** L’application doit tenir compte du nombre de personnes présentes au camp.
 * **EF-02.3 :** L’application doit multiplier le nombre de personnes par le budget journalier **(RM-02)** et la durée du camp pour pouvoir calculer automatiquement le budget global.
 
 **Données impliquées :** **D-07**.
@@ -168,7 +168,7 @@ La solution doit permettre de calculer automatiquement le nombre total de portio
 
 **Exigences :**
 
-* **EF-03.1 :** L’application doit identifier le nombre de personne mais aussi les tranches d’âge des différents enfants.
+* **EF-03.1 :** L’application doit identifier le nombre de personnes mais aussi les tranches d’âge des différents enfants.
 * **EF-03.2 :** L’application doit distribuer le bon nombre de portions en fonction de l’âge des personnes **(EF-03.1)**.
 * **EF-03.3 :** L’application doit additionner l’ensemble de ces différentes tailles de portions afin d’afficher à Mme Delhaye le nombre total de portions. Pour ensuite calculer les quantités d’ingrédient à acheter.
 
@@ -212,7 +212,7 @@ L’application doit permettre à Madame Delhaye de créer une nouvelle recette 
 **Exigences :**
 
 * **EF-05.1 :** L’application doit pouvoir insérer une nouvelle recette dans la liste. 
-* **EF-05.1 :** Lors d’une création de recette, l’utilisateur doit pouvoir y insérer les ingrédients nécessaires pour la confection de celle-ci  
+* **EF-05.2 :** Lors d’une création de recette, l’utilisateur doit pouvoir y insérer les ingrédients nécessaires pour la confection de celle-ci  
 * **EF-05.3 :** L’application doit pouvoir donner la possibilité d’altérer une recette en cas d’ajout/suppression d’un ingrédient. **(F-09)**
 
 ---
@@ -223,7 +223,7 @@ L’application doit permettre à Madame Delhaye de créer une nouvelle recette 
 * **Priorité :** Optionnel
 
 **Description :**  
-L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix actuel d’un aliment en particulier ce qui aurait comme conséquence de mettre à jour toute les recettes contenant ce même aliment.
+L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix actuel d’un aliment en particulier ce qui aurait comme conséquence de mettre à jour toutes les recettes contenant ce même aliment.
 
 **Exigences :** 
 
@@ -235,7 +235,7 @@ L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix a
 
 ---
 
-### F-07 : Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entier) : (Louis)
+### F-07 : Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entiers) : (Louis)
 
 * **Acteur :** Mme Delhaye
 * **Priorité :** Optionnel
@@ -253,7 +253,7 @@ La solution doit être capable, après calcul de la quantité requise pour une r
 
 ---
 
-### F-08 : Déduction du cout de la recette sur le budget restant : (Nathan)
+### F-08 : Déduction du coût de la recette sur le budget restant : (Nathan)
 
   * **Acteur :** Mme Delhaye  
   * **Priorité :** Optionnel  
@@ -277,7 +277,7 @@ La fonctionnalité sera validée quand la solution sera capable de donner le pri
 
 ---
 
-### F-09 : Ajout/surpression de nouveaux ingrédients : (Nathan)
+### F-09 : Ajout/suppression de nouveaux ingrédients : (Nathan)
 
   * **Acteur :** Mme Delhaye  
   * **Priorité :** Optionnel  
@@ -316,7 +316,7 @@ Nous estimons 3 mois de travail.
 * **L-02 :** La démo MVP sur GitHub sera rendu le **09/11**
 * **L-03 :** La mise en production de la solution de Mme Delhaye sera déployée pour le **07/12**
 
-Les dates indiquées ci-dessus sont à titre indicatif elles seront probablement ajustées au fur et à mesure du dialogue avec Mme Delhaye. 
+Les dates indiquées ci-dessus sont à titre indicatif, elles seront probablement ajustées au fur et à mesure du dialogue avec Mme Delhaye. 
 
 ## 7. Question Ouverte : 
 
@@ -335,7 +335,7 @@ Madame Delhaye nous annonce ne pas avoir spécialement besoin de maintenance pr�
 ## 9. Glossaire : 
 
 * **MVP :** Minimum Viable Product ; première itération du projet.
-* **Système et application :** Dans ce cahier des charges l’utilisation des mots **« système »** et **« application »** correspond à la solution crées.
+* **Système et application :** Dans ce cahier des charges l’utilisation des mots **« système »** et **« application »** correspond à la solution créée.
 * **Mise en production :** Étape où le projet est utilisable entièrement et rendu à Madame Delhaye.
 
 
