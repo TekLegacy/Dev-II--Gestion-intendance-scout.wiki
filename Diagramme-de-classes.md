@@ -1,1 +1,1 @@
-# Le diagramme de classes
+# Diagramme de classes
