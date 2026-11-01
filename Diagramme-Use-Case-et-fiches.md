@@ -89,6 +89,31 @@ Permet de calculer automatiquement le budget total du camp à partir de la duré
 * **Données impliquées :** D-07, RM-02
 
 
+F-09 : Ajouter/supprimer un ingrédient : (Hatim)
+Résumé :
+Permet à Mme Delhaye d’ajouter ou de supprimer un ingrédient dans une recette.  
+Acteur :
+•	Acteur principal :  Madame Delhaye 
+•	Acteur secondaire : Aucun 
+Préconditions :
+Aucune pour l’ajout
+Pour la suppression, au moins un ingrédient doit exister dans la liste des ingrédients
+Postconditions :
+•	En cas de succès : La liste des ingrédients est mise à jour et les nouveaux ingrédients sont utilisable dans la création des recettes 
+•	En cas d’échec : L’ajout est refusé si une information obligatoire de l’ingrédient est manquante  
+Scenario nominal :
+1.	Mme Delhaye accède à l’interface d’ajout ou de suppression d’ingrédient 
+2.	Pour un ajout, Mme Delhaye saisit le nom, le prix d’achat, la nombre de paquet et indique si l’ingrédient est frais ou non  
+3.	Pour une suppression, Mme Delhaye choisit l’ingrédient à supprimer dans la liste 
+4.	La suppression retire l’ingrédient de toutes les recette
+Scenarios Alternatifs :
+•	Lors de l’ajout d’un ingrédient, si un champ obligatoire n’est pas renseigné, l’ajout est refusé et un message d’erreur indique le champ manquant 
+Traçabilité :
+•	Exigences couvertes :  EF-09.1, EF-09.2, EF-09.3 
+•	Données impliquées :  D-06, D-04
+
+
+
 
 
 
