@@ -118,8 +118,8 @@ Permet à Mme Delhaye d’ajouter ou de supprimer un ingrédient dans une recett
 
 ### Scénario nominal:
 1. Mme Delhaye accède à l’interface d’ajout ou de suppression d’ingrédient.
-2. **Pour un ajout :** Mme Delhaye saisit le nom, le prix d’achat, le nombre de paquets et indique si l’ingrédient est frais ou non.
-3. **Pour une suppression :** Mme Delhaye choisit l’ingrédient à supprimer dans la liste.
+2. Pour un ajout, Mme Delhaye saisit le nom, le prix d’achat, le nombre de paquets et indique si l’ingrédient est frais ou non.
+3. Pour une suppression, Mme Delhaye choisit l’ingrédient à supprimer dans la liste.
 4. La suppression retire l’ingrédient de toutes les recettes.
 
 ---
