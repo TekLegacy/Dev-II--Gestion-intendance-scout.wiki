@@ -44,6 +44,46 @@ Madame Delhaye souhaite pouvoir, grâce à une liste de recettes, en choisir une
 * **Exigences couvertes** : EF-01.1, EF-01.2, EF-01.3  
 * **Données impliquées** : D-04.  
 
+## F-02 : Calculer le budget en fonction du nombre de personnes (Hatim)
+
+**Résumé :**  
+Permet de calculer automatiquement le budget total du camp à partir de la durée du camp, du nombre de personnes présentes et du montant journalier par personne.
+
+---
+
+### Acteurs
+* **Acteur principal :** Madame Delhaye
+* **Acteur secondaire :** Aucun
+
+---
+
+### Préconditions
+* Le montant journalier par personne de l’année en cours est enregistré dans la solution.
+
+---
+
+### Postconditions
+* **En cas de succès :** Le budget global du camp est calculé et affiché.
+* **En cas d’échec :** Le calcul est interrompu et un message d’erreur s’affiche si l'un des champs obligatoires est manquant (nombre de personnes ou montant journalier) ou incorrect (valeur négative, non-numérique).
+
+---
+
+### Scénario nominal
+1. Mme Delhaye saisit le nombre de personnes présentes au camp.
+2. Mme Delhaye saisit ou met à jour le montant journalier de référence (RM-02).
+3. La solution multiplie le nombre de personnes présentes par la durée fixe du camp (D-07) et par le montant journalier.
+4. La solution affiche instantanément le montant total du budget global.
+
+---
+
+### Scénario alternatif
+* **Valeur incorrecte ou champ manquant :** La solution interrompt le calcul et demande à Mme Delhaye de saisir une valeur correcte ou de compléter les champs manquants.
+
+---
+
+### Traçabilité
+* **Exigences couvertes :** EF-02.1, EF-02.2, EF-02.3
+* **Données impliquées :** D-07, RM-02
 
 
 
