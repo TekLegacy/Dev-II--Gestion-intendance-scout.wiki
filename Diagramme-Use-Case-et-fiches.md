@@ -1,17 +1,16 @@
 # Diagramme Use Case
 
-![alt](url)
 <img width="724" height="724" alt="Diagramme use casse  " src="https://github.com/user-attachments/assets/9ae71b71-dd30-4285-b3cb-d301750a6963" />
 
 ## Fiches Use Case : 
 
-* F-01 lister et choisir différentes recettes. 
-* F-02 Calculer le budget en fonction du nombre de personnes.
-* F-03 Calculer le nombre de portions afin d’acheter les quantités exactes.
-* F-04 Alerter la présence d’aliments frais. 
-* F-08 Déduire le coût de la recette sur le budget.
-* F-09 Ajouter/Supprimer de nouveaux ingrédients. 
-* F-05,F-06,F-07 non développés. 
+* **F-01 :** Lister et choisir différentes recettes. 
+* **F-02 :** Calculer le budget en fonction du nombre de personnes.
+* **F-03 :** Calculer le nombre de portions afin d’acheter les quantités exactes.
+* **F-04 :** Alerter la présence d’aliments frais. 
+* **F-08 :** Déduire le coût de la recette sur le budget.
+* **F-09 :** Ajouter/Supprimer de nouveaux ingrédients. 
+* **F-05, F-06, F-07 :** Non développés. 
 
 ## F-01 lister et choisir différentes recettes : (Antonin)
 **Résumer**
@@ -54,24 +53,24 @@ Permet de calculer automatiquement le budget total du camp à partir de la duré
 
 ---
 
-### Acteurs:
+### Acteurs :
 * **Acteur principal :** Madame Delhaye
 * **Acteur secondaire :** Aucun
 
 ---
 
-### Préconditions:
+### Préconditions :
 * Le montant journalier par personne de l’année en cours est enregistré dans la solution.
 
 ---
 
-### Postconditions:
+### Postconditions :
 * **En cas de succès :** Le budget global du camp est calculé et affiché.
 * **En cas d’échec :** Le calcul est interrompu et un message d’erreur s’affiche si l'un des champs obligatoires est manquant (nombre de personnes ou montant journalier) ou incorrect (valeur négative, non-numérique).
 
 ---
 
-### Scénario nominal:
+### Scénario nominal :
 1. Mme Delhaye saisit le nombre de personnes présentes au camp.
 2. Mme Delhaye saisit ou met à jour le montant journalier de référence **(RM-02)**.
 3. La solution multiplie le nombre de personnes présentes par la durée fixe du camp **(D-07)** et par le montant journalier.
@@ -79,12 +78,12 @@ Permet de calculer automatiquement le budget total du camp à partir de la duré
 
 ---
 
-### Scénario alternatif:
+### Scénario alternatif :
 * En cas de valeur incorrect ou de champ manquant, la solution interrompt le calcul et demande à Mme Delhaye de saisir une valeur correcte ou de compléter les champs manquants.
 
 ---
 
-### Traçabilité:
+### Traçabilité :
 * **Exigences couvertes :** EF-02.1, EF-02.2, EF-02.3
 * **Données impliquées :** D-07, RM-02
 
@@ -98,25 +97,25 @@ Permet à Mme Delhaye d’ajouter ou de supprimer un ingrédient dans une recett
 
 ---
 
-### Acteurs:
+### Acteurs :
 * **Acteur principal :** Madame Delhaye
 * **Acteur secondaire :** Aucun
 
 ---
 
-### Préconditions:
+### Préconditions :
 * **Pour l’ajout :** Aucune
 * **Pour la suppression :** Au moins un ingrédient doit exister dans la liste des ingrédients.
 
 ---
 
-### Postconditions:
+### Postconditions :
 * **En cas de succès :** La liste des ingrédients est mise à jour et les nouveaux ingrédients sont utilisables dans la création des recettes.
 * **En cas d’échec :** L’ajout est refusé si une information obligatoire de l’ingrédient est manquante.
 
 ---
 
-### Scénario nominal:
+### Scénario nominal :
 1. Mme Delhaye accède à l’interface d’ajout ou de suppression d’ingrédient.
 2. Pour un ajout, Mme Delhaye saisit le nom, le prix d’achat, le nombre de paquets et indique si l’ingrédient est frais ou non.
 3. Pour une suppression, Mme Delhaye choisit l’ingrédient à supprimer dans la liste.
@@ -124,11 +123,11 @@ Permet à Mme Delhaye d’ajouter ou de supprimer un ingrédient dans une recett
 
 ---
 
-### Scénarios alternatifs:
+### Scénarios alternatifs :
 * Lors de l’ajout d’un ingrédient, si un des champ obligatoire n’est pas renseigné, l’ajout est refusé et un message d’erreur indique le champ manquant.
 
 ---
 
-### Traçabilité:
+### Traçabilité :
 * **Exigences couvertes :** EF-09.1, EF-09.2, EF-09.3
 * **Données impliquées :** D-06, D-04
