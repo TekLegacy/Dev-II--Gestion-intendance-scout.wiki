@@ -49,7 +49,7 @@ Madame Delhaye souhaite pouvoir, grâce à une liste de recettes, en choisir une
 
 ## F-02 : Calculer le budget en fonction du nombre de personnes (Hatim)
 
-### **Résumé :**  
+### **Résumer :**  
 Permet de calculer automatiquement le budget total du camp à partir de la durée du camp, du nombre de personnes présentes et du montant journalier par personne.
 
 ---
@@ -73,14 +73,14 @@ Permet de calculer automatiquement le budget total du camp à partir de la duré
 
 ### Scénario nominal:
 1. Mme Delhaye saisit le nombre de personnes présentes au camp.
-2. Mme Delhaye saisit ou met à jour le montant journalier de référence (RM-02).
-3. La solution multiplie le nombre de personnes présentes par la durée fixe du camp (D-07) et par le montant journalier.
+2. Mme Delhaye saisit ou met à jour le montant journalier de référence **(RM-02)**.
+3. La solution multiplie le nombre de personnes présentes par la durée fixe du camp **(D-07)** et par le montant journalier.
 4. La solution affiche instantanément le montant total du budget global.
 
 ---
 
 ### Scénario alternatif:
-* **Valeur incorrecte ou champ manquant :** La solution interrompt le calcul et demande à Mme Delhaye de saisir une valeur correcte ou de compléter les champs manquants.
+* En cas de valeur incorrect ou de champ manquant, la solution interrompt le calcul et demande à Mme Delhaye de saisir une valeur correcte ou de compléter les champs manquants.
 
 ---
 
@@ -125,7 +125,7 @@ Permet à Mme Delhaye d’ajouter ou de supprimer un ingrédient dans une recett
 ---
 
 ### Scénarios alternatifs:
-* **Champ obligatoire manquant lors de l'ajout :** L’ajout est refusé et un message d’erreur indique le champ manquant.
+* Lors de l’ajout d’un ingrédient, si un des champ obligatoire n’est pas renseigné, l’ajout est refusé et un message d’erreur indique le champ manquant.
 
 ---
 
