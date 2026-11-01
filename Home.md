@@ -7,7 +7,7 @@ Bienvenue sur le wiki officiel du projet **Gestion-Intendance-Scout**
 ## Le Projet en Bref
 
 Cette solution a pour but de résoudre la plus grande problématique logistique et financière de Mme Delhaye :
-* **Le contexte :** Un camp d'été scout de 12 jours sous tente, **sans frigo**, pour plus de 40 personnes avec un budget a respecté.
+* **Le contexte :** Un camp d'été scout de **12 jours** sous tente, **sans frigo**, pour **plus de 40 personnes** avec un budget a respecté.
 * **Le problème :** Les calculs manuels faits chaque année à partir d'un simple cahier entraînent toujours des erreurs d'estimations, des dépassements budgétaires et surtout le gaspillage des produits frais.
 * **La solution :** Une application informatique qui automatise et fiabilise le calcul des proportions, la gestion des menus et le suivi des stocks.
 
