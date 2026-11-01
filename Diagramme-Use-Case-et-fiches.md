@@ -54,7 +54,7 @@ Permet de calculer automatiquement le budget total du camp à partir de la duré
 
 ---
 
-### Acteur:
+### Acteurs:
 * **Acteur principal :** Madame Delhaye
 * **Acteur secondaire :** Aucun
 
@@ -89,32 +89,34 @@ Permet de calculer automatiquement le budget total du camp à partir de la duré
 * **Données impliquées :** D-07, RM-02
 
 
-# F-09 : Ajouter/supprimer un ingrédient (Hatim)
+***
 
-**Résumé :**  
+## F-09 : Ajouter/supprimer un ingrédient (Hatim)
+
+### **Résumé :**  
 Permet à Mme Delhaye d’ajouter ou de supprimer un ingrédient dans une recette.
 
 ---
 
-### Acteurs
+### Acteurs:
 * **Acteur principal :** Madame Delhaye
 * **Acteur secondaire :** Aucun
 
 ---
 
-### Préconditions
+### Préconditions:
 * **Pour l’ajout :** Aucune
 * **Pour la suppression :** Au moins un ingrédient doit exister dans la liste des ingrédients.
 
 ---
 
-### Postconditions
+### Postconditions:
 * **En cas de succès :** La liste des ingrédients est mise à jour et les nouveaux ingrédients sont utilisables dans la création des recettes.
 * **En cas d’échec :** L’ajout est refusé si une information obligatoire de l’ingrédient est manquante.
 
 ---
 
-### Scénario nominal
+### Scénario nominal:
 1. Mme Delhaye accède à l’interface d’ajout ou de suppression d’ingrédient.
 2. **Pour un ajout :** Mme Delhaye saisit le nom, le prix d’achat, le nombre de paquets et indique si l’ingrédient est frais ou non.
 3. **Pour une suppression :** Mme Delhaye choisit l’ingrédient à supprimer dans la liste.
@@ -122,11 +124,11 @@ Permet à Mme Delhaye d’ajouter ou de supprimer un ingrédient dans une recett
 
 ---
 
-### Scénarios alternatifs
+### Scénarios alternatifs:
 * **Champ obligatoire manquant lors de l'ajout :** L’ajout est refusé et un message d’erreur indique le champ manquant.
 
 ---
 
-### Traçabilité
+### Traçabilité:
 * **Exigences couvertes :** EF-09.1, EF-09.2, EF-09.3
 * **Données impliquées :** D-06, D-04
