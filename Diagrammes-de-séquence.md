@@ -1,10 +1,48 @@
 # Diagrammes de séquence
 
-# F-02 : Calcul du budget : (Hatim)
+## F-01 : lister et choisir différentes recettes: (Antonin)
+<img width="1072" height="542" alt="Diagramme_sequance" src="https://github.com/user-attachments/assets/2ef4faa2-709f-4d01-b266-d7e548ead937" />
+
+### Scénario nominal :
+
+Ce diagramme suit le scénario nominal de la fiche F-01 : Mme Delhaye choisit une recette parmi la liste des recettes du menu. Une fois choisi, le système déduit le coût de la recette du budget restant ; celui-ci indique aussi le nombre de portions à prévoir ainsi que la quantité à acheter. Le système prévient également la présence d’aliments frais dans la recette.
+
+En cas de problème, seule la possibilité de voir la recette existante sera possible. 
+
+***
+
+### Déroulement :
+
+Mme Delhaye choisit la recette qu’elle aimerait cuisiner ; une fois choisie, le coût de la recette va être calculé (calcul_cout(recette)). Et sera également déduit du budget total affiché dans l’interface (deduire_cout() ). 
+Au niveau du menu, il va aussi y avoir la vérification de la présence d’un aliment frais ou non dans cette recette (contient_frais(recette)). Explication dans le diagramme de séquence de la F-04. 
+L’interface va également afficher les quantités exactes à acheter provenant de la F-07 qui calcule les quantités. 
+
+***
+
+### Choix de conception :
+
+- **La liste des recettes :** Les recettes sont présentes dans le menu et proviennent du menu pour être affichées dans l’interface. 
+
+- **Le calcul du coût de la recette :** le calcul du coût se trouve dans la partie menue car c’est là que la liste des recettes se trouve. La fonction va donc calculer en fonction de la recette choisie dans le menu. 
+
+Le retour est un float car les portions se font en fonction de l’âge ( D-02)
+
+- **Déduire le coût du budget :** Cela s’effectue une fois le calcul du coût de la recette choisie effectué. 
+
+- **La recette contient-elle du frais :** celle-ci est aussi tirée du menu, car nous regardons uniquement les ingrédients de la recette choisie dans le menu. 
+
+Le retour est un bool car cela nous retourne False en fonction de la présence d’un aliment frais ou non. 
+
+- **Le calcul des quantités :** se fait dans la dernière partie après avoir au minimum calculé le nombre de portions nécessaires. Celui-ci se fait à partir du camp car nous avons besoin de savoir le nombre de personnes.
+
+- **Préconditions :** Afin de pouvoir calculer le bon nombre de quantité à acheter, il faut que le nombre de portions soit calculé
+
+
+## F-02 : Calcul du budget : (Hatim)
 <img width="1052" height="722" alt="Diagramme-sequence-f-02 drawio" src="https://github.com/user-attachments/assets/ef1152a7-8ba6-4fbd-9401-9612c051ca91" />
 
 
-## Scénario nominal :
+### Scénario nominal :
 
 **Ce diagramme suit le scénario nominal de la fiche F-02 :** Mme Delhaye saisit le nombre de personne présente et le montant journalier, et le système affiche le budget global. 
 
@@ -28,11 +66,11 @@ Mme Delhaye saisit le nombre de personnes et met à jour le montant journalier v
 
 
 
-# F-03 : Calculer le nombre de portions : (Nathan)
+## F-03 : Calculer le nombre de portions : (Nathan)
 
 <img width="768" height="681" alt="Diagramme_sequence_F-03" src="https://github.com/user-attachments/assets/b2546d1e-bd09-4be9-a3c0-32d4e6fb28dc" />
 
-## Scénario nominal :
+### Scénario nominal :
 
 **Ce diagramme suit le scénario nominal de la fiche F-03 :** Mme Delhaye indique le nombre de personne qu'il y a par tranche d'age afin que le système puisse calculer le nombre de portion. 
 
@@ -56,10 +94,10 @@ Mme Delhaye indique le nombre de personne qu'il y as par tranche d'age. Suite a 
 
 
 
-# F-04 : Alerter la présence d’aliment frais : (Louis)
+## F-04 : Alerter la présence d’aliment frais : (Louis)
 <img width="692" height="642" alt="Diagramme_sequence_F-04" src="https://github.com/user-attachments/assets/1ef6eaee-c211-4e92-be76-77990b9a912f" />
 
-## Scénario nominal :
+### Scénario nominal :
 
 **Ce diagramme suit le scénario nominal de la fiche F-04 :** Mme Delhaye choisi une recette et le système lui indique si celle-ci contient des produits frais ou non. 
 
