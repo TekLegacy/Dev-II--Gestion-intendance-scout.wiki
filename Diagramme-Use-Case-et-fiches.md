@@ -47,6 +47,7 @@ Madame Delhaye souhaite pouvoir, grâce à une liste de recettes, en choisir une
 ## F-02 : Calculer le budget en fonction du nombre de personnes (Hatim)
 
 **Résumer :**   
+
 Permet de calculer automatiquement le budget total du camp à partir de la durée du camp, du nombre de personnes présentes et du montant journalier par personne.
 
 **Acteurs :**
