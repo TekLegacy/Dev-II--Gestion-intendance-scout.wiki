@@ -79,4 +79,4 @@ Mme Delhaye choisi une recette via l'interface. Suite à cela, la solution appel
 - **Le retour est une `liste` :** Comme déclaré dans le diagramme de classes. Le message d’erreur n’a pas de type, car ce n’est pas une valeur directement calculée mais elle sera en `string`.
 - **Le bloc `alt` couvre les scénarios alternatifs :** La solution va déclencher la même réaction : la vérification s’arrête et affichera un message d'erreur pour prévenir qu'il n'arrive pas à vérifier.
 - **La précondition :** Les recettes ont bien été créées et leurs ingrédients sont déjà enregistrés correctement.
-<img width="768" height="681" alt="Capture d&#39;écran 2026-10-31 232958" src="https://github.com/user-attachments/assets/91c8f2df-889d-4a91-a9aa-edd05d85b1f4" />
+
