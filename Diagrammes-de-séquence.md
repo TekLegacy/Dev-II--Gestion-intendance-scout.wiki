@@ -32,7 +32,7 @@ Mme Delhaye saisit le nombre de personnes et met à jour le montant journalier v
 
 **Ce diagramme suit le scénario nominal de la fiche F-04 :** Mme Delhaye choisi une recette et le système lui indique si celle-ci contient des produits frais ou non. 
 
-Le diagramme montre aussi le cas d’un échec, où d’une valeur manquante ou négative, le calcul s’arrête.
+Le diagramme montre aussi le cas d’un échec, si il y a un problème avec les ingrédients, la recherche s’arrête.
 
 ***
 
