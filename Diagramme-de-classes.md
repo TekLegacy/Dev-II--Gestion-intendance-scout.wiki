@@ -16,7 +16,7 @@ Un ingrédient possède un nom, un prix et s’achète en une certaine quantité
 Il peut contenir 0 recette si celui-ci vient d’être créé, mais le menu peut également en contenir plusieurs en fonction des recettes souhaitées.   
 Si le menu est supprimé, les recettes existeront toujours et, inversement, si une ou plusieurs recettes sont supprimées, le menu existera toujours. 
 
-* **Une recette est composée d’ingrédients (1..* / 0..*)** :Une recette contient plusieurs ingrédients et plusieurs ingrédients peuvent être dans une recette. Cependant, un ingrédient peut aussi être ajouté, mais se trouver pendant un moment sans recette.
+* **Une recette est composée d’ingrédients (1..* / 0..*)** : Une recette contient plusieurs ingrédients et plusieurs ingrédients peuvent être dans une recette. Cependant, un ingrédient peut aussi être ajouté, mais se trouver pendant un moment sans recette.
 
 
 Orthographe corrigée sur grammarly.com
