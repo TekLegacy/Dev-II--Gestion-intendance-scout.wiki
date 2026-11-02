@@ -1,7 +1,8 @@
 # Diagrammes de séquence
 
 # F-02 : Calcul du budget : (Hatim)
-<img width="689" height="572" alt="Diagramme_Sequence_F-02 drawio" src="https://github.com/user-attachments/assets/2245fc28-b69a-44ba-a090-e7f1b1c377e7" />
+<img width="1052" height="722" alt="Diagramme-sequence-f-02 drawio" src="https://github.com/user-attachments/assets/ef1152a7-8ba6-4fbd-9401-9612c051ca91" />
+
 
 ## Scénario nominal :
 
