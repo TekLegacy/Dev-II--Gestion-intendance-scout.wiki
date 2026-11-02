@@ -13,8 +13,8 @@ En cas de problème, seule la possibilité de voir la recette existante sera pos
 
 ### Déroulement :
 
-Mme Delhaye choisit la recette qu’elle aimerait cuisiner ; une fois choisie, le coût de la recette va être calculé (calcul_cout(recette)). Et sera également déduit du budget total affiché dans l’interface (deduire_cout() ). 
-Au niveau du menu, il va aussi y avoir la vérification de la présence d’un aliment frais ou non dans cette recette (contient_frais(recette)). Explication dans le diagramme de séquence de la F-04. 
+Mme Delhaye choisit la recette qu’elle aimerait cuisiner ; une fois choisie, le coût de la recette va être calculé (`calcul_cout(recette)`). Et sera également déduit du budget total affiché dans l’interface (`deduire_cout()`). 
+Au niveau du menu, il va aussi y avoir la vérification de la présence d’un aliment frais ou non dans cette recette (`contient_frais(recette)`). Explication dans le diagramme de séquence de la F-04. 
 L’interface va également afficher les quantités exactes à acheter provenant de la F-07 qui calcule les quantités. 
 
 ***
@@ -25,13 +25,13 @@ L’interface va également afficher les quantités exactes à acheter provenant
 
 - **Le calcul du coût de la recette :** le calcul du coût se trouve dans la partie menue car c’est là que la liste des recettes se trouve. La fonction va donc calculer en fonction de la recette choisie dans le menu. 
 
-Le retour est un float car les portions se font en fonction de l’âge ( D-02)
+Le retour est un `float` car les portions se font en fonction de l’âge ( D-02)
 
 - **Déduire le coût du budget :** Cela s’effectue une fois le calcul du coût de la recette choisie effectué. 
 
 - **La recette contient-elle du frais :** celle-ci est aussi tirée du menu, car nous regardons uniquement les ingrédients de la recette choisie dans le menu. 
 
-Le retour est un bool car cela nous retourne False en fonction de la présence d’un aliment frais ou non. 
+Le retour est un `bool` car cela nous retourne False en fonction de la présence d’un aliment frais ou non. 
 
 - **Le calcul des quantités :** se fait dans la dernière partie après avoir au minimum calculé le nombre de portions nécessaires. Celui-ci se fait à partir du camp car nous avons besoin de savoir le nombre de personnes.
 
