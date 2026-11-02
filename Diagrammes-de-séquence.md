@@ -23,3 +23,29 @@ Mme Delhaye saisit le nombre de personnes et met à jour le montant journalier v
 - **Le retour est un `float` :** Comme déclaré dans le diagramme de classes. Le message d’erreur n’a pas de type, car ce n’est pas une valeur directement calculée mais elle sera en `string`.
 - **Le bloc `alt` couvre les scénarios alternatifs :** La solution va déclencher la même réaction : le calcul s’arrête et le système va redemander une valeur correcte à Mme Delhaye.
 - **La précondition :** La durée et le montant journalier de l’année en cours sont déjà enregistrés. Les messages « saisit ou met à jour » servent donc à les modifier chaque année.
+
+
+# F-04 : Alerter la présence d’aliment frais : (Louis)
+<img width="692" height="642" alt="Diagramme_sequence_F-04" src="https://github.com/user-attachments/assets/1ef6eaee-c211-4e92-be76-77990b9a912f" />
+
+## Scénario nominal :
+
+**Ce diagramme suit le scénario nominal de la fiche F-04 :** Mme Delhaye choisi une recette et le système lui indique si celle-ci contient des produits frais ou non. 
+
+Le diagramme montre aussi le cas d’un échec, où d’une valeur manquante ou négative, le calcul s’arrête.
+
+***
+
+
+### Déroulement :
+Mme Delhaye choisi une recette via l'interface. Suite à cela, la solution appelle la fonction contient_frais() de la classe Menu. Si tout se passe bien, le système lui indique les aliments qui sont frais ou rien si il n'y en a pas. Sinon, elle affiche un message d'erreur.
+
+***
+
+
+### Choix de conception :
+- **La vérification est dans la classe `Menu` :** Qui possède les recettes et la fonction permettant de vérifier si les aliments sont frais.
+- **L’interface ne calcule rien :** Elle transmet les saisies de Mme Delhaye et affiche le résultat final.
+- **Le retour est une `liste` :** Comme déclaré dans le diagramme de classes. Le message d’erreur n’a pas de type, car ce n’est pas une valeur directement calculée mais elle sera en `string`.
+- **Le bloc `alt` couvre les scénarios alternatifs :** La solution va déclencher la même réaction : la vérification s’arrête et affichera un message d'erreur pour prévenir qu'il n'arrive pas à vérifier.
+- **La précondition :** Les recettes ont bien été créées et leurs ingrédients sont déjà enregistrés correctement.
