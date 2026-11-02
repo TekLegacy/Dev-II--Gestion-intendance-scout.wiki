@@ -1,7 +1,8 @@
 # Diagrammes de séquence
 
 ## F-01 : lister et choisir différentes recettes: (Antonin)
-<img width="1072" height="542" alt="Diagramme_sequance" src="https://github.com/user-attachments/assets/2ef4faa2-709f-4d01-b266-d7e548ead937" />
+
+<img width="1072" height="542" alt="Diagramme séquence F-01" src="https://github.com/user-attachments/assets/36c9e988-48d0-4b7b-9884-3267ab0292ac" />
 
 ### Scénario nominal :
 
