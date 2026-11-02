@@ -87,6 +87,42 @@ Permet de calculer automatiquement le budget total du camp à partir de la duré
 * **Exigences couvertes :** EF-02.1, EF-02.2, EF-02.3
 * **Données impliquées :** D-07, RM-02
 
+***
+
+
+## F-03 : Calculer le nombre de portions afin d’acheter les quantités exactes : (Nathan)
+
+**Résumé**
+
+Calculer automatiquement le nombre total de portions d’un repas en fonction du nombre de personnes et des différentes tranches d’âge, afin d’obtenir les quantités précises d’ingrédients à acheter.
+
+**Acteur**
+
+- Acteur principal : Madame Delhaye
+
+- Acteur secondaire : Aucun
+
+**Postconditions**
+
+- **En cas de succès** : Le nombre total de portions est calculé et affiché avec les quantités précises nécessaires.
+
+- **En cas d’échec** : Le nombre de portions ne peut pas être calculé.
+
+**Scénario nominal**
+
+1. Madame Delhaye sélectionne le nombre de personnes pour chaque tranche d’âge.
+2. L’application calcule le total des portions en appliquant les coefficients correspondants (D-02).
+3. La solution enregistre et affiche à Madame Delhaye le nombre total de portions ainsi que les quantités d’ingrédients à acheter.
+
+**Scénario alternatif**
+
+- La solution s’aperçoit que les tranches d’âges ne sont pas renseignées et demande à l’utilisateur de rentrer le nombre de personnes par tranche d’âge.
+
+**Traçabilité**
+
+- **Exigences couvertes** : EF-03.1, EF-03.2, EF-03.3
+
+- **Données impliquées** : D-02
 
 ***
 
