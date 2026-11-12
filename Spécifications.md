@@ -9,7 +9,7 @@ def calcul_cout(self, recette) -> float
 
 ### Pointeur vers le code :
 
-Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/classe.py)
+Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L167)
 , classe `Menu`, méthode `calcul_cout` (lignes 167 à 187).
 
 ### Valeurs d'entrée/sortie :
