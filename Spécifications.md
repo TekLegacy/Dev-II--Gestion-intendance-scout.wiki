@@ -66,3 +66,36 @@ Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-
    * la méthode retourne `False` si aucun ingrédient n'est frais
    * la méthode retourne False si la recette n'a aucun ingrédient
    * la recette n'est pas modifiée.
+
+
+## 3. `Menu.supprime_recette`
+
+### Signature :
+
+```python
+def supprime_recette(self, old_recette) -> str
+```
+
+### Pointeur vers le code :
+
+Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/classe.py)
+classe `Menu`, méthode `supprime_recette` (lignes 227 à 251).
+
+### Valeurs d'entrée/sortie :
+
+| Cas | Entrée | Sortie attendue |
+|---|---|---|
+| Menu vide | `self.all_recette = []`, `old_recette = R1` | `ValueError` |
+| Recette présente, seule | `self.all_recette = [R1]`, `old_recette = R1` | message de confirmation,   La liste contient rien |
+| Recette présente, en premier | `self.all_recette = [R1, R2]`, `old_recette = R1` | message de confirmation,   La liste contient `[R2]` |
+| Recette absente | `self.all_recette = [R1, R2]`, `old_recette = R3` | `ValueError` |
+
+### Spécification :
+
+* **PRE :**
+   * `self.all_recette` est une liste de recettes  
+
+
+* **POST :** 
+   * retourne un message de confirmation "old recette a bien été supprimé de la liste" si la suppression a réussi 
+   * si old_recette ne se trouve pas dans self.all_recette alors la méthode retourne ValuError "La recette n'existe pas dans le menu"
