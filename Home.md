@@ -24,4 +24,5 @@ Retrouvez ci-dessous l'ensemble de la documentation :
 *   **[Diagramme de Classes](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Diagramme-de-classes)**
     
 *   **[Diagrammes de Séquence](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Diagrammes-de-s%C3%A9quence)**
+*   **[Spécifications](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Sp%C3%A9cifications)**
     
