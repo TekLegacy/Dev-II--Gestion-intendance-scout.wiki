@@ -42,7 +42,7 @@ def contient_frais(self, recette) -> bool
 
 ### Pointeur vers le code :
 
-Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/classe.py)
+Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L189)
 , classe `Menu`, méthode `contient_frais` (lignes 189 à 211).
 
 
@@ -78,7 +78,7 @@ def supprime_recette(self, old_recette) -> str
 
 ### Pointeur vers le code :
 
-Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/classe.py)
+Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L228)
 classe `Menu`, méthode `supprime_recette` (lignes 227 à 251).
 
 ### Valeurs d'entrée/sortie :
