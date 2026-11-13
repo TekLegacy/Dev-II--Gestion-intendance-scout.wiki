@@ -63,7 +63,7 @@ Fichier : `classe.py`, classe `Menu`, méthode [`contient_frais`](https://github
 * **POST :** 
    * la méthode retourne `True` si au moins un ingrédient est frais 
    * la méthode retourne `False` si aucun ingrédient n'est frais
-   * la méthode retourne False si la recette n'a aucun ingrédient
+   * la méthode retourne `False` si la recette n'a aucun ingrédient
    * la recette n'est pas modifiée.
 
 
