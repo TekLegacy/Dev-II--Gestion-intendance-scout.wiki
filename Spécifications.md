@@ -114,11 +114,11 @@ Fichier : `main.py`
 
 ### Valeurs d'entrée/sortie :
 
-| Entrée :  | Sortie :  |
-|---|---|
-| |  |
-| |  |
-| |  |
+| Recette  | nombre_personne | Sortie :  |
+|---|---|---|
+| Pate Bolognaise   | 6 | 20 carottes, 30 tomates, 4 oignons,... |
+| Pate Bolognaise   | 0 | 'Aucune personne n'est présente au camp' |
+
 
 
 ### Spécification :
@@ -130,3 +130,42 @@ Calcul la quantité total d'ingredient pour une recette choisie.
 * **POST :** 
   * retourne un dictionnaire contenant chaque nom d'ingredient present dans la recette et la quantité a acheter pour la recette choisie en fonction du nombre de personnes présentes.
   * si nombre de personne est 0, retourne un message d'erreur disant que personne n'est present au camp.
+
+
+## 2. `def __init__(self,nom : str, prix : float, paquets : int, est_frais : bool)`
+
+### Signature :
+```python
+def __init__(self,nom : str, prix : float, paquets : int, est_frais : bool) -> None: 
+```
+
+### Pointeur vers le code :
+
+Fichier : `classe.py`, classe `Ingredient`,
+, fonction [`__init__(self,nom : str, prix : float, paquets : int, est_frais : bool)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/classe.py#L132), `(ligne 132 à 161)`.
+
+### Valeurs d'entrée/sortie :
+
+| nom | prix | paquets |  est_frais | Sortie :  |
+|---|---|---|---|---|
+| ' '    |  5  |  2 | ValueError("Le nom de l'ingrédient ne peut pas être vide.") |
+| 'Tomate' |  0  |  2 | ValueError("Le prix de l'ingrédient doit être un nombre plus grand que 0.")|
+| 'Tomate' |  -2 |  2 | ValueError("Le prix de l'ingrédient doit être un nombre plus grand que 0.")|
+| 'Tomate' |  3  |  0 | ValueError("Le nombre de paquets de l'ingrédient doit être un entier plus grand que 1.")|
+| 'Tomate' |  5  |  2 | None (ajoute fait)|
+
+### Spécification :
+Constructeur de la classe Ingredient. 
+* **PRE :** 
+   * nom est une chaîne de caractères représentant le nom de l'ingrédient 
+                Attention: le nom ne peut pas être une chaine vide
+   * prix est un nombre flottant représentant le prix de l'ingrédient 
+                Attention: le prix doit etre plus grand que 0     
+   * paquets est un entier représentant le nombre de paquets de l'ingrédient 
+                Attention: le nombre de paquets doit etre plus grand ou egal a 1 
+   * est_frais est un booléen indiquant si l'ingrédient est frais ou non
+
+* **POST :** 
+   * Un object Ingredient est crée avec les quatre attributs valide correspond aux argument nom, prix, paquets et est_frais. 
+
+
