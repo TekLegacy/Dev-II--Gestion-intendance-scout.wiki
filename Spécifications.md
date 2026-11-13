@@ -168,4 +168,33 @@ Constructeur de la classe Ingredient.
 * **POST :** 
    * Un object Ingredient est crée avec les quatre attributs valide correspond aux argument nom, prix, paquets et est_frais. 
 
+## 3. `ajout_recette(self, new_recette)`
+
+### Signature :
+```python
+def ajout_recette(self, new_recette) -> str: 
+```
+
+### Pointeur vers le code :
+
+Fichier : `classe.py`, classe `Menu` , 
+, fonction [`ajout_recette(self, new_recette)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L226), `(ligne 226 à 241)`.
+
+### Valeurs d'entrée/sortie :
+
+| Menu  | new recette | Sortie :  |
+|---|---|---|
+| burger, hachis Parmentier  | bolognaise | 'La recette a bien été ajouté au menu'|
+| burger, bolognaise  | bolognaise  | ValueError("La recette existe déjà dans le menu.")|
+
+
+
+### Spécification :
+ Ajout d'une recette au menu. 
+* **PRE :** 
+   * new_recette est un objet Recette qui correspond a la recette que l'on veut ajouter.
+    
+* **POST :** 
+  * si new_recette existe deja aux menu on retourne 'erreur'.  (EXCEPTION ValueError)
+  * si new_recette n'existe pas au menu on l'ajoute et on retourne 'La recette a bien été ajouté au menu' 
 
