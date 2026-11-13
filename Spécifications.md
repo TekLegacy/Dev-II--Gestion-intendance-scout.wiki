@@ -10,7 +10,7 @@ def calcul_cout(self, recette) -> float
 ### Pointeur vers le code :
 
 Fichier : `classe.py`, classe `Menu`, 
-méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/classe.py#L180) (lignes 180 à 200).
+méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L180) (lignes 180 à 200).
 
 ### Valeurs d'entrée/sortie :
 
@@ -42,7 +42,7 @@ def contient_frais(self, recette) -> bool
 
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Menu`, méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/classe.py#L202) (lignes 202 à 224).
+Fichier : `classe.py`, classe `Menu`, méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L202) (lignes 202 à 224).
 
 
 ### Valeurs d'entrée/sortie :
@@ -78,7 +78,7 @@ def supprime_recette(self, old_recette) -> str
 ### Pointeur vers le code :
 
 Fichier : `classe.py`, classe `Menu`, 
-méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/classe.py#L241) (lignes 241 à 265).
+méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L243) (lignes 243 à 267).
 
 ### Valeurs d'entrée/sortie :
 
@@ -110,7 +110,7 @@ def calcul_quantite(recette, nombre_personnes) -> dict:
 ### Pointeur vers le code :
 
 Fichier : `main.py`
-, fonction [`calcul_quantite(recette, nombre_personne)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/main.py#L37), `(ligne 37 à 56)`.
+, fonction [`calcul_quantite(recette, nombre_personne)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/main.py#L37), `(ligne 37 à 56)`.
 
 ### Valeurs d'entrée/sortie :
 
@@ -142,7 +142,7 @@ def __init__(self,nom : str, prix : float, paquets : int, est_frais : bool) -> N
 ### Pointeur vers le code :
 
 Fichier : `classe.py`, classe `Ingredient`,
-, fonction [`__init__(self,nom : str, prix : float, paquets : int, est_frais : bool)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/classe.py#L132), `(ligne 132 à 161)`.
+, fonction [`__init__(self,nom : str, prix : float, paquets : int, est_frais : bool)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L133), `(ligne 133 à 161)`.
 
 ### Valeurs d'entrée/sortie :
 
