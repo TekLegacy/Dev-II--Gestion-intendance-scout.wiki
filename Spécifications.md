@@ -99,3 +99,13 @@ classe `Menu`, méthode `supprime_recette` (lignes 227 à 251).
 * **POST :** 
    * retourne un message de confirmation **" `old recette` a bien été supprimé de la liste"** si la suppression a réussi 
    * si `old_recette` ne se trouve pas dans `self.all_recette` alors la méthode retourne `ValuError` **"La recette n'existe pas dans le menu"**
+
+# _Fonteyn Antonin_
+## 1. `calcul_quantite(recette, nombre_personnes)`
+
+### Signature :
+```python
+def calcul_quantite(recette, nombre_personnes) -> dict: 
+```
+
+### Pointeur vers le code :
