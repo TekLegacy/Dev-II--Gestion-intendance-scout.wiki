@@ -267,3 +267,141 @@ Supprime l'ingrédient avec le nom "ingre" de la liste ingrédient
   * ne retourne rien
   * supprime l'ingrédient de la liste
   * si l'ingrédient n'est pas dans la liste, ne fait rien
+
+
+# _Meeùs Nathan_
+
+# _Classe Camp_
+
+## 1. `Camp.__init__` (Constructeur)
+
+### Signature :
+
+```python
+def __init__(self, nb_jours : int = 12, nb_personnes_total : int = 0, budget_jour_personne : float = 6.5, nb_pers_tranche : list = [0, 0, 0]) -> None
+```
+
+### Pointeur vers le code :
+
+Fichier : `classe.py`, classe `Camp`, constructeur `__init__`.
+
+### Valeurs d'entrée/sortie :
+
+| Entrées | Sortie / Effet |
+|---|---|
+| `nb_jours=12`, `nb_personnes_total=10`, `budget_jour_personne=6.5`, `nb_pers_tranche=[4, 4, 2]` | Crée un objet `Camp` avec un budget calculé de $12 \times 10 \times 6.5 = 780.0$ |
+| Valeurs par défaut (`nb_jours=12`, `nb_personnes_total=0`, etc.) | Crée un objet `Camp` avec un budget initial de `0.0` |
+
+### Spécification :
+
+- **PRE :** 
+  * `nb_jours` est un entier représentant le nombre de jours du camp
+  * `nb_personnes_total` est un entier représentant le nombre total de personnes au camp
+  * `budget_jour_personne` est un float représentant le budget par jour et par personne
+  * `nb_pers_tranche` est une liste de trois entiers représentant le nombre de personnes dans chaque tranche d'âge
+
+- **POST :** 
+  * Un objet `Camp` est créé avec les attributs `nb_jours`, `nb_personnes_total`, `budget_jour_personne`, `nb_pers_tranche` et `budget`.
+  * Le budget initial est initialisé par le produit de `nb_jours`, `nb_personnes_total` et `budget_jour_personne`.
+
+
+---
+
+
+## 2. `Camp.calcule_portion`
+
+### Signature :
+
+```python
+@property
+def calcule_portion(self) -> float
+```
+
+### Pointeur vers le code :
+
+Fichier : `classe.py`, classe `Camp`, propriété [`calcule_portion`](https://github.com/...#L...).
+
+### Valeurs d'entrée/sortie :
+
+| Entrée : `self.__nb_pers_tranche` | Sortie : `portion` (float) |
+|---|---|
+| `[0, 0, 0]` | `0.0` |
+| `[10, 0, 0]` | `8.0` *(10 × 0.8)* |
+| `[5, 5, 5]` | `14.5` *(5×0.8 + 5×1 + 5×1.1)* |
+
+### Spécification :
+
+- **PRE :** 
+  * `self.__nb_pers_tranche` est une liste de trois entiers représentant le nombre de personnes dans chaque tranche d'âge.
+
+- **POST :** 
+  * Retourne un `float` représentant la portion totale de nourriture nécessaire pour le camp en fonction des tranches d'âge.
+  * L'état de l'objet n'est pas modifié.
+
+
+---
+
+
+## 3. `Camp.budget` (Getter)
+
+### Signature :
+
+```python
+@property
+def budget(self) -> float
+```
+
+### Pointeur vers le code :
+
+Fichier : `classe.py`, classe `Camp`, getter [`budget`](https://github.com/...#L...).
+
+### Valeurs d'entrée/sortie :
+
+| État de l'objet | Sortie attendue : `float` |
+|---|---|
+| Camp initialisé avec un budget de `780.0` | `780.0` |
+| Camp initialisé avec un budget de `0` | `0.0` |
+
+### Spécification :
+
+- **PRE :** 
+  * L'objet `Camp` est instancié.
+
+- **POST :** 
+  * Retourne la valeur actuelle du budget du camp sous forme de `float`.
+  * L'objet n'est pas modifié.
+
+
+---
+
+
+## 4. `Camp.deduire_cout` (Setter)
+
+### Signature :
+
+```python
+@budget.setter
+def deduire_cout(self, cout: float) -> None
+```
+
+### Pointeur vers le code :
+
+Fichier : `classe.py`, classe `Camp`, setter [`deduire_cout`](https://github.com/...#L...).
+
+### Valeurs d'entrée/sortie :
+
+| Cas | Entrées (`self.budget`, `cout`) | Sortie / Effet attendu |
+|---|---|---|
+| Budget suffisant | `self.budget = 100.0`, `cout = 30.0` | Met à jour `self.budget` à `70.0` |
+| Budget égal au coût | `self.budget = 50.0`, `cout = 50.0` | Met à jour `self.budget` à `0.0` |
+| Budget insuffisant | `self.budget = 20.0`, `cout = 50.0` | Affiche *"Budget insuffisant pour déduire ce coût."*, le budget reste inchangé |
+
+### Spécification :
+
+- **PRE :** 
+  * `cout` est un nombre de type `float` représentant le coût d'une recette.
+  * Le budget disponible doit idéalement être supérieur ou égal au coût.
+
+- **POST :** 
+  * Si le budget est suffisant (`self.budget >= cout`), l'attribut du budget est mis à jour en soustrayant le coût.
+  * Si le coût est supérieur au budget, un message d'avertissement est affiché et le budget n'est pas modifié négativement.
