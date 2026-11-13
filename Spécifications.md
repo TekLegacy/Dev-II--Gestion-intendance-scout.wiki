@@ -148,11 +148,11 @@ Fichier : `classe.py`, classe `Ingredient`,
 
 | nom | prix | paquets |  est_frais | Sortie :  |
 |---|---|---|---|---|
-| ' '    |  5  |  2 | ValueError("Le nom de l'ingrédient ne peut pas être vide.") |
-| 'Tomate' |  0  |  2 | ValueError("Le prix de l'ingrédient doit être un nombre plus grand que 0.")|
-| 'Tomate' |  -2 |  2 | ValueError("Le prix de l'ingrédient doit être un nombre plus grand que 0.")|
-| 'Tomate' |  3  |  0 | ValueError("Le nombre de paquets de l'ingrédient doit être un entier plus grand que 1.")|
-| 'Tomate' |  5  |  2 | None (ajoute fait)|
+| ' '    |  5  |  2 | True| ValueError("Le nom de l'ingrédient ne peut pas être vide.") |
+| 'Tomate' |  0  |  2 | True | ValueError("Le prix de l'ingrédient doit être un nombre plus grand que 0.")|
+| 'Tomate' |  -2 |  2 | True | ValueError("Le prix de l'ingrédient doit être un nombre plus grand que 0.")|
+| 'Tomate' |  3  |  0 | True |ValueError("Le nombre de paquets de l'ingrédient doit être un entier plus grand que 1.")|
+| 'Tomate' |  5  |  2 | True | None (ajoute fait)|
 
 ### Spécification :
 Constructeur de la classe Ingredient. 
