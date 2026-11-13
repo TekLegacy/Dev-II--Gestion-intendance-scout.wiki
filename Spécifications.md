@@ -111,4 +111,4 @@ def calcul_quantite(recette, nombre_personnes) -> dict:
 ### Pointeur vers le code :
 
 Fichier : `main.py`
-, méthode [`calcul_quantite(recette, nombre_personne)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/main.py#L37).
+, fonction [`calcul_quantite(recette, nombre_personne)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/main.py#L37), (ligne 37).
