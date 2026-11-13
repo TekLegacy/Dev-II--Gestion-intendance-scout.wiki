@@ -250,10 +250,10 @@ Fichier : `classe.py`
 ### Valeurs d'entrée/sortie :
 
 | ingre | Sortie :  |
-|---|---|---|---|---|
+|---|---|
 | Pate | ingredient Pate supprimé de la liste ingredient  |
 | Bolo | ingredient Bolo supprimé de la liste ingredient |
-| Pate | 1.0 | 1 | False | Ingredient Pate n'est pas dans ingredient |
+| Pate | Ingredient Pate n'est pas dans ingredient |
 
 
 
