@@ -10,7 +10,7 @@ def calcul_cout(self, recette) -> float
 ### Pointeur vers le code :
 
 Fichier : `classe.py`, classe `Menu`, 
-méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L167) (lignes 167 à 187).
+méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/classe.py#L180) (lignes 180 à 200).
 
 ### Valeurs d'entrée/sortie :
 
@@ -42,7 +42,7 @@ def contient_frais(self, recette) -> bool
 
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Menu`, méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L189) (lignes 189 à 211).
+Fichier : `classe.py`, classe `Menu`, méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/classe.py#L202) (lignes 202 à 224).
 
 
 ### Valeurs d'entrée/sortie :
@@ -78,7 +78,7 @@ def supprime_recette(self, old_recette) -> str
 ### Pointeur vers le code :
 
 Fichier : `classe.py`, classe `Menu`, 
-méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L228) (lignes 227 à 251).
+méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/classe.py#L241) (lignes 241 à 265).
 
 ### Valeurs d'entrée/sortie :
 
@@ -110,7 +110,7 @@ def calcul_quantite(recette, nombre_personnes) -> dict:
 ### Pointeur vers le code :
 
 Fichier : `main.py`
-, fonction [`calcul_quantite(recette, nombre_personne)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/main.py#L37), `(ligne 37)`.
+, fonction [`calcul_quantite(recette, nombre_personne)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/9549a59cec3be8118eb15261ad8b3cb614caa799/main.py#L37), `(ligne 37 à 56)`.
 
 ### Valeurs d'entrée/sortie :
 
