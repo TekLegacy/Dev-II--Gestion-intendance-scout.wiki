@@ -198,3 +198,72 @@ Fichier : `classe.py`, classe `Menu` ,
   * si new_recette existe deja aux menu on retourne 'erreur'.  (EXCEPTION ValueError)
   * si new_recette n'existe pas au menu on l'ajoute et on retourne 'La recette a bien été ajouté au menu' 
 
+
+# _Vanlippevelde Louis_
+## 1. `ajout_ingrediant`
+
+### Signature :
+```python
+def ajout_ingredient(self, nom, prix, paquet, est_frais) -> None: 
+```
+
+### Pointeur vers le code :
+
+Fichier : `classe.py`
+, fonction [`ajout_ingredient(self, nom, prix, paquet, est_frais)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L83), `(ligne 83 à 105)`.
+
+### Valeurs d'entrée/sortie :
+
+| nom | prix | paquet | est_frais | Sortie :  |
+|---|---|---|---|---|
+| Pate | 1.5 | 2 | False | Ajout de l'ingrédiant Pate à la liste ingrédient |
+| Bolo | 10.0 | 1 | True | Ajout de l'ingrédiant Bolo à la liste ingrédient |
+| Pate | 1.0 | 1 | False | Ingredient Pate déjà dans ingredient |
+
+
+
+### Spécification :
+Crée un nouvelle objet ingrédient et l'ajoute à la liste ingrédient
+* **PRE :** 
+   * nom est un string non vide
+   * prix est un float plus grand que 0
+   * paquet est un integer plus grand que 0
+   * est_frais est un booléen
+
+* **POST :** 
+  * ne retourne rien
+  * si la liste Ingrédient fait le taille de nbr_ingredients, rajoute le nouvel ingrédient à la liste et augmente nbr_ingrédients de 1
+  * si la taille de la liste ingrédient est plus petite que nbr_ingrédients, rajoute le nouvel ingrédient à la liste
+
+## 2. `supprimer_ingredient`
+
+### Signature :
+```python
+def supprimer_ingrediant(self, ingre) -> None: 
+```
+
+### Pointeur vers le code :
+
+Fichier : `classe.py`
+, fonction [`supprimer_ingrediant(self, ingre)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L108), `(ligne 108 à 126)`.
+
+### Valeurs d'entrée/sortie :
+
+| ingre | Sortie :  |
+|---|---|---|---|---|
+| Pate | ingredient Pate supprimé de la liste ingredient  |
+| Bolo | ingredient Bolo supprimé de la liste ingredient |
+| Pate | 1.0 | 1 | False | Ingredient Pate n'est pas dans ingredient |
+
+
+
+### Spécification :
+Supprime l'ingrédient avec le nom "ingre" de la liste ingrédient
+* **PRE :** 
+   * ingre est un string non vide
+   * la liste ingrédient ne peut pas être vide
+
+* **POST :** 
+  * ne retourne rien
+  * supprime l'ingrédient de la liste
+  * si l'ingrédient n'est pas dans la liste, ne fait rien
