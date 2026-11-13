@@ -9,8 +9,8 @@ def calcul_cout(self, recette) -> float
 
 ### Pointeur vers le code :
 
-Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L167)
-, classe `Menu`, méthode `calcul_cout` (lignes 167 à 187).
+Fichier : `classe.py`, classe `Menu`, 
+méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L167) (lignes 167 à 187).
 
 ### Valeurs d'entrée/sortie :
 
@@ -42,8 +42,7 @@ def contient_frais(self, recette) -> bool
 
 ### Pointeur vers le code :
 
-Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L189)
-, classe `Menu`, méthode `contient_frais` (lignes 189 à 211).
+Fichier : `classe.py`, classe `Menu`, méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L189) (lignes 189 à 211).
 
 
 ### Valeurs d'entrée/sortie :
@@ -78,8 +77,8 @@ def supprime_recette(self, old_recette) -> str
 
 ### Pointeur vers le code :
 
-Fichier : [`classe.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L228)
-classe `Menu`, méthode `supprime_recette` (lignes 227 à 251).
+Fichier : `classe.py`, classe `Menu`, 
+méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/classe.py#L228) (lignes 227 à 251).
 
 ### Valeurs d'entrée/sortie :
 
