@@ -111,4 +111,23 @@ def calcul_quantite(recette, nombre_personnes) -> dict:
 ### Pointeur vers le code :
 
 Fichier : `main.py`
-, fonction [`calcul_quantite(recette, nombre_personne)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/main.py#L37), (ligne 37).
+, fonction [`calcul_quantite(recette, nombre_personne)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/6df6b916356e41024f8c7bdf41c7f124d59570de/main.py#L37), `(ligne 37)`.
+
+### Valeurs d'entrée/sortie :
+
+| Entrée :  | Sortie :  |
+|---|---|
+| |  |
+| |  |
+| |  |
+
+
+### Spécification :
+Calcul la quantité total d'ingredient pour une recette choisie.
+* **PRE :** 
+   * recette est une objet RECETTE correspond a la recette choisie.
+   * nombre_personne est un entier provenant de la classe CAMP correspond au nombre total de personne présente au camp.  
+
+* **POST :** 
+  * retourne un dictionnaire contenant chaque nom d'ingredient present dans la recette et la quantité a acheter pour la recette choisie en fonction du nombre de personnes présentes.
+  * si nombre de personne est 0, retourne un message d'erreur disant que personne n'est present au camp.
