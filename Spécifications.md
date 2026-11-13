@@ -109,3 +109,6 @@ def calcul_quantite(recette, nombre_personnes) -> dict:
 ```
 
 ### Pointeur vers le code :
+
+Fichier : `main.py`
+, méthode `calcul_cout`().
