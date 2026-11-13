@@ -271,7 +271,6 @@ Supprime l'ingrédient avec le nom "ingre" de la liste ingrédient
 
 # _Meeùs Nathan_
 
-# _Classe Camp_
 
 ## 1. `Camp.__init__` (Constructeur)
 
