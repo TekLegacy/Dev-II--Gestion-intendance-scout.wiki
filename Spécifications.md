@@ -341,7 +341,7 @@ Fichier : `classe.py`, classe `Camp`, propriété [`calcule_portion`](https://gi
 
 
 
-## 3. `Camp.deduire_cout` (Setter)
+## 3. `Camp.deduire_cout`
 
 ### Signature :
 
