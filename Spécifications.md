@@ -282,7 +282,7 @@ def __init__(self, nb_jours : int = 12, nb_personnes_total : int = 0, budget_jou
 
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Camp`, constructeur `__init__`.
+Fichier : `classe.py`, classe `Camp`, propriété [`__init__`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L4).
 
 ### Valeurs d'entrée/sortie :
 
@@ -318,7 +318,7 @@ def calcule_portion(self) -> float
 
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Camp`, propriété [`calcule_portion`](https://github.com/...#L...).
+Fichier : `classe.py`, classe `Camp`, propriété [`calcule_portion`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L24).
 
 ### Valeurs d'entrée/sortie :
 
@@ -341,40 +341,8 @@ Fichier : `classe.py`, classe `Camp`, propriété [`calcule_portion`](https://gi
 ---
 
 
-## 3. `Camp.budget` (Getter)
 
-### Signature :
-
-```python
-@property
-def budget(self) -> float
-```
-
-### Pointeur vers le code :
-
-Fichier : `classe.py`, classe `Camp`, getter [`budget`](https://github.com/...#L...).
-
-### Valeurs d'entrée/sortie :
-
-| État de l'objet | Sortie attendue : `float` |
-|---|---|
-| Camp initialisé avec un budget de `780.0` | `780.0` |
-| Camp initialisé avec un budget de `0` | `0.0` |
-
-### Spécification :
-
-- **PRE :** 
-  * L'objet `Camp` est instancié.
-
-- **POST :** 
-  * Retourne la valeur actuelle du budget du camp sous forme de `float`.
-  * L'objet n'est pas modifié.
-
-
----
-
-
-## 4. `Camp.deduire_cout` (Setter)
+## 3. `Camp.deduire_cout` (Setter)
 
 ### Signature :
 
@@ -385,7 +353,7 @@ def deduire_cout(self, cout: float) -> None
 
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Camp`, setter [`deduire_cout`](https://github.com/...#L...).
+Fichier : `classe.py`, classe `Camp`, setter [`deduire_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L45).
 
 ### Valeurs d'entrée/sortie :
 
