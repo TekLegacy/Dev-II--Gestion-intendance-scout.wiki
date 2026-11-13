@@ -312,7 +312,6 @@ Fichier : `classe.py`, classe `Camp`, propriété [`__init__`](https://github.co
 ### Signature :
 
 ```python
-@property
 def calcule_portion(self) -> float
 ```
 
