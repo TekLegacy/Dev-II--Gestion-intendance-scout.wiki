@@ -346,7 +346,6 @@ Fichier : `classe.py`, classe `Camp`, propriété [`calcule_portion`](https://gi
 ### Signature :
 
 ```python
-@budget.setter
 def deduire_cout(self, cout: float) -> None
 ```
 
