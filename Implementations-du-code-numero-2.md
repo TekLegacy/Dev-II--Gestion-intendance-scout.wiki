@@ -1,6 +1,6 @@
 Suite à notre démonstration de MVP, nous avons envisagé d’implémenter des fonctionnalités en plus afin d’avancer dans le projet.
 
-##Fichier de recette : 
+## Fichier de recette : 
 
 Un fichier JSON sera créé afin de pouvoir mettre en mémoire toutes les recettes créées ainsi que tous les ingrédients qui les composent.
 
