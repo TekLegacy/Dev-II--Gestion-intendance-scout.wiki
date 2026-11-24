@@ -14,7 +14,7 @@ Un fichier JSON sera créé afin de pouvoir mettre en mémoire toutes les recett
 
 * **contient_frais** : Une première itération de la fonction frais a été réalisée ; celle-ci permet de vérifier si la recette contient des aliments frais.
 
-* **ajout_recette(self, nom_recette, nbr_ingredient) **: une première itération de la fonction ajouter recette a été écrite. Celle-ci permet d’ajouter une recette au menu. Une deuxième itération devra être faite afin de pouvoir gérer le fait d’ajouter cette recette dans le fichier JSON.
+* **ajout_recette(self, nom_recette, nbr_ingredient)** : une première itération de la fonction ajouter recette a été écrite. Celle-ci permet d’ajouter une recette au menu. Une deuxième itération devra être faite afin de pouvoir gérer le fait d’ajouter cette recette dans le fichier JSON.
 
 * **supprime_recette(self, old_recette)** : une première itération de la fonction supprimer recette a été écrite ; celle-ci permet de supprimer une recette du menu. Une deuxième itération devra être faite afin de pouvoir gérer le fait de supprimer cette recette dans le fichier JSON.
 
