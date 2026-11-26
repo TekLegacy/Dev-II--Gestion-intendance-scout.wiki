@@ -10,3 +10,18 @@ En TUI, nous avons également rajouté la possibilité d’ajouter et de supprim
 
 
 # Compte rendu de cette deuxième presentation : 
+
+Suite a notre présentations avec le stagiaire, voici les différents éléments que nous pouvons ressortir de cette présentation :
+
+* **Touche ENTER** : Nous avons ressorti la possibilité de pouvoir valider les valeurs, dans les cases input , grâce à la touche ENTER du clavier. Cela ajouterait un gros plus au projet car cela serait plus instinctif pour l'utilisateur d'avoir cette fonctionnalité. 
+
+* **Message d'erreur** : Ajouter les différents messages d'erreur dans l'interface graphique est à rajouter aussi car si nous encodons une mauvaise valeur rien n'est affiché dans l'interface. Le fait d'afficher le message d'erreur dans l'interface permet de savoir pourquoi rien ne se passe ou quel est le problème. 
+
+Actuellement les messages d'erreur sont inscrits dans notre terminal.  
+
+* **Gestion des recettes et ingrédients** : Dans notre TUI, nous avons commencé à implémenter la fonctionnalité pour ajouter et supprimer des recettes et ingrédients. On nous a conseillé de bien faire attention a ne pas surcharger la page avec des boutons une fois que nous allons implanter ces fonctionnalités dans la GUI. 
+Cela doit rester clair afin d'avoir un gain de temps et donc avoir le moins de boutons possible. 
+
+* **Gestion des recettes** :   
+
+  
