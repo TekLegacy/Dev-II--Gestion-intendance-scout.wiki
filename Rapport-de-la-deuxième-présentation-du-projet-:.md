@@ -17,7 +17,7 @@ Suite à notre présentation avec le stagiaire, voici les différents éléments
 
 * **Message d'erreur** : Ajouter les différents messages d’erreur dans l’interface graphique est à rajouter aussi, car si nous encodons une mauvaise valeur, rien n’est affiché dans l’interface. Le fait d’afficher le message d’erreur dans l’interface permet de savoir pourquoi rien ne se passe ou quel est le problème.
 
-Actuellement, les messages d'erreur sont inscrits dans notre terminal.  
+    Actuellement, les messages d'erreur sont inscrits dans notre terminal.  
 
 * **Gestion des recettes et ingrédients** : Dans notre TUI, nous avons commencé à implémenter la fonctionnalité pour ajouter et supprimer des recettes et ingrédients. On nous a conseillé de bien faire attention à ne pas surcharger la page avec des boutons une fois que nous allons implémenter ces fonctionnalités dans la GUI.
 Cela doit rester clair afin d’avoir un gain de temps et donc avoir le moins de boutons possible.
@@ -29,8 +29,8 @@ Cela doit rester clair afin d’avoir un gain de temps et donc avoir le moins de
 * **Fonctionnalité supplémentaires** : La cliente (stagiaire) nous a demandé de pouvoir gérer le fait d’accueillir les parents un jour, par exemple, ce qui implique de devoir modifier le nombre de personnes pour les recettes.
 Celle-ci est aussi réalisable, car nous pouvons revenir sur la sélection du nombre de participants au camp.
 
-Attention : Nous ne serons pas encore au budget , c’est ce qu’il faudra faire attention à ne pas modifier pour cette fonctionnalité.  (Q-O supplémentaire)
-Et il faut bien évidemment, au fur et à mesure de l’avancement, garder cette fonctionnalité dans notre code.
+    Attention : Nous ne serons pas encore au budget , c’est ce qu’il faudra faire attention à ne pas modifier pour cette fonctionnalité.         (Q-O supplémentaire)
+    Et il faut bien évidemment, au fur et à mesure de l’avancement, garder cette fonctionnalité dans notre code.
  
 
 
