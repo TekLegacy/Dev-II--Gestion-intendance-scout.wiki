@@ -29,7 +29,8 @@ Cela doit rester clair afin d’avoir un gain de temps et donc avoir le moins de
 * **Fonctionnalité supplémentaires** : La cliente (stagiaire) nous a demandé de pouvoir gérer le fait d’accueillir les parents un jour, par exemple, ce qui implique de devoir modifier le nombre de personnes pour les recettes.
 Celle-ci est aussi réalisable, car nous pouvons revenir sur la sélection du nombre de participants au camp.
 
-    Attention : Nous ne serons pas encore au budget , c’est ce qu’il faudra faire attention à ne pas modifier pour cette fonctionnalité.         (Q-O supplémentaire)
+    Attention : Nous ne serons pas encore au budget , c’est ce qu’il faudra faire attention à ne pas modifier pour cette fonctionnalité.         (Q-O supplémentaire). 
+
     Et il faut bien évidemment, au fur et à mesure de l’avancement, garder cette fonctionnalité dans notre code.
  
 
