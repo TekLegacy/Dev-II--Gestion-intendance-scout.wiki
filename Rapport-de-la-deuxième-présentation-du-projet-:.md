@@ -33,4 +33,8 @@ Attention : Nous ne serons pas encore au budget , c’est ce qu’il faudra fair
 Et il faut bien évidemment, au fur et à mesure de l’avancement, garder cette fonctionnalité dans notre code.
  
 
+
+
+Orthographe corriger sur Grammarly.com. 
+
   
