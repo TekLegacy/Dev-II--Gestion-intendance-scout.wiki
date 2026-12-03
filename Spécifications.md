@@ -20,6 +20,18 @@ méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance
 | Un ingrédient | un ingrédient avec un prix de 1.2 | `1.2` |
 | Deux ingrédients | deux ingrédients avec des prix 2.5 et 3.0 | `5.5` |
 
+
+### Spécification :
+
+* **PRE :** 
+   * `recette.ingredient` est une liste d'`Ingredient`
+   * Le prix de chaque ingrédient est un nombre positif.
+
+* **POST :** 
+  * La méthode retourne la somme des prix de tous les ingrédients 
+  * La méthode retourne `0` si la recette n'a pas d'ingrédient
+  * La liste `recette.ingredient` n'est pas modifiée.
+
 ### Pointeur vers le Test Unitaire :
 Fichier : [`TestCaculCout.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestCaculCout.py)
 
@@ -33,18 +45,6 @@ Fichier : [`TestCaculCout.py`](https://github.com/TekLegacy/Dev-II--Gestion-inte
 | 4 | Recette après calcul | ingrédients inchangés |
 
 ---
-
-
-### Spécification :
-
-* **PRE :** 
-   * `recette.ingredient` est une liste d'`Ingredient`
-   * Le prix de chaque ingrédient est un nombre positif.
-
-* **POST :** 
-  * La méthode retourne la somme des prix de tous les ingrédients 
-  * La méthode retourne `0` si la recette n'a pas d'ingrédient
-  * La liste `recette.ingredient` n'est pas modifiée.
 
 
 ## 2. `Menu.contient_frais`
