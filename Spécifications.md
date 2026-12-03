@@ -42,7 +42,7 @@ Fichier : [`TestCaculCout.py`](https://github.com/TekLegacy/Dev-II--Gestion-inte
 | 1 | Recette sans ingrédient | `0` |
 | 2 | Un ingrédient (prix 2.0, paquets 3) | `6.0` |
 | 3 | Deux ingrédients (3.0 + 3.0) | `6.0` |
-| 4 | Recette après calcul | ingrédients inchangés |
+| 4 | Recette après calcul | ingrédients inchangés ou validation du test |
 
 ---
 
