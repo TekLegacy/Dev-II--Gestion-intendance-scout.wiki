@@ -14,11 +14,26 @@ méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance
 
 ### Valeurs d'entrée/sortie :
 
-| Entrée : `recette.ingredient` | Sortie : `cout` |
-|---|---|
-| [ ] (aucun ingrédient) | `0` |
-| un ingrédient de prix 1.2 | `1.2` |
-| deux ingrédients de prix 2.5 et 3.0 | `5.5` |
+| Cas | Entrée : `recette.ingredient` | Sortie : `cout` |
+|---|---|---|
+| Aucun ingrédient | [ ] (aucun ingrédient) | `0` |
+| Un ingrédient | un ingrédient avec un prix de 1.2 | `1.2` |
+| Deux ingrédients | deux ingrédients avec des prix 2.5 et 3.0 | `5.5` |
+
+### Pointeur vers le Test Unitaire :
+Fichier : [`TestCaculCout.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestCaculCout.py)
+
+**Utilité :** Ce test vérifie tout les cas possible sur le calcul du coût d'une recette dans les cas normaux (vide, un ingrédient ou plusieurs ingrédients) mais aussi qu'il vérifie le fait que la méthode ne modifie pas la recette.
+
+| Test | Cas testé | Résultat attendu |
+|---|---|---|
+| 1 | Recette sans ingrédient | `0` |
+| 2 | Un ingrédient (prix 2.0, paquets 3) | `6.0` |
+| 3 | Deux ingrédients (3.0 + 3.0) | `6.0` |
+| 4 | Recette après calcul | ingrédients inchangés |
+
+---
+
 
 ### Spécification :
 
