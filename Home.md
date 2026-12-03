@@ -25,11 +25,10 @@ Retrouvez ci-dessous l'ensemble de la documentation :
     
 *   **[Diagrammes de Séquence](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Diagrammes-de-s%C3%A9quence)**
 
-*   **[Spécifications](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Sp%C3%A9cifications)**
+*   **[Spécifications / Tests unitaires](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Sp%C3%A9cifications-et-Tests-unitaires)**
 
 *   **[Compte rendu après la MVP ](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Implementations-du-code-numero-2)**
 
 *   **[Compte rendu avec la cliente de la première version ](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Rapport-de-la-deuxi%C3%A8me-pr%C3%A9sentation-du-projet-:)**
 
-*   **[Tests unitaires](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Tests-unitaires)**
     
