@@ -176,6 +176,9 @@ Calcul la quantité total d'ingredient pour une recette choisie.
   * retourne un dictionnaire contenant chaque nom d'ingredient present dans la recette et la quantité a acheter pour la recette choisie en fonction du nombre de personnes présentes.
   * si nombre de personne est 0, retourne un message d'erreur disant que personne n'est present au camp.
 
+### Pointeur vers le code :
+
+
 
 ## 2. `def __init__(self,nom : str, prix : float, paquets : int, est_frais : bool)`
 
@@ -213,6 +216,9 @@ Constructeur de la classe Ingredient.
 * **POST :** 
    * Un object Ingredient est crée avec les quatre attributs valide correspond aux argument nom, prix, paquets et est_frais. 
 
+### Pointeur vers le code :
+
+
 ## 3. `ajout_recette(self, new_recette)`
 
 ### Signature :
@@ -242,6 +248,9 @@ Fichier : `classe.py`, classe `Menu` ,
 * **POST :** 
   * si new_recette existe deja aux menu on retourne 'erreur'.  (EXCEPTION ValueError)
   * si new_recette n'existe pas au menu on l'ajoute et on retourne 'La recette a bien été ajouté au menu' 
+
+### Pointeur vers le code :
+
 
 
 # _Vanlippevelde Louis_
