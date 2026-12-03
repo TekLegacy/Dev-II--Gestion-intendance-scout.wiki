@@ -112,10 +112,10 @@ méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-inten
 
 | Cas | Entrée | Sortie attendue |
 |---|---|---|
-| Menu vide | `self.all_recette = []`, `old_recette = R1` | `ValueError` |
-| Recette présente, seule | `self.all_recette = [R1]`, `old_recette = R1` | message de confirmation,   La liste contient rien |
-| Recette présente, en premier | `self.all_recette = [R1, R2]`, `old_recette = R1` | message de confirmation,   La liste contient `[R2]` |
-| Recette absente | `self.all_recette = [R1, R2]`, `old_recette = R3` | `ValueError` |
+| Menu vide | `self.all_recette = []`, `old_recette = "R1"` | `ValueError` |
+| Recette présente, seule | `self.all_recette = [R1]`, `old_recette = "R1"` | message de confirmation,   La liste contient rien, `self.all_recette = []`|
+| Recette présente, en premier | `self.all_recette = [R1, R2]`, `old_recette = "R1"` | message de confirmation,   La liste contient `self.all_recette = []` |
+| Recette absente | `self.all_recette = [R1, R2]`, `old_recette = "R3"` | `ValueError` |
 
 ### Spécification :
 
@@ -126,6 +126,23 @@ méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-inten
 * **POST :** 
    * retourne un message de confirmation **" `old recette` a bien été supprimé de la liste"** si la suppression a réussi 
    * si `old_recette` ne se trouve pas dans `self.all_recette` alors la méthode retourne `ValuError` **"La recette n'existe pas dans le menu"**
+
+
+### Pointeur vers le Test Unitaire :
+**Fichier :** [`TestSupprimeRecette.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestSupprimeRecette.py)
+
+**Utilité :** Ce test vérifie que la suppression renvoie bien le bon message et retire uniquement la recette demandée. Ils contrôlent aussi l'erreur levée quand la recette est absente ou quand le menu est vide, et que le menu reste inchangé dans ce cas.
+
+| Test | Cas testé | Résultat attendu |
+|---|---|---|
+| 1 | Suppression réussie | message de confirmation |
+| 2 | Suppression d'une recette seule | menu vide |
+| 3 | Deux recettes, on supprime la première | reste `[Riz]` |
+| 4 | Recette absente | `ValueError` |
+| 5 | Recette absente | menu inchangé |
+| 6 | Menu vide | `ValueError` |
+
+---
 
 # _Fonteyn Antonin_
 ## 1. `calcul_quantite(recette, nombre_personnes)`
