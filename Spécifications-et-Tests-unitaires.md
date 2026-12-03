@@ -178,9 +178,15 @@ Calcul la quantité total d'ingredient pour une recette choisie.
 
 ### Pointeur vers le code :
 
-**Fonction :** `TestUnitaireCalculQuantite(unittest.TestCase):`
-https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/7c3352ca585c0793d3dc94166a9736a52ab7cb5b/test_unitaire/test_unitaire_Antonin.py#L70
+**Classe :** [`TestUnitaireCalculQuantite(unittest.TestCase):`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/7c3352ca585c0793d3dc94166a9736a52ab7cb5b/test_unitaire/test_unitaire_Antonin.py#L70) . 
 
+**Utilité :** Ce test vérifie que les différentes bornes de test sont correctes en fonction de différentes spécifications donner pour cette fonction qui calcul le quantités en fonction du nombre de personnes . 
+
+| Test | Cas testé | Résultat attendu |
+|---|---|---|
+| 1 | nombre de personnes invalide (valeur = 0 ) | `ValuError` |
+| 2 | nombre de personnes invalide (valeur = -3 )  | `ValueError` |
+| 3 | quantités valide (' 2 Tomate' et nb_personne = 2 )  | 4 (2 * 2) |
 
 
 ## 2. `def __init__(self,nom : str, prix : float, paquets : int, est_frais : bool)`
@@ -189,8 +195,6 @@ https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/7c3352ca585c0
 ```python
 def __init__(self,nom : str, prix : float, paquets : int, est_frais : bool) -> None: 
 ```
-
-### Pointeur vers le code :
 
 Fichier : `classe.py`, classe `Ingredient`,
 , fonction [`__init__(self,nom : str, prix : float, paquets : int, est_frais : bool)`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L133), `(ligne 133 à 161)`.
@@ -220,6 +224,22 @@ Constructeur de la classe Ingredient.
    * Un object Ingredient est crée avec les quatre attributs valide correspond aux argument nom, prix, paquets et est_frais. 
 
 ### Pointeur vers le code :
+
+**Classe :** [`TestUnitaireIngredient(unittest.TestCase):`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/7c3352ca585c0793d3dc94166a9736a52ab7cb5b/test_unitaire/test_unitaire_Antonin.py#L10) . 
+
+**Utilité :** Ce test vérifie que les différentes bornes de test sont correctes en fonction de différentes spécifications donner pour cette fonction qui créer un ingrédient . 
+
+| Test | Cas testé | Résultat attendu |
+|---|---|---|
+| 1 | test Valide | None (creation de l'ingrédient)|
+| 2 | nom d'ingrédient vide (" ")| `ValueError` |
+| 3 | prix négatif | `ValueErrror` |
+| 4 | prix = 0 | `ValueErrror` |
+| 5 | prix négatif | `ValueErrror` |
+| 6 | prix négatif | `ValueErrror` |
+| 7 | prix négatif | `ValueErrror` |
+| 8 | nb_paquet negatif | `ValueErrror` |
+| 9 | nb_paquet = 0  | `ValueErrror` |
 
 
 ## 3. `ajout_recette(self, new_recette)`
