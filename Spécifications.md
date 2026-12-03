@@ -9,7 +9,7 @@ def calcul_cout(self, recette) -> float
 
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Menu`, 
+**Fichier :** `classe.py`, classe `Menu`, 
 méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L180) (lignes 180 à 200).
 
 ### Valeurs d'entrée/sortie :
@@ -81,6 +81,19 @@ Fichier : `classe.py`, classe `Menu`, méthode [`contient_frais`](https://github
    * la méthode retourne `False` si la recette n'a aucun ingrédient
    * la recette n'est pas modifiée.
 
+### Pointeur vers le Test Unitaire :
+**Fichier :** [`TestContientFrais.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestContientFrais.py)
+
+**Utilité :** Ce test vérifie la détection d'un ingrédient frais dans les différentes positions de la liste mais aussi il vérifie avec les cas qu'il y a pas d'ingrédient frais  dans la liste ou bien sans ingrédient du tout et pour terminé il contrôle aussi que la recette n'as pas été changée.
+
+| Test | Cas testé | Résultat attendu |
+|---|---|---|
+| 1 | Un / des ingrédient(s) frais est / sont dans la liste  | `True` |
+| 2 | Aucun ingrédient frais n'est dans la liste | `False` |
+| 3 | Recette avec zéro ingrédient | `False` |
+| 4 | Après la vérification des ingrédients  frais  | ingrédients inchangés / ok|
+
+---
 
 ## 3. `Menu.supprime_recette`
 
