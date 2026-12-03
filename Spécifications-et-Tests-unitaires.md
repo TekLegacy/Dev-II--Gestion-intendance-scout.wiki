@@ -178,6 +178,9 @@ Calcul la quantité total d'ingredient pour une recette choisie.
 
 ### Pointeur vers le code :
 
+**Fonction :** `TestUnitaireCalculQuantite(unittest.TestCase):`
+https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/7c3352ca585c0793d3dc94166a9736a52ab7cb5b/test_unitaire/test_unitaire_Antonin.py#L70
+
 
 
 ## 2. `def __init__(self,nom : str, prix : float, paquets : int, est_frais : bool)`
