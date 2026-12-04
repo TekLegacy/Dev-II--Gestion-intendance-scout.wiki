@@ -298,7 +298,6 @@ Fichier : `classe.py`
 | Pate | 1.0 | 1 | False | Ingredient Pate déjà dans ingredient |
 
 
-
 ### Spécification :
 Crée un nouvelle objet ingrédient et l'ajoute à la liste ingrédient
 * **PRE :** 
@@ -311,6 +310,17 @@ Crée un nouvelle objet ingrédient et l'ajoute à la liste ingrédient
   * ne retourne rien
   * si la liste Ingrédient fait le taille de nbr_ingredients, rajoute le nouvel ingrédient à la liste et augmente nbr_ingrédients de 1
   * si la taille de la liste ingrédient est plus petite que nbr_ingrédients, rajoute le nouvel ingrédient à la liste
+
+### Pointeur vers le code :
+
+**Classe :** [`TestUnitaireRecette(unittest.TestCase):`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/test_unitaire_louis.py#L22) . 
+
+**Utilité :** Ce test vérifie que les différentes bornes de test sont correctes en fonction de différentes spécifications données pour cette fonction qui ajoute un ingrédient à une recette. 
+
+| Test | Cas testé | Résultat attendu |
+|---|---|---|
+| 1 | test valide | None (ajout du nouvel ingrédient) |
+| 2 | test valide | None (le premier ingrédient de la liste est maintenant le deuxième et toujours valide) |
 
 ## 2. `supprimer_ingredient`
 
@@ -345,6 +355,19 @@ Supprime l'ingrédient avec le nom "ingre" de la liste ingrédient
   * supprime l'ingrédient de la liste
   * si l'ingrédient n'est pas dans la liste, ne fait rien
 
+### Pointeur vers le code :
+
+**Classe :** [`TestUnitaireRecette(unittest.TestCase):`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/test_unitaire_louis.py#L37) . 
+
+**Utilité :** Ce test vérifie que les différentes bornes de test sont correctes en fonction de différentes spécifications données pour cette fonction qui supprime un ingrédient d'une recette. 
+
+| Test | Cas testé | Résultat attendu |
+|---|---|---|
+| 1 | test valide | None (l'ingrédient à bien été supprimé) |
+| 2 | test valide | None (les ingrédients non supprimés sont les seuls restants dans la liste) |
+| 3 | nom non existant | `ValueError` |
+| 4 | suppression du dernier ingrédient | None (longueur de la liste = 0) |
+| 5 | liste vide | `ValueError` |
 
 # _Meeùs Nathan_
 
