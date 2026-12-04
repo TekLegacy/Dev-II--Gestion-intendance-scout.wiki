@@ -403,6 +403,8 @@ Fichier : `classe.py`, classe `Camp`, propriété [`__init__`](https://github.co
   * Un objet `Camp` est créé avec les attributs `nb_jours`, `nb_personnes_total`, `budget_jour_personne`, `nb_pers_tranche` et `budget`.
   * Le budget initial est initialisé par le produit de `nb_jours`, `nb_personnes_total` et `budget_jour_personne`.
 
+### Pointeur vers le Test Unitaire :
+Fichier : [`test_affichage_variables`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/85062f585e07bf6651355a92c259e6a0cd3a876c/test_unitaire/test_unitaire_Nathan.py#L11)
 
 ---
 
@@ -436,6 +438,9 @@ Fichier : `classe.py`, classe `Camp`, propriété [`calcule_portion`](https://gi
   * Retourne un `float` représentant la portion totale de nourriture nécessaire pour le camp en fonction des tranches d'âge.
   * L'état de l'objet n'est pas modifié.
 
+### Pointeur vers le Test Unitaire :
+Fichier : [`test_creation_budget`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/85062f585e07bf6651355a92c259e6a0cd3a876c/test_unitaire/test_unitaire_Nathan.py#L33)
+
 
 ---
 
@@ -461,6 +466,7 @@ Fichier : `classe.py`, classe `Camp`, setter [`deduire_cout`](https://github.com
 | Budget égal au coût | `self.budget = 50.0`, `cout = 50.0` | Met à jour `self.budget` à `0.0` |
 | Budget insuffisant | `self.budget = 20.0`, `cout = 50.0` | Affiche *"Budget insuffisant pour déduire ce coût."*, le budget reste inchangé |
 
+
 ### Spécification :
 
 - **PRE :** 
@@ -470,3 +476,6 @@ Fichier : `classe.py`, classe `Camp`, setter [`deduire_cout`](https://github.com
 - **POST :** 
   * Si le budget est suffisant (`self.budget >= cout`), l'attribut du budget est mis à jour en soustrayant le coût.
   * Si le coût est supérieur au budget, un message d'avertissement est affiché et le budget n'est pas modifié négativement.
+
+### Pointeur vers le Test Unitaire :
+Fichier : [`test_deduire_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/85062f585e07bf6651355a92c259e6a0cd3a876c/test_unitaire/test_unitaire_Nathan.py#L48)
