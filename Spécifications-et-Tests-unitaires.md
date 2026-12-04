@@ -176,7 +176,7 @@ Calcul la quantité total d'ingredient pour une recette choisie.
   * retourne un dictionnaire contenant chaque nom d'ingredient present dans la recette et la quantité a acheter pour la recette choisie en fonction du nombre de personnes présentes.
   * si nombre de personne est 0, retourne un message d'erreur disant que personne n'est present au camp.
 
-### Pointeur vers le code :
+### Pointeur vers le test unitaire :
 
 **Classe :** [`TestUnitaireCalculQuantite(unittest.TestCase):`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/7c3352ca585c0793d3dc94166a9736a52ab7cb5b/test_unitaire/test_unitaire_Antonin.py#L70) . 
 
@@ -207,7 +207,7 @@ Fichier : `classe.py`, classe `Ingredient`,
 | 'Tomate' |  0  |  2 | True | ValueError("Le prix de l'ingrédient doit être un nombre plus grand que 0.")|
 | 'Tomate' |  -2 |  2 | True | ValueError("Le prix de l'ingrédient doit être un nombre plus grand que 0.")|
 | 'Tomate' |  3  |  0 | True |ValueError("Le nombre de paquets de l'ingrédient doit être un entier plus grand que 1.")|
-| 'Tomate' |  5  |  2 | True | None (ajoute fait)|
+| 'Tomate' |  5  |  2 | True | None (ajout fait)|
 
 ### Spécification :
 Constructeur de la classe Ingredient. 
@@ -223,7 +223,7 @@ Constructeur de la classe Ingredient.
 * **POST :** 
    * Un object Ingredient est crée avec les quatre attributs valide correspond aux argument nom, prix, paquets et est_frais. 
 
-### Pointeur vers le code :
+### Pointeur vers le test unitaire:
 
 **Classe :** [`TestUnitaireIngredient(unittest.TestCase):`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/7c3352ca585c0793d3dc94166a9736a52ab7cb5b/test_unitaire/test_unitaire_Antonin.py#L10) . 
 
@@ -272,9 +272,19 @@ Fichier : `classe.py`, classe `Menu` ,
   * si new_recette existe deja aux menu on retourne 'erreur'.  (EXCEPTION ValueError)
   * si new_recette n'existe pas au menu on l'ajoute et on retourne 'La recette a bien été ajouté au menu' 
 
-### Pointeur vers le code :
+### Pointeur vers le test unitaire :
 
+**Classe :** [`TestUnitaireMenuAjoutRecette(unittest.TestCase):`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/85062f585e07bf6651355a92c259e6a0cd3a876c/test_unitaire/test_unitaire_Antonin.py#L38) . 
 
+**Utilité :** Ce test vérifie que les différentes bornes de test sont correctes en fonction de différentes spécifications donner pour cette fonction qui ajoute une recette au menu . 
+
+| Test | Cas testé | Résultat attendu |
+|---|---|---|
+| 1 | nom de recette vide | `ValueError` |
+| 2 | nbr_ingredient invalide (valeur < 0 )| `ValueError` |
+| 3 | nbr_ingredient invalide (valeur = 0 )| `ValueError` |
+| 4 | la recette est deja existant | `ValueError` |
+| 5 | recettes et nb_ingredient valide | None (ajout de la recette au menu) |
 
 # _Vanlippevelde Louis_
 ## 1. `ajout_ingrediant`
