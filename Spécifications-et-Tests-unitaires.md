@@ -388,8 +388,8 @@ Fichier : `classe.py`, classe `Camp`, propriété [`__init__`](https://github.co
 
 | Entrées | Sortie / Effet |
 |---|---|
-| `nb_jours=12`, `nb_personnes_total=10`, `budget_jour_personne=6.5`, `nb_pers_tranche=[4, 4, 2]` | Crée un objet `Camp` avec un budget calculé de $12 \times 10 \times 6.5 = 780.0$ |
-| Valeurs par défaut (`nb_jours=12`, `nb_personnes_total=0`, etc.) | Crée un objet `Camp` avec un budget initial de `0.0` |
+| `nb_jours=3`, `nb_personnes_total=10`, `budget_jour_personne=5`, `nb_pers_tranche=[2, 3, 5]` | Crée un objet `Camp` avec un budget calculé de $12 \times 10 \times 6.5 = 780.0$ |
+| Valeurs par défaut (`nb_jours=10`, `nb_personnes_total=5`, etc.) | Crée un objet `Camp` avec un budget initial de `150.0` |
 
 ### Spécification :
 
@@ -425,9 +425,9 @@ Fichier : `classe.py`, classe `Camp`, propriété [`calcule_portion`](https://gi
 
 | Entrée : `self.__nb_pers_tranche` | Sortie : `portion` (float) |
 |---|---|
-| `[0, 0, 0]` | `0.0` |
-| `[10, 0, 0]` | `8.0` *(10 × 0.8)* |
-| `[5, 5, 5]` | `14.5` *(5×0.8 + 5×1 + 5×1.1)* |
+| `[]` | `ValueError` |
+| `[-1, 2, 3]` | `ValueError` |
+| `[2, 2, 1]` | `2 * 0.8 + 2 * 1 + 1 * 1.1` |
 
 ### Spécification :
 
@@ -462,9 +462,9 @@ Fichier : `classe.py`, classe `Camp`, setter [`deduire_cout`](https://github.com
 
 | Cas | Entrées (`self.budget`, `cout`) | Sortie / Effet attendu |
 |---|---|---|
-| Budget suffisant | `self.budget = 100.0`, `cout = 30.0` | Met à jour `self.budget` à `70.0` |
-| Budget égal au coût | `self.budget = 50.0`, `cout = 50.0` | Met à jour `self.budget` à `0.0` |
-| Budget insuffisant | `self.budget = 20.0`, `cout = 50.0` | Affiche *"Budget insuffisant pour déduire ce coût."*, le budget reste inchangé |
+| Budget suffisant | `self.budget = 150.0`, `cout = 10.0` | Met à jour `self.budget` à `140.0` |
+| Budget égal au coût | `self.budget = 140.0`, `cout = 140.0` | Met à jour `self.budget` à `0.0` |
+| Budget insuffisant | `self.budget = 0`, `cout = 200.0` | Affiche *"Budget insuffisant pour déduire ce coût."*, le budget reste inchangé |
 
 
 ### Spécification :
