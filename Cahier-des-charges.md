@@ -5,6 +5,7 @@
 * **Titre :** Cahier des charges – Intendance Scoute Célestine Delhaye 
 * **Auteurs :** **Fonteyn** Antonin, **Jebbour El Mahfouf** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
 * **Validation par le client :** En attente de réponse à la suite de la prise de contact avec Mme Delhaye
+* **Discussion avec la cliente :** [Discussion avec Mme Delhaye](https://oui.ephec.be/channels/85017a36-af64-44ad-aafa-16bd93a509d5)
 
 | Version | Date | Modification |
 | :--: | :--: | :--: |
