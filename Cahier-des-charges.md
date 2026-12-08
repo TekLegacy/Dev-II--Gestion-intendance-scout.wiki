@@ -14,6 +14,7 @@
 | v0.3 | 14/10/2026 | Identification des fonctionnalités |
 | v0.4 | 15/10/2026 | Identification de zones d'ombre et ajout des contraintes |
 | v0.5 | 16/10/2026 | Correction de l'orthographe et des incohérences |
+| v1 | 08/12/2026 | Amélioration du cahier des charges suite à la première évaluation |
 
 ## Conventions d’identification : 
 
@@ -70,28 +71,25 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 
 **2.4 Règles métier :**
 
-* **RM-01 :** Un aliment frais (viande, lait, légumes, pain, …) doit être conservé au maximum deux jours.
+* **RM-01 :** Les aliment frais (viande, lait, légumes, pain, …) sont achetés tous les deux jours et donc conservés le même temps.
 * **RM-02 :** Le budget est de **6,50 euros** par jour et par personne chaque année.
-* **RM-03 :** Chaque enfant ou adulte reçoit une portion précise en fonction de l’âge.
-* **RM-04 :** Lors du calcul de la quantité de nourriture, celle-ci est arrondie vers le haut.
-* **RM-05 :** L’achat d’aliment sec se fait en amont du camp.
-* **RM-06 :** La fréquence journalière de distribution de repas est de 4.
-* **RM-07 :** Les ressources en eau se font via une source qui est proche du camp.
-* **RM-08 :** Les courses concernant les aliments frais se font généralement tous les deux jours.
-
-**2.5 Donnée :**
-
-* **D-01 :** Allergies/Régime alimentaire : 2 végétariens, 1 sans-gluten et 1 allergie aux fruits à coque
-* **D-02 :** Les portions se font en fonction de l'âge des scouts :
-  
+* **RM-03 :** Trois portions de nourriture sont possibles pour les scouts en fonction de leur âge : 
   * Les enfants de 12 - 13 ans : **0.8** d'une portion d'adulte
   * Les enfants de 14 – 16 ans : **1.1** d'une portion d'adulte
   * Les adultes : **1.0** portion
-* **D-03 :** Une quarantaine de recettes préexistantes **(QO-01)**
-* **D-04 :** Liste des aliments frais et secs **(QO-02)**
-* **D-05 :** 3 différentes boissons achetées : sirop, lait et chocolat en poudre
-* **D-06 :** Un aliment est caractérisé par un nom, un prix, une taille de sachet **(QO-03)**
-* **D-07 :** La durée du camp est de 12 jours
+* **RM-04 :** Lors du calcul de la quantité de nourriture, celle-ci est arrondie vers le haut.
+* **RM-05 :** L’achat d’aliment sec se fait en amont du camp.
+* **RM-06 :** La fréquence journalière de distribution de repas est de 4.
+* **RM-07 :** Allergies/Régime alimentaire : 2 végétariens, 1 sans-gluten et 1 allergie aux fruits à coque
+
+
+**2.5 Donnée :**
+
+* **D-01 :** Une quarantaine de recettes préexistantes **(QO-01)**
+* **D-02 :** Liste des aliments frais et secs **(QO-02)**
+* **D-03 :** 3 différentes boissons achetées : sirop, lait et chocolat en poudre
+* **D-04 :** Un aliment est caractérisé par un nom, un prix, une taille de sachet **(QO-03)**
+* **D-05 :** La durée du camp est de 12 jours
 
 ## 3. Exigences
  
@@ -129,7 +127,7 @@ Madame Delhaye voudrait parcourir la liste des recettes disponibles afin de pouv
 * **EF-01.2:** L’utilisateur doit pouvoir consulter la liste des ingrédients que contient cette recette. 
 * **EF-01.3:** L’application doit permettre de pouvoir sélectionner la recette voulue 
 
-**Données impliquées :** **D-01 , D-04**.
+**Données impliquées :**D-02**.
 
 **Critère de validation :**  
 
@@ -151,7 +149,7 @@ La solution devra calculer automatiquement le budget alloué à la troupe pour l
 * **EF-02.2 :** L’application doit tenir compte du nombre de personnes présentes au camp.
 * **EF-02.3 :** L’application doit multiplier le nombre de personnes par le budget journalier **(RM-02)** et la durée du camp pour pouvoir calculer automatiquement le budget global.
 
-**Données impliquées :** **D-07**.
+**Données impliquées :** **D-05**.
 
 **Critère de validation :**  
 
@@ -173,7 +171,7 @@ La solution doit permettre de calculer automatiquement le nombre total de portio
 * **EF-03.2 :** L’application doit distribuer le bon nombre de portions en fonction de l’âge des personnes **(EF-03.1)**.
 * **EF-03.3 :** L’application doit additionner l’ensemble de ces différentes tailles de portions afin d’afficher à Mme Delhaye le nombre total de portions. Pour ensuite calculer les quantités d’ingrédient à acheter.
 
-**Données impliquées :** **D-02**.
+**Règles métier impliquées :** **RM-03**.
 
 **Critère de validation :** 
  
@@ -194,7 +192,7 @@ La solution doit analyser la recette sélectionnée par Mme Delhaye et avertir e
 * **EF-04.1 :** L’application doit identifier et lister les ingrédients de la recette sélectionnée qui sont défini comme aliment frais **(RM-01)**.
 * **EF-04.2 :** L’application doit afficher une alerte visuelle à Mme Delhaye si la recette comporte au moins un aliment frais afin de planifier ses courses.
 
-**Données impliquées :** **D-04**.
+**Données impliquées :** **D-02**.
 
 **Critère de validation :**  
 
@@ -232,7 +230,7 @@ L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix a
 * **EF-06.2 :** L’application doit laisser la possibilité de pouvoir modifier les prix liés aux aliments.
 * **EF-06.3 :** L’application doit posséder un lien entre ses aliments et ses recettes.
 
-**Données impliquées :** **D-06**.
+**Données impliquées :** **D-04**.
 
 ---
 
@@ -250,7 +248,7 @@ La solution doit être capable, après calcul de la quantité requise pour une r
 * **EF-07.2 :** La solution doit arrondir vers le haut la quantité calculée pour connaitre le nombre de sachets d’aliments requis.
 * **EF-07.3 :** La solution doit prévenir Mme Delhaye de la valeur du surplus généré par cet arrondi pour chaque aliment.
 
-**Données impliquées :** **D-06**.
+**Données impliquées :** **D-04**.
 
 ---
 
@@ -270,7 +268,7 @@ La solution doit être capable de calculer le prix total d’une recette et de s
   * **EF-08.4 :** La solution doit soustraire le prix de la recette au reste du budget.
   * **EF-08.5 :** Calcul du maximum de dépense journalière en fonction du budget restant.
 
-  **Données impliquées :** **D-06**.
+  **Données impliquées :** **D-04**.
 
 **Critère de validation :**  
 
@@ -292,7 +290,7 @@ La solution doit être capable d’ajouter ou de supprimer un ingrédient dans l
   * **EF-09.2 :** Les ingrédients doivent être disponibles pour les recettes une fois créés.
   * **EF-09.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
 
-  **Données impliquées :** **D-06, D-04**.
+  **Données impliquées :** **D-04, D-02**.
 
 
 **3.2 Exigences non fonctionnelles :**
@@ -323,11 +321,11 @@ Les dates indiquées ci-dessus sont à titre indicatif, elles seront probablemen
 
 | ID | Question | À poser à | Éléments impactés | Statut |
 | :--: | :--: | :--: | :--: | :--: |
-| QO-01 | Quelles sont les principales recettes provenant de votre cahier à intégrer au programme afin de pouvoir les choisir comme menu ? | Mme Delhaye | D-03 | Ouverte |
-| QO-02 | Pouvez-vous nous définir exactement ce qui, pour vous, lors du camp, est défini comme aliment frais ou sec ? | Mme Delhaye | D-04 | Ouverte |
-| QO-03 | Savez-vous quelles sont les tailles de sachets d’aliments que vous prenez généralement lorsque vous faites les courses pour le camp afin de vous faire une idée précise ? | Mme Delhaye | D-06 | Ouverte |
-| QO-04 | Si une recette a été sélectionnée par inadvertance, que se passe-t-il? | Mme Delhaye | D-03 | Ouverte |
-| QO-05 | Si un ingrédient est supprimé et qu’il est présent dans une recette, que se passe-t-il ? | Mme Delhaye | D-06 | Ouverte |
+| QO-01 | Quelles sont les principales recettes provenant de votre cahier à intégrer au programme afin de pouvoir les choisir comme menu ? | Mme Delhaye | D-01 | Ouverte |
+| QO-02 | Pouvez-vous nous définir exactement ce qui, pour vous, lors du camp, est défini comme aliment frais ou sec ? | Mme Delhaye | D-02 | Ouverte |
+| QO-03 | Savez-vous quelles sont les tailles de sachets d’aliments que vous prenez généralement lorsque vous faites les courses pour le camp afin de vous faire une idée précise ? | Mme Delhaye | D-04 | Ouverte |
+| QO-04 | Si une recette a été sélectionnée par inadvertance, que se passe-t-il? | Mme Delhaye | D-01 | Ouverte |
+| QO-05 | Si un ingrédient est supprimé et qu’il est présent dans une recette, que se passe-t-il ? | Mme Delhaye | D-04 | Ouverte |
 
 ## 8. Maintenance : 
 
@@ -337,7 +335,11 @@ Madame Delhaye nous annonce ne pas avoir spécialement besoin de maintenance pr�
 
 * **MVP :** Minimum Viable Product ; première itération du projet.
 * **Système et application :** Dans ce cahier des charges l’utilisation des mots **« système »** et **« application »** correspond à la solution créée.
-* **Mise en production :** Étape où le projet est utilisable entièrement et rendu à Madame Delhaye.
+* **Mise en production :** Étape où le projet est entièrement utilisable et rendu à Madame Delhaye.
+
+## 10. Usage des IAG : 
+
+Pour la rédaction de notre cahier des charges nous n'avons pas utilisé d'intelligence artificielle quelconque. 
 
 
 Orthographe et ponctuation corrigée sur Grammarly.com
