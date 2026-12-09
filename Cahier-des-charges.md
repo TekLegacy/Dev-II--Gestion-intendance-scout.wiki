@@ -15,6 +15,8 @@
 | v0.4 | 15/10/2026 | Identification de zones d'ombre et ajout des contraintes |
 | v0.5 | 16/10/2026 | Correction de l'orthographe et des incohérences |
 | v1 | 08/12/2026 | Amélioration du cahier des charges suite à la première évaluation |
+| v1.1 | 09/12/2026 | Réécriture de certaine Fonctionnalités  |
+
 
 ## Conventions d’identification : 
 
@@ -110,7 +112,7 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 | F-08  | Déduction du coût de la recette sur le budget restant | Mme Delhaye | Indispensable |
 | F-09  | Ajout/suppression de nouveaux ingrédients | Mme Delhaye | Indispensable |
 
-## MVP : 
+## 4. MVP : 
 
 Le minimum viable du produit sera une interface fonctionnelle qui permettra de choisir une recette parmi la liste entière de celles-ci. Il sera également possible de choisir le nombre de personnes pour une recette et de calculer le coût total qu'il faudra payer pour préparer ce même plat. Les quantités à acheter pour la recette choisie seront également affichées.
 
@@ -270,17 +272,17 @@ Un aliment pourra être ajouté ou supprimé après avoir sélectionné une rece
 * **ENF-01 :** L’application doit fonctionner sur l’ordinateur portable de Madame Delhaye.
 * **ENF-02 :** L’application doit proposer une interface facile d'utilisation.
 
-## 4. Contraintes : 
+## 5. Contraintes : 
 
 Madame Delhaye, lors de son camp, disposera de peu de connexion Internet ; la solution développée doit pouvoir fonctionner en mode hors ligne.
 
-## 5. Enveloppe budgétaire : 
+## 6. Enveloppe budgétaire : 
 
 Le budget global alloué pour le développement de ce projet est estimé à **150 €**.
 
 Nous estimons 3 mois de travail. 
 
-## 6. Planification et livrables : 
+## 7. Planification et livrables : 
 
 * **L-01 :** Le cahier des charges sera rendu le **19/10/2026** à 08h30
 * **L-02 :** La démo MVP sur GitHub sera rendu le **09/11**
@@ -288,7 +290,7 @@ Nous estimons 3 mois de travail.
 
 Les dates indiquées ci-dessus sont à titre indicatif, elles seront probablement ajustées au fur et à mesure du dialogue avec Mme Delhaye. 
 
-## 7. Question Ouverte : 
+## 8. Question Ouverte : 
 
 | ID | Question | À poser à | Éléments impactés | Statut |
 | :--: | :--: | :--: | :--: | :--: |
@@ -298,17 +300,17 @@ Les dates indiquées ci-dessus sont à titre indicatif, elles seront probablemen
 | QO-04 | Si une recette a été sélectionnée par inadvertance, que se passe-t-il? | Mme Delhaye | D-01 | Ouverte |
 | QO-05 | Si un ingrédient est supprimé et qu’il est présent dans une recette, que se passe-t-il ? | Mme Delhaye | D-04 | Ouverte |
 
-## 8. Maintenance : 
+## 9. Maintenance : 
 
 Madame Delhaye nous annonce ne pas avoir spécialement besoin de maintenance prévue pour toute l’année sur le système, car elle ne l’utilisera que pendant ses périodes de camp. Cependant, elle voudrait pouvoir nous joindre par téléphone pour que l’on puisse dépanner en cas de problèmes sur l’application.
 
-## 9. Glossaire : 
+## 10. Glossaire : 
 
 * **MVP :** Minimum Viable Product ; première itération du projet.
 * **Système et application :** Dans ce cahier des charges l’utilisation des mots **« système »** et **« application »** correspond à la solution créée.
 * **Mise en production :** Étape où le projet est entièrement utilisable et rendu à Madame Delhaye.
 
-## 10. Usage des IAG : 
+## 11. Usage des IAG : 
 
 Pour la rédaction de notre cahier des charges nous n'avons pas utilisé d'intelligence artificielle quelconque. 
 
