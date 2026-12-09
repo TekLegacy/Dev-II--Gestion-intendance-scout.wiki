@@ -96,7 +96,7 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 
 ## 3. Exigences
  
-### 3.1 Exigences fonctionnelles :**
+**3.1 Exigences fonctionnelles :**
 
 **3.1.1 Vue d'ensemble :**
 
@@ -261,7 +261,7 @@ Ajouter ou supprimer un ingrédient dans la recette sélectionnée.
 
 Un aliment pourra être ajouté ou supprimé après avoir sélectionné une recette.
 
-### 3.2 Exigences non fonctionnelles :
+**3.2 Exigences non fonctionnelles :**
 
 * **ENF-01 :** L’application doit fonctionner sur l’ordinateur portable de Madame Delhaye.
 * **ENF-02 :** L’application doit proposer une interface facile d'utilisation.
