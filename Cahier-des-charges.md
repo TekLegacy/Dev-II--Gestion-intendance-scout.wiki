@@ -81,7 +81,7 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 * **RM-05 :** L’achat d’aliment sec se fait en amont du camp.
 * **RM-06 :** La fréquence journalière de distribution de repas est de 4.
 * **RM-07 :** Allergies/Régime alimentaire : 2 végétariens, 1 sans-gluten et 1 allergie aux fruits à coque
-
+* **RM-08 :** Le budget est calculé en fonction de la durée du camp ainsi que le nombre de personnes et le budget journalier. 
 
 **2.5 Donnée :**
 
@@ -147,9 +147,8 @@ La solution devra calculer automatiquement le budget alloué à la troupe pour l
 
 * **EF-02.1 :** L’application doit utiliser un montant de référence du budget par jour et par personne défini dans **(RM-02)**.
 * **EF-02.2 :** L’application doit tenir compte du nombre de personnes présentes au camp.
-* **EF-02.3 :** L’application doit multiplier le nombre de personnes par le budget journalier **(RM-02)** et la durée du camp pour pouvoir calculer automatiquement le budget global.
 
-**Données impliquées :** **D-05**.
+**Données impliquées :** **D-05, RM-08**.
 
 **Critère de validation :**  
 
@@ -168,7 +167,7 @@ La solution doit permettre de calculer automatiquement le nombre total de portio
 **Exigences :**
 
 * **EF-03.1 :** L’application doit identifier le nombre de personnes mais aussi les tranches d’âge des différents enfants.
-* **EF-03.2 :** L’application doit distribuer le bon nombre de portions en fonction de l’âge des personnes **(EF-03.1)**.
+* **EF-03.2 :** L’application doit identifier le bon nombre de portions en fonction de l’âge des personnes **(EF-03.1)**.
 * **EF-03.3 :** L’application doit additionner l’ensemble de ces différentes tailles de portions afin d’afficher à Mme Delhaye le nombre total de portions. Pour ensuite calculer les quantités d’ingrédient à acheter.
 
 **Règles métier impliquées :** **RM-03**.
