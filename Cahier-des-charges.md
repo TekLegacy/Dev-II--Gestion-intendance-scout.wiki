@@ -292,11 +292,11 @@ Les dates indiquées ci-dessus sont à titre indicatif, elles seront probablemen
 
 | ID | Question | À poser à | Éléments impactés | Statut |
 | :--: | :--: | :--: | :--: | :--: |
-| QO-01 | Quelles sont les principales recettes provenant de votre cahier à intégrer au programme afin de pouvoir les choisir comme menu ? | Mme Delhaye | D-01 | Ouverte |
+| QO-01 | Quelles sont les principales recettes provenant de votre cahier à intégrer au programme afin de pouvoir les choisir comme menu ? | Mme Delhaye | D-01 | Fermée |
 | QO-02 | Pouvez-vous nous définir exactement ce qui, pour vous, lors du camp, est défini comme aliment frais ou sec ? | Mme Delhaye | D-02 | Ouverte |
 | QO-03 | Savez-vous quelles sont les tailles de sachets d’aliments que vous prenez généralement lorsque vous faites les courses pour le camp afin de vous faire une idée précise ? | Mme Delhaye | D-04 | Ouverte |
 | QO-04 | Si une recette a été sélectionnée par inadvertance, que se passe-t-il? | Mme Delhaye | D-01 | Ouverte |
-| QO-05 | Si un ingrédient est supprimé et qu’il est présent dans une recette, que se passe-t-il ? | Mme Delhaye | D-04 | Ouverte |
+| QO-05 | Si un ingrédient est supprimé et qu’il est présent dans une recette, que se passe-t-il ? | Mme Delhaye | D-04 | Fermée |
 
 ## 9. Maintenance : 
 
