@@ -96,26 +96,20 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 
 ## 3. Exigences
  
-**3.1 Exigences fonctionnelles :**
+### 3.1 Exigences fonctionnelles :**
 
-### 3.1.1 Vue d'ensemble :
+**3.1.1 Vue d'ensemble :**
 
 | ID | Fonctionnalité | Acteurs | Priorité |
 | --- | --- | --- | --- |
 | F-01  | Liste et choix des différentes recettes | Mme Delhaye | Indispensable |
 | F-02  | Calcul du budget en fonction du nombre de personnes | Mme Delhaye | Indispensable |
 | F-03  | Calcul du nombre de portions afin d'acheter les quantités exactes | Mme Delhaye | Indispensable |
-| F-04  | Alerte sur la présence d'aliment frais | Mme Delhaye | Indispensable |
+| F-04  | Affichage de la présence d’aliment frais | Mme Delhaye | Indispensable |
 | F-05  | Création et modification de recette | Mme Delhaye | Optionnel |
-| F-06  | Modification du prix d'un aliment | Mme Delhaye | Optionnel |
-| F-07  | Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entiers) | Mme Delhaye | Optionnel |
-| F-08  | Déduction du coût de la recette sur le budget restant | Mme Delhaye | Indispensable |
-| F-09  | Ajout/suppression de nouveaux ingrédients | Mme Delhaye | Indispensable |
-
-## 4. MVP : 
-
-Le minimum viable du produit sera une interface fonctionnelle qui permettra de choisir une recette parmi la liste entière de celles-ci. Il sera également possible de choisir le nombre de personnes pour une recette et de calculer le coût total qu'il faudra payer pour préparer ce même plat. Les quantités à acheter pour la recette choisie seront également affichées.
-
+| F-06  | Modification des caractéristiques d'un aliment | Mme Delhaye | Optionnel |
+| F-07  | Ajout/suppression de nouveaux ingrédients | Mme Delhaye | Indispensable |
+ 
 ---
 
  ### F-01 : Liste et choix des différentes recettes : (Antonin)
@@ -267,10 +261,14 @@ Ajouter ou supprimer un ingrédient dans la recette sélectionnée.
 
 Un aliment pourra être ajouté ou supprimé après avoir sélectionné une recette.
 
-**3.2 Exigences non fonctionnelles :**
+### 3.2 Exigences non fonctionnelles :
 
 * **ENF-01 :** L’application doit fonctionner sur l’ordinateur portable de Madame Delhaye.
 * **ENF-02 :** L’application doit proposer une interface facile d'utilisation.
+
+## 4. MVP : 
+
+Le minimum viable du produit sera une interface fonctionnelle qui permettra de choisir une recette parmi la liste entière de celles-ci. Il sera également possible de choisir le nombre de personnes pour une recette et de calculer le coût total qu'il faudra payer pour préparer ce même plat. Les quantités à acheter pour la recette choisie seront également affichées.
 
 ## 5. Contraintes : 
 
