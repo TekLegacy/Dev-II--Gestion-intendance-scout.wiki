@@ -82,6 +82,7 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 * **RM-06 :** La fréquence journalière de distribution de repas est de 4.
 * **RM-07 :** Allergies/Régime alimentaire : 2 végétariens, 1 sans-gluten et 1 allergie aux fruits à coque
 * **RM-08 :** Le budget est calculé en fonction de la durée du camp ainsi que le nombre de personnes et le budget journalier. 
+* **RM-09 :** Le choix d'une recette déduit son coût du budget.
 
 **2.5 Donnée :**
 
@@ -109,7 +110,9 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 | F-08  | Déduction du coût de la recette sur le budget restant | Mme Delhaye | Indispensable |
 | F-09  | Ajout/suppression de nouveaux ingrédients | Mme Delhaye | Indispensable |
 
-Le minimum viable du produit sera une interface fonctionnelle qui permettra de choisir une recette parmi la liste entière de celles-ci. Il sera également possible de choisir le nombre de personnes pour une recette et de calculer le coût total qu'il faudra payer pour préparer ce même plat.
+## MVP : 
+
+Le minimum viable du produit sera une interface fonctionnelle qui permettra de choisir une recette parmi la liste entière de celles-ci. Il sera également possible de choisir le nombre de personnes pour une recette et de calculer le coût total qu'il faudra payer pour préparer ce même plat. Les quantités à acheter pour la recette choisie seront également affichées.
 
 ---
 
@@ -119,7 +122,8 @@ Le minimum viable du produit sera une interface fonctionnelle qui permettra de c
 * **Priorité :** Indispensable
 
 **Description :**
-Madame Delhaye voudrait parcourir la liste des recettes disponibles afin de pouvoir sélectionner celles qu’elle souhaiterait préparer pour la troupe de scouts. 
+
+Parcourir la liste des recettes disponibles et en choisir une. 
 
 **Exigences :**
 
@@ -131,7 +135,7 @@ Madame Delhaye voudrait parcourir la liste des recettes disponibles afin de pouv
 
 **Critère de validation :**  
 
-La fonctionnalité sera validée dès que l’ensemble des recettes s’affichera sous forme de liste. Ainsi que la possibilité de choisir l’une d’entre elles pour le menu. Et ensuite avoir un détail de celle-ci afin de voir les aliments qui la composent. 
+Les recettes s'affichent sous forme d'une liste et l'on peut choisir l'une d'entre elles.
 
 ---
 
@@ -141,7 +145,7 @@ La fonctionnalité sera validée dès que l’ensemble des recettes s’afficher
 * **Priorité :** Indispensable 
  
 **Description :**
-La solution devra calculer automatiquement le budget alloué à la troupe pour l’intendance afin d’avoir le montant exact de celui-ci. Le calcul est fait en fonction de la durée du camp et du nombre de personnes s’y trouvant **(RM-02)**.
+Calculer le budget du camp en fonction de la durée de celui-ci et du nombre de personnes présentes **(RM-02)**.
 
 **Exigences :**
 
@@ -152,7 +156,8 @@ La solution devra calculer automatiquement le budget alloué à la troupe pour l
 
 **Critère de validation :**  
 
-La fonctionnalité sera validée si l’application calcule instantanément le budget total du camp lors de l’insertion du nombre de participants et du nombre de jours que dure le camp. Tout cela en appliquant le tarif journalier par personne **(RM-02)**.
+Le budget total du camp s'affiche après avoir choisi le nombre de participants, le nombre de jours et le budget journalier du camp. 
+**(RM-02)**.
 
 ---
 
@@ -162,7 +167,7 @@ La fonctionnalité sera validée si l’application calcule instantanément le b
 * **Priorité :** Indispensable  
 
 **Description :**
-La solution doit permettre de calculer automatiquement le nombre total de portions à distribuer pour un repas en tenant compte du nombre de personnes. Ce nombre de portions permettra de calculer les quantités exactes pour les courses.
+Calculer le nombre de portions exactes afin de pouvoir calculer les quantités pour les courses.
 
 **Exigences :**
 
@@ -173,29 +178,29 @@ La solution doit permettre de calculer automatiquement le nombre total de portio
 **Règles métier impliquées :** **RM-03**.
 
 **Critère de validation :** 
- 
-La fonctionnalité sera validée si l’application calcule le bon nombre de portions en fonction de la tranche d’âge. Et ensuite en donnant exactement les quantités d’ingrédients à acheter. L’application doit prendre en compte un arrondissement vers l’unité supérieure.
+
+Les quantités exactes sont calculées en fonction du nombre de portions par tranches d'âge.
 
 ---
 
-### F-04 : Alerte sur la présence d’aliment frais : (Hatim)
+### F-04 : Affichage de la présence d’aliment frais : (Hatim)
 
 * **Acteur :** Mme Delhaye  
 * **Priorité :** Indispensable  
 
 **Description :**
-La solution doit analyser la recette sélectionnée par Mme Delhaye et avertir explicitement si celle-ci contient des produits frais afin d’aider Mme Delhaye à anticiper leur achat et la conservation de courte durée de l’aliment **(RM-01)**.
+Afficher le(s) produit(s) frais de la recette sélectionnée. **(RM-01)**
 
 **Exigences :**
 
 * **EF-04.1 :** L’application doit identifier et lister les ingrédients de la recette sélectionnée qui sont défini comme aliment frais **(RM-01)**.
-* **EF-04.2 :** L’application doit afficher une alerte visuelle à Mme Delhaye si la recette comporte au moins un aliment frais afin de planifier ses courses.
+* **EF-04.2 :** L’application doit afficher à Mme Delhaye si la recette comporte au moins un aliment frais afin de planifier ses courses.
 
 **Données impliquées :** **D-02**.
 
 **Critère de validation :**  
 
-La fonctionnalité sera validée si l’application est capable d’identifier les aliments frais dans la liste d’ingrédients de la recette choisie. Et ensuite avertir l’utilisateur que la recette contient des aliments frais.
+Les aliments frais sont affichés après avoir choisi une recette.
 
 ---
 
@@ -205,7 +210,7 @@ La fonctionnalité sera validée si l’application est capable d’identifier l
 * **Priorité :** Optionnel
 
 **Description :**
-L’application doit permettre à Madame Delhaye de créer une nouvelle recette qu’elle désire faire ou de pouvoir en modifier une déjà existante. 
+Creation ou modification de recette. 
 
 **Exigences :**
 
@@ -213,90 +218,57 @@ L’application doit permettre à Madame Delhaye de créer une nouvelle recette 
 * **EF-05.2 :** Lors d’une création de recette, l’utilisateur doit pouvoir y insérer les ingrédients nécessaires pour la confection de celle-ci  
 * **EF-05.3 :** L’application doit pouvoir donner la possibilité d’altérer une recette en cas d’ajout/suppression d’un ingrédient. **(F-09)**
 
+**Critère de validation :**  
+
+Une recette peut être créée ou modifiée par l'utilisateur après qu'elles aient été listées.
+
 ---
 
-### F-06 : Modification du prix d'un aliment : (Louis)
+### F-06 : Modification des caractéristiques d'un aliment : (Louis)
 
 * **Acteur :** Mme Delhaye
 * **Priorité :** Optionnel
 
 **Description :**  
-L’application doit permettre à Mme Delhaye de pouvoir aller changer le prix actuel d’un aliment en particulier ce qui aurait comme conséquence de mettre à jour toutes les recettes contenant ce même aliment.
+Modification des caractéristiques d'un aliment de la recette sélectionnée.
 
 **Exigences :** 
 
-* **EF-06.1 :** L’application doit permettre de voir une liste de tous les aliments déjà existants.
-* **EF-06.2 :** L’application doit laisser la possibilité de pouvoir modifier les prix liés aux aliments.
-* **EF-06.3 :** L’application doit posséder un lien entre ses aliments et ses recettes.
-
+* **EF-06.1 :** L’application doit permettre de voir une liste de tous les aliments de la recette sélectionnée. **(F-01)**
+* **EF-06.2 :** L’application doit laisser la possibilité de pouvoir modifier les caractéristiques liés aux aliments.
+ 
 **Données impliquées :** **D-04**.
-
----
-
-### F-07 : Affichage des quantités en arrondissant vers le haut (afin d'acheter des paquets entiers) : (Louis)
-
-* **Acteur :** Mme Delhaye
-* **Priorité :** Optionnel
-
-**Description :**  
-La solution doit être capable, après calcul de la quantité requise pour une recette, de donner le nombre de sachets qu’il faudra acheter pour avoir assez de nourriture. (Ex. : 3 sachets de 500 g de pâtes). **(RM-04)**
-
-**Exigences :**
-
-* **EF-07.1 :** La solution doit connaitre au préalable la taille des sachets de chaque aliment disponible en magasin.
-* **EF-07.2 :** La solution doit arrondir vers le haut la quantité calculée pour connaitre le nombre de sachets d’aliments requis.
-* **EF-07.3 :** La solution doit prévenir Mme Delhaye de la valeur du surplus généré par cet arrondi pour chaque aliment.
-
-**Données impliquées :** **D-04**.
-
----
-
-### F-08 : Déduction du coût de la recette sur le budget restant : (Nathan)
-
-  * **Acteur :** Mme Delhaye  
-  * **Priorité :** Optionnel  
-
-**Description :**
-La solution doit être capable de calculer le prix total d’une recette et de soustraire ce coût du budget restant une fois la recette validée.
-
-  **Exigences :**
-
-  * **EF-08.1 :** La solution doit connaitre les prix de chaque ingrédient.
-  * **EF-08.2 :** La solution doit connaitre les quantités de sachet d’ingrédient à acheter.
-  * **EF-08.3 :** La solution doit calculer le prix total de la recette une fois choisie.
-  * **EF-08.4 :** La solution doit soustraire le prix de la recette au reste du budget.
-  * **EF-08.5 :** Calcul du maximum de dépense journalière en fonction du budget restant.
-
-  **Données impliquées :** **D-04**.
 
 **Critère de validation :**  
 
-La fonctionnalité sera validée quand la solution sera capable de donner le prix total que coûtera une recette et par conséquent de mettre à jour le budget restant en fonction de ce même prix. Le reste des dépenses journalières devra également être mis à jour en corrélation avec le budget.
+Les caractéristiques d'un aliment pourront être modifiées après avoir sélectionné une recette.
 
 ---
 
-### F-09 : Ajout/suppression de nouveaux ingrédients : (Nathan)
+### F-07 : Ajout/suppression de nouveaux ingrédients : (Nathan)
 
   * **Acteur :** Mme Delhaye  
   * **Priorité :** Optionnel  
 
-**Description :**
-La solution doit être capable d’ajouter ou de supprimer un ingrédient dans la liste d’aliments si l’utilisateur le souhaite.
+**Description :** 
+Ajouter ou supprimer un ingrédient dans la recette sélectionnée.
 
-  **Exigences :**
+**Exigences :**
 
-  * **EF-09.1 :** La solution doit permettre la modification de la liste d’aliments.
-  * **EF-09.2 :** Les ingrédients doivent être disponibles pour les recettes une fois créés.
-  * **EF-09.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
+  * **EF-07.1 :** La solution doit permettre de sélectionner une recette. **(F-01)**
+  * **EF-07.2 :** Les ingrédients doivent être disponibles pour les recettes une fois créés.
+  * **EF-07.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
 
-  **Données impliquées :** **D-04, D-02**.
+**Données impliquées :** **D-04, D-02**.
 
+**Critère de validation :**
+
+Un aliment pourra être ajouté ou supprimé après avoir sélectionné une recette.
 
 **3.2 Exigences non fonctionnelles :**
 
 * **ENF-01 :** L’application doit fonctionner sur l’ordinateur portable de Madame Delhaye.
-* **ENF-02 :** L’application doit retenir le budget nourriture restant au fur et à mesure des dépenses du camp.
-* **ENF-03 :** L’application doit proposer une interface simple d’utilisation et intuitive 
+* **ENF-02 :** L’application doit proposer une interface facile d'utilisation.
 
 ## 4. Contraintes : 
 
