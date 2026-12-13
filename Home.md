@@ -27,6 +27,10 @@ Retrouvez ci-dessous l'ensemble de la documentation :
 
 *   **[Spécifications / Tests unitaires](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Sp%C3%A9cifications-et-Tests-unitaires)**
 
+*   **[Compte‐rendu du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Compte%E2%80%90rendu-du-projet-avec-la-pr%C3%A9sences-de--Mme-Delhaye)**
+
+
+## a supprimer après confirmation du groupe 
 *   **[Compte rendu après la MVP ](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Implementations-du-code-numero-2)**
 
 *   **[Compte rendu avec la cliente de la première version ](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Rapport-de-la-deuxi%C3%A8me-pr%C3%A9sentation-du-projet-:)**
