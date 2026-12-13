@@ -93,9 +93,6 @@ Suite au retour de la cliente, voici les principaux éléments à retenir de cet
 * **Design :**  
   * Il nous a aussi été suggéré de manière optionnelle de mettre un peu de style dans notre interface afin que celle-ci soit plus visuelle et plus chaleureuse.
 
-
-
-
 * **Fonctionnalité supplémentaires :**  
   * La cliente nous a demandé de pouvoir gérer le fait d’accueillir les parents un jour,  
 Par exemple, ce qui implique de devoir modifier le nombre de personnes pour les recettes.
@@ -103,3 +100,10 @@ Celle-ci est aussi réalisable, car nous pouvons revenir sur la sélection du no
 
   * **Attention :** Nous ne serons pas encore au budget , c’est ce qu’il faudra faire attention à ne pas modifier pour cette fonctionnalité. `(Q-O supplémentaire)`. 
   * Et il faut bien évidemment, au fur et à mesure de l’avancement, garder cette fonctionnalité dans notre code.
+
+
+# Compte-rendu du projet 08/12/2026
+
+## Contenu de la présentation :
+
+
