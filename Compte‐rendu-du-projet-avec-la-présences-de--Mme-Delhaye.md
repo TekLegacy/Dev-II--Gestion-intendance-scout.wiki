@@ -72,14 +72,20 @@ Cette partie ci a donc été implémentée avec une interface `GUI` en plus de l
 
 Suite au retour de la cliente, voici les principaux éléments à retenir de cette présentation :
 
-* **Touche ENTER** : Nous avons ressorti la possibilité de pouvoir valider les valeurs dans les cases input , grâce à la touche ENTER du clavier. Cela ajouterait un gros plus au projet car cela serait plus instinctif pour l’utilisateur d’avoir cette fonctionnalité. 
+* **Touche ENTER :**  
+  * Nous avons fait ressortir la possibilité de valider les valeurs dans les cases d’input grâce à la touche `ENTER` du clavier.  
+  * Cela apporterait un vrai plus au projet, car cette fonctionnalité serait plus intuitive pour Mme Delhaye.
 
-* **Message d'erreur** : Ajouter les différents messages d’erreur dans l’interface graphique est à rajouter aussi, car si nous encodons une mauvaise valeur, rien n’est affiché dans l’interface. Le fait d’afficher le message d’erreur dans l’interface permet de savoir pourquoi rien ne se passe ou quel est le problème.
+* **Message d’erreur :**  
+  * Il faut également ajouter les différents messages d’erreur dans la `GUI`.  
+  * Car si une mauvaise valeur est encodée, rien ne s’affiche à l’écran (`GUI`).  
+  * Afficher ces messages dans l’interface permettrait de comprendre pourquoi rien ne se passe ou bien d’identifier le  vrai problème.  
+  * Actuellement, les messages d'erreur sont inscrits dans la `TUI`.  
 
-    Actuellement, les messages d'erreur sont inscrits dans notre terminal.  
-
-* **Gestion des recettes et ingrédients** : Dans notre TUI, nous avons commencé à implémenter la fonctionnalité pour ajouter et supprimer des recettes et ingrédients. On nous a conseillé de bien faire attention à ne pas surcharger la page avec des boutons une fois que nous allons implémenter ces fonctionnalités dans la GUI.
-Cela doit rester clair afin d’avoir un gain de temps et donc avoir le moins de boutons possible.
+* **Gestion des recettes et ingrédients :**  
+  * Dans notre `TUI`, nous avons commencé à implémenter la fonctionnalité permettant d’ajouter et de supprimer des recettes et des ingrédients.  
+  * On nous a conseillé de veiller à ne pas surcharger la page avec des boutons lors de l’implémentation de ces fonctionnalités dans la `GUI`.  
+  * La `GUI` doit rester claire afin de gagner du temps et de limiter au maximum le nombre de boutons.
 
 * **Gestion des recettes** : Nous devrons également faire attention, lorsque nous implémenterons l’ajout et la suppression des recettes dans la GUI, à ce que, lorsque cette fonctionnalité est appelée, notre liste de recettes ait un refresh afin que le menu soit à jour.
 
