@@ -29,7 +29,7 @@ Retrouvez ci-dessous l'ensemble de la documentation :
 
 *   **[Compte‐rendu du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Compte%E2%80%90rendu-du-projet-avec-la-pr%C3%A9sences-de--Mme-Delhaye)**
 
-*   **[Planning du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Planning)**
+*   **[Planning du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Planning-du-projet)**
 
 
 ## a supprimer après confirmation du groupe 
