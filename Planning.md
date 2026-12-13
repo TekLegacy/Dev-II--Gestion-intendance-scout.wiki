@@ -1,4 +1,4 @@
-# Informations sur le document : 
+## Informations sur le document : 
 
 * **Titre :** Planning
 * **Auteurs :** **Fonteyn** Antonin, **Jebbour** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
