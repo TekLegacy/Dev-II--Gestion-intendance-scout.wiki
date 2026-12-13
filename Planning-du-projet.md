@@ -7,7 +7,7 @@
 
 ## Avancement du projet
 
-Pour suivre l'avancement du projet, veuillez consulter les pages dédiées **[Compte‐rendu du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Compte%E2%80%90rendu-du-projet-avec-la-pr%C3%A9sences-de--Mme-Delhaye)** ou bien **[issue](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/issues/views/MDQ6VmlldzMzODIy)** 
+Pour suivre l'avancement du projet, veuillez consulter le page dédiée au  **[Compte‐rendu du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Compte%E2%80%90rendu-du-projet-avec-la-pr%C3%A9sences-de--Mme-Delhaye)** ou bien la page des **[issues](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/issues/views/MDQ6VmlldzMzODIy)** 
 
 ## Etat d'avancement global au niveau des fonctionnalités :
 
