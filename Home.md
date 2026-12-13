@@ -31,7 +31,7 @@ Retrouvez ci-dessous l'ensemble de la documentation :
 
 *   **[Planning du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Planning-du-projet)**
 
-*   **[Conversation avec Mme Delhaye](https://github.com/MedUseer/Dev2Projet-2026-2027/wiki/Annexes-%E2%80%90-conversation-externes-avec-le-chatbot)**
+*   **[Conversation avec Mme Delhaye](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Annexes-%E2%80%90-conversation-avec-Mme-Delhaye)**
 
 ## a supprimer après confirmation du groupe 
 *   **[Compte rendu après la MVP ](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Implementations-du-code-numero-2)**
