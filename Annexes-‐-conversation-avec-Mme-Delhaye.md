@@ -1,4 +1,9 @@
-# Échange avec Mme Delhaye
+# Informations sur le document : 
+
+* **Titre :** Échange avec Mme Delhaye
+* **Auteurs :** **Fonteyn** Antonin, **Jebbour** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
+* **Usage de l'IA :** Aucune
+* **Usage d'un correcteur grammaticale et d'orthographe :** Grammarly.com
 
 ## 12/10/2026
 
