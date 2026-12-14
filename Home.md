@@ -33,9 +33,5 @@ Retrouvez ci-dessous l'ensemble de la documentation :
 
 *   **[Conversation avec Mme Delhaye](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Annexes-%E2%80%90-conversation-avec-Mme-Delhaye)**
 
-## a supprimer après confirmation du groupe 
-*   **[Compte rendu après la MVP ](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Implementations-du-code-numero-2)**
-
-*   **[Compte rendu avec la cliente de la première version ](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Rapport-de-la-deuxi%C3%A8me-pr%C3%A9sentation-du-projet-:)**
 
     
