@@ -3,7 +3,7 @@
 * **Titre :** Échange avec Mme Delhaye
 * **Auteurs :** **Fonteyn** Antonin, **Jebbour** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
 * **Usage de l'IA :** Aucune
-* **Usage d'un correcteur grammaticale et d'orthographe :** Grammarly.com
+* **Discussion avec la cliente :** [Discussion avec Mme Delhaye](https://oui.ephec.be/channels/85017a36-af64-44ad-aafa-16bd93a509d5)
 
 ## 12/10/2026
 
