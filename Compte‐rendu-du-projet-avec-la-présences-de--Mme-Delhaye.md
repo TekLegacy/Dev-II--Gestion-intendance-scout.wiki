@@ -106,4 +106,23 @@ Celle-ci est aussi réalisable, car nous pouvons revenir sur la sélection du no
 
 ## Contenu de la présentation :
 
+* **Modification des fonctions des boutons :**
+    * Un premier bouton permettrait de visualiser les ingrédients de cette recette et son coût. 
+    * Ainsi qu'un deuxième bouton pour valider cette recette, ce qui permet de déduire le coût de cette recette du budget et d'ajouter cette recette au menu afin de savoir quelle recette a déjà été sélectionnée durant le camp. 
+    * Certains noms de boutons ne sont pas intuitifs et sont donc à revoir afin que l'interface soit plus facile à comprendre. 
+
+* **Gestion d'erreur :**
+    * La gestion d'erreur n'était pas bien implémentée, lorsque nous cliquions sur le bouton `Recommencer`, si nous avions ensuite une erreur, celle-ci ne s'affichait pas. 
+
+* **TUI :**
+    * Dans l'avancement de notre projet, l'implémentation d'une interface Textual (`TUI`) n'a pas encore été implémentée.
+
+* **Partie Démonstration :**
+    * Afin que la démonstration soit fluide, il est préférable de faire un scénario fonctionnel sans obligatoirement montrer ce que tous les boutons ont comme fonctionnalités, par exemple. 
+    * Pour présenter, il faut se mettre à la place de notre client et expliquer de quelle manière le programme soutient le client. 
+    * Et pour finir, il est préférable de préremplir un maximum de champs afin de fluidifier la démonstration et de ne pas perdre de temps. 
+
+  
+
+
 
