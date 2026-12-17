@@ -1,3 +1,11 @@
+# Informations sur le document : 
+
+* **Titre :** Compte-rendu du projet avec la présences de  Mme Delhaye 
+* **Auteurs :** **Fonteyn** Antonin, **Jebbour** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
+* **Usage de l'IA :** Aucune
+* **Usage d'un correcteur grammaticale et d'orthographe :** Grammarly.com
+
+
 # Diagramme de classes
 
 <img width="762" height="482" alt="Diagramme classe fd blanc " src="https://github.com/user-attachments/assets/00f7bedc-9cff-407b-b6a8-429a64930545" />
@@ -18,5 +26,3 @@ Si le menu est supprimé, les recettes existeront toujours et, inversement, si u
 
 * _Une recette est composée d’ingrédients (1..* / 0..*) :_ Une recette contient plusieurs ingrédients et plusieurs ingrédients peuvent être dans une recette. Cependant, un ingrédient peut aussi être ajouté, mais se trouver pendant un moment sans recette.
 
-
-Orthographe corrigée sur grammarly.com
