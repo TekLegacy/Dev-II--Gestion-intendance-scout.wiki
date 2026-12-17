@@ -1,3 +1,10 @@
+# Informations sur le document : 
+
+* **Titre :** Compte-rendu du projet avec la présences de  Mme Delhaye 
+* **Auteurs :** **Fonteyn** Antonin, **Jebbour** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
+* **Usage de l'IA :** Aucune
+* **Usage d'un correcteur grammaticale et d'orthographe :** Grammarly.com
+
 # Diagramme Use Case
 
 <img width="724" height="724" alt="Diagramme use casse  " src="https://github.com/user-attachments/assets/9ae71b71-dd30-4285-b3cb-d301750a6963" />
