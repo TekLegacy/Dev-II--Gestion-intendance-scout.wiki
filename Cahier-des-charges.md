@@ -132,7 +132,7 @@ Parcourir la liste des recettes disponibles et en choisir une.
 
 **Critère de validation :**  
 
-Les recettes s'affichent sous forme d'une liste et l'on peut choisir l'une d'entre elles.
+Les recettes s'affichent sous forme d'une liste et l'on peut choisir l'une d'entre elles. Suite a ce choix, le coût et les différents aliments frais seront affichées (RM-09, RM-04).
 
 ---
 
