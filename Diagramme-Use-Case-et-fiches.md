@@ -22,16 +22,19 @@
 ## F-01 lister et choisir différentes recettes : (Antonin)
 ### **Résumer :**
 
-Madame Delhaye souhaite pouvoir, grâce à une liste de recettes, en choisir une. 
+Madame Delhaye souhaite pouvoir choisir une recette dans une liste. Une fois celle-ci validée, elle est ajoutée au menu des recettes déjà validées.  
 
 ### **Acteur :**
 
 * Acteur principal :  Madame Delhaye 
 * Acteur secondaire : Aucun  
 
+### **Préconditions :**
+* Au moins une recette doit être existante dans le menu du camp.
+
 ### **Postconditions :** 
 
-* **En cas de succès** : Le programme proposera une liste avec la possibilité de choisir une recette présente dans cette liste.
+* **En cas de succès** : Le programme proposera une liste des recettes disponibles.
 * **En cas d’échec** : Aucune liste ne sera proposée sur le programme.
 
 ### **Scenario nominal :**
@@ -39,16 +42,19 @@ Madame Delhaye souhaite pouvoir, grâce à une liste de recettes, en choisir une
 1. Madame Delhaye parcourt la liste des recettes
 2. Elle en sélectionne une d’entre elles
 3. Le programme lui demande si elle est sûre de bien vouloir choisir celle-ci.
-4. Le programme alerte la présence d’aliments frais s’il y en a **(F-04)**, affiche les quantités à acheter **(F-07)** et déduit le coût de cette recette du budget principal. 
+4. Le programme notifie la présence d’aliments frais s’il y en a **(F-04)**, affiche les quantités à acheter **(RM-04)** et déduit le coût de cette recette du budget principal. 
 
 ### **Scenario Alternatif :**
 
-* Madame Delhaye consulte la liste des ingrédients présents dans la recette (EF-01.2)
+* Madame Delhaye peut la liste des ingrédients présents dans la recette (EF-01.2), avant de valider celle-ci. (Etape 2)
+* En cas de liste vide, rien ne s'affiche et il faudra ajouter des recettes au menu du camp (F-05). 
+* En cas de recette sans ingrédients, rien ne s'affiche et il faudra en ajouter à cette recette (F-07). 
+* En cas de budget insuffisant, la recette ne peut pas être ajoutée au menu des recettes sélectionnées.    
 
 ### **Traçabilité :** 
 
 * **Exigences couvertes** : EF-01.1, EF-01.2, EF-01.3  
-* **Données impliquées** : D-04.  
+* **Données impliquées** : D-02, D-03.  
 
 
 ## F-02 : Calculer le budget en fonction du nombre de personnes (Hatim)
