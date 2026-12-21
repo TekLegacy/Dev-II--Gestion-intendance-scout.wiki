@@ -7,7 +7,8 @@
 
 # Diagramme Use Case
 
-<img width="724" height="724" alt="Diagramme use casse  " src="https://github.com/user-attachments/assets/9ae71b71-dd30-4285-b3cb-d301750a6963" />
+<img width="740" height="560" alt="fiche use case " src="https://github.com/user-attachments/assets/7fb6ba67-304a-4a78-a1ff-d7fd14904d79" />
+
 
 ## Fiches Use Case : 
 
