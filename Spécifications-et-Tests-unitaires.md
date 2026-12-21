@@ -17,7 +17,7 @@ Calcule le coût total d'une recette de chaque ingrédient qui lui compose via l
 
 | Cas | Entrée : `recette.ingredient` | Sortie : `cout` |
 |---|---|---|
-| Aucun ingrédient | [ ] (aucun ingrédient) | `0` |
+| Aucun ingrédient | [ ] (aucun ingrédient) | `0.0` |
 | Un ingrédient | un ingrédient avec un prix de 1.2 | `1.2` |
 | Un ingrédient, 3 paquets | trois ingrédient avec un prix de 2.0 | `6.0` |
 | Deux ingrédients | deux ingrédients avec des prix 2.5 et 3.0 | `5.5` |
@@ -34,7 +34,7 @@ Calcule le coût total d'une recette de chaque ingrédient qui lui compose via l
 
 * **POST :** 
   * La méthode retourne la somme des prix de tous les ingrédients 
-  * La méthode retourne `0` si la recette n'a pas d'ingrédient
+  * La méthode retourne `0.0` si la recette n'a pas d'ingrédient
   * La liste `recette.ingredient` n'est pas modifiée.
 
 * **Exception :**
