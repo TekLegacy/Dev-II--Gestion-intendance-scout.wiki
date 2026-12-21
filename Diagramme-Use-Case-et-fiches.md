@@ -19,7 +19,7 @@
 * **F-09 :** Ajouter/Supprimer de nouveaux ingrédients. 
 * **F-05, F-06, F-07 :** Non développés. 
 
-## F-01 lister et choisir différentes recettes : (Antonin)
+## F-01 : lister et choisir différentes recettes : (Antonin)
 ### **Résumer :**
 
 Madame Delhaye souhaite pouvoir choisir une recette dans une liste. Une fois celle-ci validée, elle est ajoutée au menu des recettes déjà validées.  
@@ -126,7 +126,7 @@ Calculer automatiquement le nombre total de portions d’un repas en fonction du
 
 - **Données impliquées** : RM-03
 
-## F-04 Affichage de la présence d’aliment frais : (Louis)
+## F-04 : Affichage de la présence d’aliment frais : (Louis)
 ### **Résumer :** 
 
 Analyser la recette choisie afin de pouvoir avertir Mme Dehaye de la présence de produits frais à l’intérieur pour anticiper l’achat de ceux-ci et prévoir leur conservation. 
@@ -158,41 +158,6 @@ Analyser la recette choisie afin de pouvoir avertir Mme Dehaye de la présence d
 
 * **Exigences couvertes** : EF-04.1, EF-04.2 
 * **Données impliquées** : D-04  
-
-
-## F-08 Déduire le coût de la recette sur le budget restant : (Louis)
-### **Résumer :** 
-
-Lors de la sélection et de la validation d’une recette, son montant sera déduit du budget restant du camp.  
-
-### **Acteur :** 
-
-* Acteur principal :  Madame Delhaye 
-* Acteur secondaire : Aucun 
-
-### **Préconditions :** 
-- Le couts de la recette dois être calculée. 
-
-### **Postconditions :** 
-
-* **En cas de succès** : Le cout de la recette est calculé puis soustrait du budget restant
-* **En cas d’échec** : Le budget restant est inférieur au coût de la recette, un message d'erreur s'affiche.   
-
-### **Scenario nominal :** 
-
-1. Mme Dehaye sélectionne et valide une recette
-2. La solution calcule le montant sur base du prix et des quantités de chaque ingrédient de la recette sélectionnée
-3. La solution soustrait ce prix du budget restant
-
-
-### **Scenario Alternatif :**
-
-En cas d'erreur, lorsque Mme Delhaye selectionne une recette et que le cout de la recette est superieur au budget restant. Le budget n'est pas modifier et le programme indique que le  budget est insuffisant
-
-### **Traçabilité :** 
-
-* **Exigences couvertes** : EF-0.8.1, EF-0.8.2, EF-0.8.3, EF-0.8.4
-* **Données impliquées** : RM-09 
 
 ## F-0-7 : Ajouter/supprimer un ingrédient (Hatim)
 
