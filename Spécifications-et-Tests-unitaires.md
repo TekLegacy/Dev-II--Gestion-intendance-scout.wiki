@@ -21,7 +21,7 @@ Calcule le coût total d'une recette de chaque ingrédient qui lui compose via l
 | Un ingrédient | un ingrédient avec un prix de 1.2 | `1.2` |
 | Un ingrédient, 3 paquets | trois ingrédient avec un prix de 2.0 | `6.0` |
 | Deux ingrédients | deux ingrédients avec des prix 2.5 et 3.0 | `5.5` |
-| Deux ingrédients, 2 paquets et 1 paquets | deux ingrédients avec des prix 2.5 et 3.0 | `8.5` |
+| Deux ingrédients, 2 paquets et 1 paquets | deux ingrédients avec des prix 2.5 et 3.0 | `8.0` |
 | Un ingrédient, paquets <= 0 | Impossible : `Ingredient` lève une `ValueError` à la création de l'ingredient | Pas de cas à traiter dans cette méthode |
 | Prix négatif d'un ingrédient | Impossible : `Ingredient` lève une `ValueError` à la création de l'ingredient | Pas de cas à traiter dans cette méthode |
 
