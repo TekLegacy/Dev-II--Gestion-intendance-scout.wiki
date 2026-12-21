@@ -1,16 +1,17 @@
 # _Jebbour Hatim_
 ## 1. `Menu.cacul_cout`
 
-### Signature :
-
+### Méthode :
 ```python
 def calcul_cout(self, recette) -> float
 ```
 
-### Pointeur vers le code :
+### Résumé :
+Calcule le coût total d'une recette de chaque ingrédient qui lui compose via la formule : `prix × paquets`
 
-**Fichier :** `classe.py`, classe `Menu`, 
-méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L180) (lignes 180 à 200).
+### Pointeur vers le code :
+**Fichier :** `classe/classe_menu.py`, 
+**Méthode :** [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L180) (lignes XXX à XXX).
 
 ### Valeurs d'entrée/sortie :
 
@@ -18,22 +19,36 @@ méthode [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance
 |---|---|---|
 | Aucun ingrédient | [ ] (aucun ingrédient) | `0` |
 | Un ingrédient | un ingrédient avec un prix de 1.2 | `1.2` |
+| Un ingrédient, 3 paquets | trois ingrédient avec un prix de 2.0 | `6.0` |
 | Deux ingrédients | deux ingrédients avec des prix 2.5 et 3.0 | `5.5` |
+| Deux ingrédients, 2 paquets et 1 paquets | deux ingrédients avec des prix 2.5 et 3.0 | `8.5` |
+| Un ingrédient, paquets <= 0 | Impossible : `Ingredient` lève une `ValueError` à la création de l'ingredient | Pas de cas à traiter dans cette méthode |
+| Prix négatif d'un ingrédient | Impossible : `Ingredient` lève une `ValueError` à la création de l'ingredient | Pas de cas à traiter dans cette méthode |
 
 
 ### Spécification :
-
 * **PRE :** 
-   * `recette.ingredient` est une liste d'`Ingredient`
+   * `recette.ingredient` est une liste d'`Ingredient`.
    * Le prix de chaque ingrédient est un nombre positif.
+   * Le nombre de paquets de chaque ingrédient est un entier au moins égal à 1.
 
 * **POST :** 
   * La méthode retourne la somme des prix de tous les ingrédients 
   * La méthode retourne `0` si la recette n'a pas d'ingrédient
   * La liste `recette.ingredient` n'est pas modifiée.
 
+* **Exception :**
+  * La méthode ne lève aucune exception.
+  * Les valeurs invalides de prix et de paquets sont directement refusées à la création de l'`Ingredient`
+
+### Référence au cahier des charges
+
+* **RM-09 :** le coût calculé estdirectement déduit du budget lors du choix d'une recette.
+* Critère de validation de `F-01` : le coût s'affiche uniquement après le choix d'une recette.
+
+
 ### Pointeur vers le Test Unitaire :
-Fichier : [`TestCaculCout.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestCaculCout.py)
+Fichier : [`test_unitaire/classeMenu/TestCaculCout.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestCaculCout.py)
 
 **Utilité :** Ce test vérifie tout les cas possible sur le calcul du coût d'une recette dans les cas normaux (vide, un ingrédient ou plusieurs ingrédients) mais aussi qu'il vérifie le fait que la méthode ne modifie pas la recette.
 
