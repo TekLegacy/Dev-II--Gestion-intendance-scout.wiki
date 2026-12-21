@@ -17,6 +17,7 @@
 | v1 | 08/12/2026 | Amélioration du cahier des charges suite à la première évaluation |
 | v1.1 | 09/12/2026 | Réécriture de certaine Fonctionnalités  |
 | v1.2 | 17/12/2026 | Fermeture des questions ouvertes suite a la correction de la modélisation |
+| v1.3 | 21/12/2026 | Modification des fonctionnalités par rapport aux fiches Use Case |
 
 
 ## Conventions d’identification : 
@@ -164,7 +165,7 @@ Le budget total du camp s'affiche après avoir choisi le nombre de participants,
 * **Priorité :** Indispensable  
 
 **Description :**
-Calculer le nombre de portions exactes afin de pouvoir calculer les quantités pour les courses.
+Calculer le nombre de portions exactes afin de pouvoir calculer les quantités d'une recette sélectionnée pour les courses.
 
 **Exigences :**
 
@@ -176,7 +177,7 @@ Calculer le nombre de portions exactes afin de pouvoir calculer les quantités p
 
 **Critère de validation :** 
 
-Les quantités exactes sont calculées en fonction du nombre de portions par tranches d'âge.
+Les quantités exactes sont calculées en fonction du nombre de portions par tranches d'âge pour la recette selectionnée.
 
 ---
 
