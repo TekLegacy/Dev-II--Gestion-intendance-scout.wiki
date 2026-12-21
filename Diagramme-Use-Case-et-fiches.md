@@ -61,14 +61,14 @@ Madame Delhaye souhaite pouvoir choisir une recette dans une liste. Une fois cel
 
 ### **Résumer :**   
 
-Permet de calculer automatiquement le budget total du camp à partir de la durée du camp, du nombre de personnes présentes et du montant journalier par personne.
+Calculer le budget total du camp à partir de la durée du camp, du nombre de personnes présentes et du montant journalier par personne.**(RM-02, RM-08)**
 
 ### **Acteurs :**
 * **Acteur principal :** Madame Delhaye
 * **Acteur secondaire :** Aucun
 
 ### **Préconditions :**
-* Le montant journalier par personne de l’année en cours est enregistré dans la solution.
+* Le montant journalier de référence **(RM-02)** et la durée du camp **(D-05)** sont connus ou modifiable.
 
 ### **Postconditions :**
 * **En cas de succès :** Le budget global du camp est calculé et affiché.
@@ -76,16 +76,16 @@ Permet de calculer automatiquement le budget total du camp à partir de la duré
 
 ### **Scénario nominal :**
 1. Mme Delhaye saisit le nombre de personnes présentes au camp.
-2. Mme Delhaye saisit ou met à jour le montant journalier de référence **(RM-02)**.
-3. La solution multiplie le nombre de personnes présentes par la durée fixe du camp **(D-07)** et par le montant journalier.
+2. Mme Delhaye confirme ou met à jour le montant journalier de référence **(RM-02)** ou la durée du camps **(D-05)**.
+3. La solution multiplie le nombre de personnes présentes par la durée fixe du camp **(D-05)** et par le montant journalier **(RM-02)** .
 4. La solution affiche instantanément le montant total du budget global.
 
 ### **Scénario alternatif :**
 * En cas de valeur incorrect ou de champ manquant, la solution interrompt le calcul et demande à Mme Delhaye de saisir une valeur correcte ou de compléter les champs manquants.
 
 ### **Traçabilité :**
-* **Exigences couvertes :** EF-02.1, EF-02.2, EF-02.3
-* **Données impliquées :** D-07, RM-02
+* **Exigences couvertes :** `EF-02.1, EF-02.2`
+* **Données / Règle métier impliquées :** `D-05, RM-02, RM-08`
 
 
 ## F-03 : Calculer le nombre de portions afin d’acheter les quantités exactes : (Nathan)
@@ -197,7 +197,7 @@ En cas d'erreur, lorsque Mme Delhaye selectionne une recette et que le cout de l
 ## F-09 : Ajouter/supprimer un ingrédient (Hatim)
 
 ### **Résumé :**  
-Permet à Mme Delhaye d’ajouter ou de supprimer un ingrédient dans une recette.
+Ajouter ou supprimer un ingrédient dans une recette.
 
 ### **Acteurs :**
 * **Acteur principal :** Madame Delhaye
