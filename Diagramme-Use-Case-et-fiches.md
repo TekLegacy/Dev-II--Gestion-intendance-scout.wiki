@@ -81,7 +81,7 @@ Calculer le budget total du camp à partir de la durée du camp, du nombre de pe
 4. La solution affiche instantanément le montant total du budget global.
 
 ### **Scénario alternatif :**
-* En cas de valeur incorrect ou de champ manquant, la solution interrompt le calcul et demande à Mme Delhaye de saisir une valeur correcte ou de compléter les champs manquants.
+- Étapes 1 – 2 : En cas de valeur incorrect ou de champ manquant, la solution interrompt le calcul et demande à Mme Delhaye de saisir une valeur correcte ou de compléter les champs manquants.
 
 ### **Traçabilité :**
 * **Exigences couvertes :** `EF-02.1, EF-02.2`
