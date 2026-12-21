@@ -57,8 +57,8 @@ Fichier : [`test_unitaire/classeMenu/TestCaculCout.py`](https://github.com/TekLe
 |---|---|---|
 | 1 | Recette sans ingrédient | `0` |
 | 2 | Un ingrédient (prix 2.0, paquets 3) | `6.0` |
-| 3 | Deux ingrédients (3.0 + 3.0) | `6.0` |
-| 4 | Recette après calcul | ingrédients inchangés ou validation du test |
+| 3 | Deux ingrédients (prix 1.5, paquets 2) et (prix 3.0, paquets 1) | `6.0` |
+| 4 | Le calcul ne modifie pas la recette (un ingrédient : prix 2.0, paquets 3) | ingrédients inchangés et validation du test `6.0` |
 
 ---
 
