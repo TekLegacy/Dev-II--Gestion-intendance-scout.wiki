@@ -126,7 +126,7 @@ Calculer automatiquement le nombre total de portions d’un repas en fonction du
 
 - **Données impliquées** : RM-03
 
-## F-04 Alerter la présence d’aliment frais : (Louis)
+## F-04 Affichage de la présence d’aliment frais : (Louis)
 ### **Résumer :** 
 
 Analyser la recette choisie afin de pouvoir avertir Mme Dehaye de la présence de produits frais à l’intérieur pour anticiper l’achat de ceux-ci et prévoir leur conservation. 
