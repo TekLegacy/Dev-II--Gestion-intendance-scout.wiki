@@ -136,23 +136,23 @@ Analyser la recette choisie afin de pouvoir avertir Mme Dehaye de la présence d
 * Acteur principal :  Madame Delhaye 
 * Acteur secondaire : Aucun 
 
+### **Préconditions :** 
+
+- Au moins une recette doit exister dans le menu du camp.
+- Il faut au minimum la présence d'un ingrédient dans la recette sélectionnée. 
+
 ### **Postconditions :** 
 
-* **En cas de succès** : Les ingrédients frais sont clairement identifiés avec une alerte visuelle affichée à Mme Dehaye. 
-* **En cas d’échec** : L’analyse de la recette ne parvient pas à détecter les ingrédients frais ou aucune alerte ne s’affiche.   
-
+* **En cas de succès** : Les ingrédients frais sont clairement identifiés avec une alerte visuelle affichée à Mme Dehaye.
+* **En cas d’échec** : L’analyse de la recette ne parvient pas à détecter les ingrédients frais, rien ne s'afficheras.
 ### **Scenario nominal :** 
 
-1. Mme Delhaye sélectionne une recette
-2. La solution analyse la liste des ingrédients de la recette. 
-3. La solution va comparer les différentes données pour identifier les ingrédients qui correspondent à la catégorie des aliments frais **(RM-01)**. 
-4. La solution dresse une liste des ingrédients frais. 
-5. La solution affiche clairement une liste des ingrédients frais à Mme Delhaye pour lui permettre de bien prévoir ses courses et les conservations des produits à l’avance.   
+1. Mme Delhaye sélectionne une recette afin de voir les caractéristiques de celle-ci.
+2. Lors de l'affichage de la liste des ingrédients, le programme indique si l'aliment est frais ou non (RM-01). 
 
 ### **Scenario Alternatif :**
 
-* En cas de non-présence d’aliment frais dans une recette, un simple message indique qu’aucun aliment frais n’est présent dans cette recette. 
-* En cas d’échec de l’analyse des ingrédients, la solution indiquera un avertissement expliquant qu’elle ne sait pas vérifier l’analyse d’aliment frais. 
+* En cas d’échec de l’analyse des ingrédients, la solution indiquera un avertissement expliquant qu’elle ne sait pas vérifier l’analyse d’aliment frais (étape 2). 
 
 ### **Traçabilité :** 
 
@@ -170,25 +170,29 @@ Lors de la sélection et de la validation d’une recette, son montant sera déd
 * Acteur principal :  Madame Delhaye 
 * Acteur secondaire : Aucun 
 
+### **Préconditions :** 
+- Le couts de la recette dois être calculée. 
+
 ### **Postconditions :** 
 
 * **En cas de succès** : Le cout de la recette est calculé puis soustrait du budget restant
-* **En cas d’échec** : Le budget restant n’est pas modifié ou le calcul du montant d’une recette ne donne pas le bon résultat ayant pour conséquence une mauvaise soustraction du budget restant   
+* **En cas d’échec** : Le budget restant est inférieur au coût de la recette, un message d'erreur s'affiche.   
 
 ### **Scenario nominal :** 
 
-1. Mme Dehaye sélectionne et valide une recette 
-2. La solution calcule le montant sur base du prix et des quantités de chaque ingrédient de la recette sélectionnée 
-3. La solution soustrait ce prix du budget restant   
+1. Mme Dehaye sélectionne et valide une recette
+2. La solution calcule le montant sur base du prix et des quantités de chaque ingrédient de la recette sélectionnée
+3. La solution soustrait ce prix du budget restant
+
 
 ### **Scenario Alternatif :**
 
-* En cas d’erreur de soustraction du montant de la recette sélectionnée, un message d’erreur sera affiché. Le message indiquera le montant total de la recette afin que l’utilisateur puisse prendre conscience de ce qu’il faut enlever et calculer le budget restant. 
+En cas d'erreur, lorsque Mme Delhaye selectionne une recette et que le cout de la recette est superieur au budget restant. Le budget n'est pas modifier et le programme indique que le  budget est insuffisant
 
 ### **Traçabilité :** 
 
 * **Exigences couvertes** : EF-0.8.1, EF-0.8.2, EF-0.8.3, EF-0.8.4
-* **Données impliquées** : D-06 
+* **Données impliquées** : RM-09 
 
 ## F-09 : Ajouter/supprimer un ingrédient (Hatim)
 
