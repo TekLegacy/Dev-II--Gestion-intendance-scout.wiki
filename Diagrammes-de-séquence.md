@@ -52,14 +52,18 @@ Le retour est un `bool` car cela nous retourne False en fonction de la présence
 
 ### Scénario nominal :
 
-**Ce diagramme suit le scénario nominal de la fiche F-02 :** Mme Delhaye saisit le nombre de personne présente et le montant journalier, et le système affiche le budget global. 
+**Ce diagramme suit le scénario nominal de la [fiche use case F-02](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Diagramme-Use-Case-et-fiches#f-02--calculer-le-budget-en-fonction-du-nombre-de-personnes-hatim):**
+ 
+  - Mme Delhaye saisit le nombre de personne présente, met à jour ou confirme le montant journalier et la durée du camp et pui s le système affiche le budget global. 
 
-Le diagramme montre aussi le cas d’un échec, où d’une valeur manquante ou négative, le calcul s’arrête.
+  - En cas d'échec (valeurs manquantes ou négatives), le calcul est interrompu et un message d'erreur est affiché afin de demander une nouvelle saisie.
 
 ***
 
 ### Déroulement :
-Mme Delhaye saisit le nombre de personnes et met à jour le montant journalier via l’interface de la solution. L’interface appelle `calcul_budget` sur la classe `Camp`. Si les valeurs sont valides alors `camp` retourne un `float` et l’interface affiche le budget. Sinon, elle affiche un message d’erreur.
+- Mme Delhaye saisit le nombre de personnes et met à jour ou confirme le montant journalier et la durée du camp via l’interface de la solution.  
+- L’interface appelle `calcul_budget` sur la classe `Camp`.  
+- Si les valeurs sont valides alors `camp` retourne un `float` et l’interface affiche le budget. Sinon, elle affiche un message d’erreur.
 
 ***
 
