@@ -1,20 +1,23 @@
 # _Jebbour Hatim_
 ## 1. `Menu.cacul_cout`
 
+
 ### Méthode :
 ```python
 def calcul_cout(self, recette) -> float
 ```
 
+
 ### Résumé :
 Calcule le coût total d'une recette de chaque ingrédient qui lui compose via la formule : `prix × paquets`
+
 
 ### Pointeur vers le code :
 **Fichier :** `classe/classe_menu.py`, 
 **Méthode :** [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L180) (lignes XXX à XXX).
 
-### Valeurs d'entrée/sortie :
 
+### Valeurs d'entrée/sortie :
 | Cas | Entrée : `recette.ingredient` | Sortie : `cout` |
 |---|---|---|
 | Aucun ingrédient | [ ] (aucun ingrédient) | `0.0` |
@@ -31,18 +34,15 @@ Calcule le coût total d'une recette de chaque ingrédient qui lui compose via l
    * `recette.ingredient` est une liste d'`Ingredient`.
    * Le prix de chaque ingrédient est un nombre positif.
    * Le nombre de paquets de chaque ingrédient est un entier au moins égal à 1.
-
 * **POST :** 
   * La méthode retourne la somme des prix de tous les ingrédients 
   * La méthode retourne `0.0` si la recette n'a pas d'ingrédient
   * La liste `recette.ingredient` n'est pas modifiée.
-
 * **Exception :**
   * La méthode ne lève aucune exception.
   * Les valeurs invalides de prix et de paquets sont directement refusées à la création de l'`Ingredient`
 
 ### Référence au cahier des charges
-
 * **RM-09 :** le coût calculé estdirectement déduit du budget lors du choix d'une recette.
 * Critère de validation de `F-01` : le coût s'affiche uniquement après le choix d'une recette.
 
@@ -64,15 +64,18 @@ Fichier : [`test_unitaire/classeMenu/TestCaculCout.py`](https://github.com/TekLe
 
 ## 2. `Menu.contient_frais`
 
-### Signature:
-
+### Méthode :
 ```python
 def contient_frais(self, recette) -> bool
 ```
 
-### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Menu`, méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L202) (lignes 202 à 224).
+### Résumé
+La méthode indique si la recette contient au moins un ingrédient frais.
+
+
+### Pointeur vers le code :
+Fichier : `classe/classe_menu.py`, méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L202) (lignes xxx à xxx).
 
 
 ### Valeurs d'entrée/sortie :
@@ -95,6 +98,14 @@ Fichier : `classe.py`, classe `Menu`, méthode [`contient_frais`](https://github
    * la méthode retourne `False` si aucun ingrédient n'est frais
    * la méthode retourne `False` si la recette n'a aucun ingrédient
    * la recette n'est pas modifiée.
+* **Exception :**
+  * La méthode ne lève aucune exception.
+
+
+### Référence au cahier des charges
+* EF-04.1 : il doit identifier et lister les ingrédients frais de la recette.
+* EF-04.2 : il doit afficher si la recette contient au moins un aliment frais.
+
 
 ### Pointeur vers le Test Unitaire :
 **Fichier :** [`TestContientFrais.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestContientFrais.py)
