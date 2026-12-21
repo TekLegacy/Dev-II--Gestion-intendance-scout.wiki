@@ -106,6 +106,16 @@ Celle-ci est aussi réalisable, car nous pouvons revenir sur la sélection du no
 
 ## Contenu de la présentation :
 
+- Pour cette démonstration, nous avons rajouté l’élément manquant ou causant un problème lors de la dernière version présentée. Nous avons donc ajouté la possibilité d’appuyer sur la touche ENTER pour valider les valeurs dans un champ de saisie.
+
+- Lorsque nous modifions le nom d'une recette, toutes les listes contenant cette recette modifiée sont mises à jour. 
+
+- Nous avons également intégré dans notre `GUI` l'affichage des erreurs afin que l'utilisateur puisse savoir pourquoi rien ne se passe lorsqu'il y a une erreur. 
+
+- Nous avons également rajouté des fonctionnalités, telles que la gestion (ajout/suppression/modification) des ingrédients dans une recette et la possibilité de renommer une recette. 
+ 
+## Retour avec la cliente :
+
 * **Modification des fonctions des boutons :**
     * Un premier bouton permettrait de visualiser les ingrédients de cette recette et son coût. 
     * Ainsi qu'un deuxième bouton pour valider cette recette, ce qui permet de déduire le coût de cette recette du budget et d'ajouter cette recette au menu afin de savoir quelle recette a déjà été sélectionnée durant le camp. 
