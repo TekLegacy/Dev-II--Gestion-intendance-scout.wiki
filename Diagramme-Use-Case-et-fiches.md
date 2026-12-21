@@ -194,10 +194,10 @@ En cas d'erreur, lorsque Mme Delhaye selectionne une recette et que le cout de l
 * **Exigences couvertes** : EF-0.8.1, EF-0.8.2, EF-0.8.3, EF-0.8.4
 * **Données impliquées** : RM-09 
 
-## F-09 : Ajouter/supprimer un ingrédient (Hatim)
+## F-0-7 : Ajouter/supprimer un ingrédient (Hatim)
 
 ### **Résumé :**  
-Ajouter ou supprimer un ingrédient dans une recette.
+Permet à Mme Delhaye d'ajouter un ingrédient ou de le supprimer
 
 ### **Acteurs :**
 * **Acteur principal :** Madame Delhaye
@@ -213,14 +213,25 @@ Ajouter ou supprimer un ingrédient dans une recette.
 
 
 ### **Scénario nominal :**
-1. Mme Delhaye accède à l’interface d’ajout ou de suppression d’ingrédient.
-2. Pour un ajout, Mme Delhaye saisit le nom, le prix d’achat, le nombre de paquets et indique si l’ingrédient est frais ou non.
-3. Pour une suppression, Mme Delhaye choisit l’ingrédient à supprimer dans la liste.
-4. La suppression retire l’ingrédient de toutes les recettes.
+
+- **Ajout :**
+  - Mme Delhaye accède à l’interface d’ajout ou de suppression d’ingrédient.
+  - Pour un ajout, Mme Delhaye saisit le nom, le prix, la taille de sachet **(D-04)** et indique si l’ingrédient est frais ou non **(D-02)**.
+  - Le système valide et enregistre l'ingrédient
+
+- **Suppression :**
+  - Mme Delhaye choisit l’ingrédient à supprimer dans la liste.
+  - Le système retire l'ingrédient et met à jour les recettes.
+
 
 ### **Scénarios alternatifs :**
-* Lors de l’ajout d’un ingrédient, si un des champ obligatoire n’est pas renseigné, l’ajout est refusé et un message d’erreur indique le champ manquant.
+- **Ajout :**
+  - Étape 2 : Lors de l’ajout d’un ingrédient, si un des champ obligatoire n’est pas renseigné, l’ajout est refusé et un message d’erreur indique le champ manquant.
+
+- **Suppression :**
+  - Étape 2 : Refus de confirmation de suppression, la suppression sera annulée.
+
 
 ### **Traçabilité :**
-* **Exigences couvertes :** EF-09.1, EF-09.2, EF-09.3
-* **Données impliquées :** D-06, D-04
+* **Exigences couvertes :** `EF-07.1, EF-07.2, EF-07.3`
+* **Données impliquées :** `D-02, D-04`
