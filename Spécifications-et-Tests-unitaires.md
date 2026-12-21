@@ -143,7 +143,8 @@ méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-inten
    * `old_recette` est une string qui contient le nom de la recette à supprimer.
 
 * **POST :** 
-   * Retourne un message de confirmation **" `old recette` a bien été supprimé de la liste"** si la recette portant le nom old_recette figurée dans self.all_recette 
+   * Retourne un message de confirmation **" `old recette` a bien été supprimé de la liste"** si la recette portant le nom old_recette figurée dans self.all_recette
+   * Si `old_recette` ne se trouve pas dans `self.all_recette` alors la méthode retourne ValuError "La recette n'existe pas dans le menu" 
 
 * **Exception :**
   * La méthode lève une exception si aucune recette portant le nom `old_recette` ne figure pas dans liste `self.all_recette` même si le menu est vide.
