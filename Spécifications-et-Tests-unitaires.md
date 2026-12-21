@@ -147,6 +147,7 @@ méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-inten
 * **PRE :**
    * `self.all_recette` est une liste de recettes  
    * `old_recette` est une string qui contient le nom de la recette à supprimer.
+   * Si il y a un doublons de nom d'une recette dans `self.all_recette` alors `ajout_recette` va directement refusé si le nom existe dèja.
 
 * **POST :** 
    * Retourne un message de confirmation **" `old recette` a bien été supprimé de la liste"** si la recette portant le nom old_recette figurée dans self.all_recette
@@ -166,11 +167,11 @@ méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-inten
 | Test | Cas testé | Résultat attendu |
 |---|---|---|
 | 1 | Suppression réussie | message de confirmation |
-| 2 | Suppression d'une recette seule | menu vide |
-| 3 | Deux recettes, on supprime la première | reste `[Riz]` |
-| 4 | Recette absente | `ValueError` |
-| 5 | Recette absente | menu inchangé |
-| 6 | Menu vide | `ValueError` |
+| 2 | Suppression de la recette « Pâtes », seule dans le menu | menu vide : `self.all_recette = []` |
+| 3 | Deux recettes, on supprime la première | `self.all_recette = [Riz]` |
+| 4 | Menu : `Pâtes`, suppression de `Riz` | `ValueError` |
+| 5 | Menu : `Pâtes`, suppression de `Riz` | menu inchangé |
+| 6 | Menu vide, suppression de `Pâtes` | `ValueError` |
 
 ---
 
