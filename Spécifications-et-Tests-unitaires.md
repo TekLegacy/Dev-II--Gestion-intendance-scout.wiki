@@ -166,9 +166,9 @@ méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-inten
 
 | Test | Cas testé | Résultat attendu |
 |---|---|---|
-| 1 | Suppression réussie | message de confirmation |
-| 2 | Suppression de la recette « Pâtes », seule dans le menu | menu vide : `self.all_recette = []` |
-| 3 | Deux recettes, on supprime la première | `self.all_recette = [Riz]` |
+| 1 | Suppression de la recette `Pâtes`, seule dans le menu | message de confirmation |
+| 2 | Suppression de la recette `Pâtes`, seule dans le menu | menu vide : `self.all_recette = []` |
+| 3 | Menu : `Pâtes`, `Riz` suppression de `Pâtes` | `self.all_recette = [Riz]` |
 | 4 | Menu : `Pâtes`, suppression de `Riz` | `ValueError` |
 | 5 | Menu : `Pâtes`, suppression de `Riz` | menu inchangé |
 | 6 | Menu vide, suppression de `Pâtes` | `ValueError` |
