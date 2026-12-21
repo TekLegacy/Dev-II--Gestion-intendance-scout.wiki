@@ -69,6 +69,14 @@ Le retour est un `bool` car cela nous retourne False en fonction de la présence
 
 
 ### Choix de conception :
+
+- **Calcul du budget à l'instanciation :** Le budget global est calculé directement dans la classe **Camp (nb_jours * nb_personnes_total * budget_jour_personne)**, avec des valeurs par défaut (`10` jours, `6.5` € jour/personne).
+
+- **Un seul budget de suivi :** L'application garde un budget de départ qui diminue au fur et à mesure des dépenses.
+
+- **méthode de calcul du budget:** L'application ne modifie pas un camp de manière chaud (elle repart de manière de zéro)
+
+- en cour de redaction :
 - **Le calcul est dans la classe `Camp` :** Qui possède la durée fixe, nombre de personne et le budget journalière.
 - **L’interface ne calcule rien :** Elle transmet les saisies de Mme Delhaye et affiche le résultat final.
 - **Le retour est un `float` :** Comme déclaré dans le diagramme de classes. Le message d’erreur n’a pas de type, car ce n’est pas une valeur directement calculée mais elle sera en `string`.
