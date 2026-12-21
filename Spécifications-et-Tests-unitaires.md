@@ -7,15 +7,12 @@
 def calcul_cout(self, recette) -> float
 ```
 
-
 ### Résumé :
 Calcule le coût total d'une recette de chaque ingrédient qui lui compose via la formule : `prix × paquets`
-
 
 ### Pointeur vers le code :
 **Fichier :** `classe/classe_menu.py`, 
 **Méthode :** [`calcul_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L180) (lignes XXX à XXX).
-
 
 ### Valeurs d'entrée/sortie :
 | Cas | Entrée : `recette.ingredient` | Sortie : `cout` |
@@ -27,7 +24,6 @@ Calcule le coût total d'une recette de chaque ingrédient qui lui compose via l
 | Deux ingrédients, 2 paquets et 1 paquets | deux ingrédients avec des prix 2.5 et 3.0 | `8.5` |
 | Un ingrédient, paquets <= 0 | Impossible : `Ingredient` lève une `ValueError` à la création de l'ingredient | Pas de cas à traiter dans cette méthode |
 | Prix négatif d'un ingrédient | Impossible : `Ingredient` lève une `ValueError` à la création de l'ingredient | Pas de cas à traiter dans cette méthode |
-
 
 ### Spécification :
 * **PRE :** 
@@ -45,7 +41,6 @@ Calcule le coût total d'une recette de chaque ingrédient qui lui compose via l
 ### Référence au cahier des charges
 * **RM-09 :** le coût calculé estdirectement déduit du budget lors du choix d'une recette.
 * Critère de validation de `F-01` : le coût s'affiche uniquement après le choix d'une recette.
-
 
 ### Pointeur vers le Test Unitaire :
 Fichier : [`test_unitaire/classeMenu/TestCaculCout.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestCaculCout.py)
@@ -69,17 +64,14 @@ Fichier : [`test_unitaire/classeMenu/TestCaculCout.py`](https://github.com/TekLe
 def contient_frais(self, recette) -> bool
 ```
 
-
-### Résumé
+### Résumé :
 La méthode indique si la recette contient au moins un ingrédient frais.
 
-
 ### Pointeur vers le code :
-Fichier : `classe/classe_menu.py`, méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L202) (lignes xxx à xxx).
-
+Fichier : `classe/classe_menu.py`,  
+méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L202) (lignes xxx à xxx).
 
 ### Valeurs d'entrée/sortie :
-
 | Entrée : `recette.ingredient` (valeurs de `est_frais`) | Sortie : `bool` |
 |---|---|
 | `[]` (aucun ingrédient) | `False` |
@@ -87,9 +79,7 @@ Fichier : `classe/classe_menu.py`, méthode [`contient_frais`](https://github.co
 | `[True, False]` (frais en premier) | `True` |
 | `[False, True]` (frais en dernier) | `True` |
 
-
 ### Spécification :
-
 * **PRE :** 
    * `recette.ingredient` est une liste d'`Ingredient` 
    * l'attribut `est_frais` de chaque ingrédient est un booléen
@@ -101,11 +91,9 @@ Fichier : `classe/classe_menu.py`, méthode [`contient_frais`](https://github.co
 * **Exception :**
   * La méthode ne lève aucune exception.
 
-
 ### Référence au cahier des charges
 * EF-04.1 : il doit identifier et lister les ingrédients frais de la recette.
 * EF-04.2 : il doit afficher si la recette contient au moins un aliment frais.
-
 
 ### Pointeur vers le Test Unitaire :
 **Fichier :** [`TestContientFrais.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestContientFrais.py)
@@ -121,41 +109,50 @@ Fichier : `classe/classe_menu.py`, méthode [`contient_frais`](https://github.co
 
 ---
 
+
 ## 3. `Menu.supprime_recette`
 
-### Signature :
-
+### Méthode :
 ```python
 def supprime_recette(self, old_recette) -> str
 ```
 
+### Résumé :
+Supprime du menu, la recette dont le nom est `old_recette` et retourne un message de confirmation de la supression de `old_recette`.
+
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Menu`, 
+Fichier : `classe/classe_menu.py`, 
 méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L243) (lignes 243 à 267).
 
 ### Valeurs d'entrée/sortie :
-
 | Cas | Entrée | Sortie attendue |
 |---|---|---|
 | Menu vide | `self.all_recette = []`, `old_recette = "R1"` | `ValueError` |
-| Recette présente, seule | `self.all_recette = [R1]`, `old_recette = "R1"` | message de confirmation,   La liste contient rien, `self.all_recette = []`|
-| Recette présente, en premier | `self.all_recette = [R1, R2]`, `old_recette = "R1"` | message de confirmation,   La liste contient `self.all_recette = []` |
+| Une seule recette | `self.all_recette = [R1]`, `old_recette = "R1"` | message de confirmation,   La liste contient rien, `self.all_recette = []`|
+| Deux recettes mais on supprime la première | `self.all_recette = [R1, R2]`, `old_recette = "R1"` | message de confirmation,   La liste contient `self.all_recette = [R2]` |
+| Deux recettes mais on supprime la dernière | `self.all_recette = [R1, R2]`, `old_recette = "R2"` | Message de confirmation, La liste contient `self.all_recette = [R1]` |
 | Recette absente | `self.all_recette = [R1, R2]`, `old_recette = "R3"` | `ValueError` |
+| Nom vide | `self.all_recette = [R1]`, `old_recette = ""` | `ValueError` |
+
 
 ### Spécification :
 
 * **PRE :**
    * `self.all_recette` est une liste de recettes  
-
+   * `old_recette` est une string qui contient le nom de la recette à supprimer.
 
 * **POST :** 
-   * retourne un message de confirmation **" `old recette` a bien été supprimé de la liste"** si la suppression a réussi 
-   * si `old_recette` ne se trouve pas dans `self.all_recette` alors la méthode retourne `ValuError` **"La recette n'existe pas dans le menu"**
+   * Retourne un message de confirmation **" `old recette` a bien été supprimé de la liste"** si la recette portant le nom old_recette figurée dans self.all_recette 
 
+* **Exception :**
+  * La méthode lève une exception si aucune recette portant le nom `old_recette` ne figure pas dans liste `self.all_recette` même si le menu est vide.
+
+### Référence au cahier des charges :
+* EF-05.3 : L’application doit pouvoir donner la possibilité d’altérer une recette en cas d’ajout/suppression d’un ingrédient. (F-09)
 
 ### Pointeur vers le Test Unitaire :
-**Fichier :** [`TestSupprimeRecette.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestSupprimeRecette.py)
+**Fichier :** [`test_unitaire/classeMenu/TestSupprimeRecette.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestSupprimeRecette.py)
 
 **Utilité :** Ce test vérifie que la suppression renvoie bien le bon message et retire uniquement la recette demandée. Ils contrôlent aussi l'erreur levée quand la recette est absente ou quand le menu est vide, et que le menu reste inchangé dans ce cas.
 
