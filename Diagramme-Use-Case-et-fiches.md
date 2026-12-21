@@ -99,28 +99,32 @@ Calculer automatiquement le nombre total de portions d’un repas en fonction du
 - Acteur principal : Madame Delhaye
 
 - Acteur secondaire : Aucun
+
+### **Préconditions :**
+
+- Le nombre de personnes par tranche d'âge doit être rempli au préalable.
+
   
 ### **Postconditions :**
 
-- **En cas de succès** : Le nombre total de portions est calculé et affiché avec les quantités précises nécessaires.
+- **En cas de succès** : Le nombre total de portions est calculé quand une recette est sélectionnée.
 
-- **En cas d’échec** : Le nombre de portions ne peut pas être calculé.
+- **En cas d’échec** : Le nombre de portions ne peut pas être calculé quand il y as une erreur dans les valeurs enregistré.
 
 ### **Scénario nominal :** 
 
 1. Madame Delhaye sélectionne le nombre de personnes pour chaque tranche d’âge.
-2. L’application calcule le total des portions en appliquant les coefficients correspondants **(D-02)**.
-3. La solution enregistre et affiche à Madame Delhaye le nombre total de portions ainsi que les quantités d’ingrédients à acheter.
+2. L’application calcule le total des portions en appliquant les coefficients correspondants **(RM-03)**.
  
 ### **Scénario alternatif :**
 
-- La solution s’aperçoit que les tranches d’âges ne sont pas renseignées et demande à l’utilisateur de rentrer le nombre de personnes par tranche d’âge.
+- Une erreur s'affiche et le camp ne peut pas être créé si Mme Delhaye ne saisit pas des valeurs correctes pour le nombre de personnes dans les différentes tranches d'âge (Étape 1).
  
 ### **Traçabilité :**
 
 - **Exigences couvertes** : EF-03.1, EF-03.2, EF-03.3
 
-- **Données impliquées** : D-02
+- **Données impliquées** : RM-03
 
 ## F-04 Alerter la présence d’aliment frais : (Louis)
 ### **Résumer :** 
