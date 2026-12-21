@@ -45,7 +45,7 @@ Calcule le coût total d'une recette de chaque ingrédient qui lui compose via l
   * Les valeurs invalides de prix et de paquets sont directement refusées à la création de l'`Ingredient`
 
 ### Référence au cahier des charges
-* **RM-09 :** le coût calculé estdirectement déduit du budget lors du choix d'une recette.
+* **RM-09 :** le coût calculé est directement déduit du budget lors du choix d'une recette.
 * Critère de validation de `F-01` : le coût s'affiche uniquement après le choix d'une recette.
 
 ### Pointeur vers le Test Unitaire :
@@ -111,7 +111,7 @@ méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intenda
 | 1 | Un / des ingrédient(s) frais est / sont dans la liste  | `True` |
 | 2 | Aucun ingrédient frais n'est dans la liste | `False` |
 | 3 | Recette avec zéro ingrédient | `False` |
-| 4 | Après la vérification des ingrédients  frais  | ingrédients inchangés / ok|
+| 4 | Un ingrédient est frais : la recette est inchangée   | Recette inchangés / `True`|
 
 ---
 
