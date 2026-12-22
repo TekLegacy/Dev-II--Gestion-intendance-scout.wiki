@@ -18,6 +18,7 @@
 | v1.1 | 09/12/2026 | Réécriture de certaine Fonctionnalités  |
 | v1.2 | 17/12/2026 | Fermeture des questions ouvertes suite a la correction de la modélisation |
 | v1.3 | 21/12/2026 | Modification des fonctionnalités par rapport aux fiches Use Case |
+| v2 | 22/12/2026 | Ajout de fonctionnalité suite a la discussion avec la cliente |
 
 
 ## Conventions d’identification : 
@@ -111,6 +112,10 @@ La solution développée permettra une gestion du budget nourriture. L’applica
 | F-05  | Création et modification de recette | Mme Delhaye | Optionnel |
 | F-06  | Modification des caractéristiques d'un aliment | Mme Delhaye | Optionnel |
 | F-07  | Ajout/suppression de nouveaux ingrédients | Mme Delhaye | Indispensable |
+| F-08  | Suppression d'une recette | Mme Delhaye | Optionnel |
+| F-09  | Ajout d'une recette au menu | Mme Delhaye | Indispensable  |
+ 
+ 
  
 ---
 
@@ -214,7 +219,7 @@ Creation ou modification de recette.
 
 * **EF-05.1 :** L’application doit pouvoir insérer une nouvelle recette dans la liste. 
 * **EF-05.2 :** Lors d’une création de recette, l’utilisateur doit pouvoir y insérer les ingrédients nécessaires pour la confection de celle-ci  
-* **EF-05.3 :** L’application doit pouvoir donner la possibilité d’altérer une recette en cas d’ajout/suppression d’un ingrédient. **(F-09)**
+* **EF-05.3 :** L’application doit pouvoir donner la possibilité d’altérer une recette en cas d’ajout/suppression d’un ingrédient. **(F-07)**
 
 **Critère de validation :**  
 
@@ -246,7 +251,7 @@ Les caractéristiques d'un aliment pourront être modifiées après avoir sélec
 ### F-07 : Ajout/suppression de nouveaux ingrédients : (Nathan)
 
   * **Acteur :** Mme Delhaye  
-  * **Priorité :** Optionnel  
+  * **Priorité :** Indispensable  
 
 **Description :** 
 Ajouter ou supprimer un ingrédient dans la recette sélectionnée.
@@ -262,6 +267,49 @@ Ajouter ou supprimer un ingrédient dans la recette sélectionnée.
 **Critère de validation :**
 
 Un aliment pourra être ajouté ou supprimé après avoir sélectionné une recette.
+
+---
+### F-08 : Suppression d'une recette : (Antonin)
+
+  * **Acteur :** Mme Delhaye  
+  * **Priorité :** Optionnel  
+
+**Description :** 
+Suppression d'une recette dans le menu du camp.
+
+**Exigences :**
+
+* **EF-08.1 :** L’application doit permettre de supprimer une recette depuis la liste. 
+* **EF-08.2 :** L'application demande confirmation avant de supprimer la recette.
+
+**Données impliquées :** **D-01**. 
+
+**Critère de validation :**  
+
+Une recette peut être supprimée par Mme Delhaye.
+
+---
+### F-09 : Ajout d'une recette au menu : (Antonin)
+
+  * **Acteur :** Mme Delhaye  
+  * **Priorité :** Indispensable  
+
+**Description :** 
+Permettre à Mme Delhaye d'ajouter une recette sélectionnée au menu du camp et d'afficher l'ensemble des recettes retenues. 
+
+**Exigences :**
+
+* **EF-09.1 :** L’application doit permettre d'ajouter la recette sélectionnée au menu. 
+* **EF-09.2 :** L'application doit permettre de visualiser ce menu. 
+
+**Données impliquées :** **RM-09**. 
+
+**Critère de validation :**  
+
+Une recette peut être ajoutée au menu par Mme Delhaye.
+
+---
+
 
 **3.2 Exigences non fonctionnelles :**
 
