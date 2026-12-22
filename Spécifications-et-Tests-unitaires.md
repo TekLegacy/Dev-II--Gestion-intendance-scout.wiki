@@ -118,13 +118,13 @@ méthode [`contient_frais`](https://github.com/TekLegacy/Dev-II--Gestion-intenda
 
 ## 3. `Menu.supprime_recette`
 
-### Méthode :
+### Signature :
 ```python
-def supprime_recette(self, old_recette) -> str
+def supprime_recette(self, old_recette) -> None
 ```
 
 ### Résumé :
-Supprime du menu, la recette dont le nom est `old_recette` et retourne un message de confirmation de la supression de `old_recette`.
+Supprime du menu, la recette dont le nom est `old_recette`.
 
 ### Pointeur vers le code :
 
@@ -135,9 +135,9 @@ méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-inten
 | Cas | Entrée | Sortie attendue |
 |---|---|---|
 | Menu vide | `self.all_recette = []`, `old_recette = "R1"` | `ValueError` |
-| Une seule recette | `self.all_recette = [R1]`, `old_recette = "R1"` | message de confirmation,   La liste contient rien, `self.all_recette = []`|
-| Deux recettes mais on supprime la première | `self.all_recette = [R1, R2]`, `old_recette = "R1"` | message de confirmation,   La liste contient `self.all_recette = [R2]` |
-| Deux recettes mais on supprime la dernière | `self.all_recette = [R1, R2]`, `old_recette = "R2"` | Message de confirmation, La liste contient `self.all_recette = [R1]` |
+| Une seule recette | `self.all_recette = [R1]`, `old_recette = "R1"` | La liste contient rien, `self.all_recette = []`|
+| Deux recettes mais on supprime la première | `self.all_recette = [R1, R2]`, `old_recette = "R1"` | La liste contient : `self.all_recette = [R2]` |
+| Deux recettes mais on supprime la dernière | `self.all_recette = [R1, R2]`, `old_recette = "R2"` | La liste contient : `self.all_recette = [R1]` |
 | Recette absente | `self.all_recette = [R1, R2]`, `old_recette = "R3"` | `ValueError` |
 | Nom vide | `self.all_recette = [R1]`, `old_recette = ""` | `ValueError` |
 
@@ -150,8 +150,8 @@ méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-inten
    * Si il y a un doublons de nom d'une recette dans `self.all_recette` alors `ajout_recette` va directement refusé si le nom existe dèja.
 
 * **POST :** 
-   * Retourne un message de confirmation **" `old recette` a bien été supprimé de la liste"** si la recette portant le nom old_recette figurée dans self.all_recette
-   * Si `old_recette` ne se trouve pas dans `self.all_recette` alors la méthode retourne ValuError "La recette n'existe pas dans le menu" 
+   * La liste `self.all_recette` ne contient plus la recette portant le nom `old_recette`.
+   * Si `old_recette` ne se trouve pas dans `self.all_recette` alors la méthode retourne ValueError  et le menu n'est pas modifié 
 
 * **Exception :**
   * La méthode lève une exception si aucune recette portant le nom `old_recette` ne figure pas dans liste `self.all_recette` même si le menu est vide.
@@ -162,11 +162,11 @@ méthode [`supprime_recette`](https://github.com/TekLegacy/Dev-II--Gestion-inten
 ### Pointeur vers le Test Unitaire :
 **Fichier :** [`test_unitaire/classeMenu/TestSupprimeRecette.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/classeMenu/TestSupprimeRecette.py)
 
-**Utilité :** Ce test vérifie que la suppression renvoie bien le bon message et retire uniquement la recette demandée. Ils contrôlent aussi l'erreur levée quand la recette est absente ou quand le menu est vide, et que le menu reste inchangé dans ce cas.
+**Utilité :** Ce test vérifie que la suppression ne renvoie rien et retire uniquement la recette demandée. Ils contrôlent aussi l'erreur levée quand la recette est absente ou quand le menu est vide, et que le menu reste inchangé dans ce cas.
 
 | Test | Cas testé | Résultat attendu |
 |---|---|---|
-| 1 | Suppression de la recette `Pâtes`, seule dans le menu | message de confirmation |
+| 1 | Suppression de la recette `Pâtes`, seule dans le menu | ne retourne rien |
 | 2 | Suppression de la recette `Pâtes`, seule dans le menu | menu vide : `self.all_recette = []` |
 | 3 | Menu : `Pâtes`, `Riz` suppression de `Pâtes` | `self.all_recette = [Riz]` |
 | 4 | Menu : `Pâtes`, suppression de `Riz` | `ValueError` |
