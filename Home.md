@@ -13,7 +13,7 @@ Cette solution a pour but de résoudre la plus grande problématique logistique 
 
 Retrouvez ci-dessous l'ensemble de la documentation :
 
-### Gestion de projet & Conversation de la cliente :
+### Gestion de projet & échanges client :
 *   **[Cahier des Charges](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Cahier-des-charges)**
 
 *   **[Planning du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Planning-du-projet)**
@@ -31,11 +31,11 @@ Retrouvez ci-dessous l'ensemble de la documentation :
 *   **[Diagrammes de Séquence](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Diagrammes-de-s%C3%A9quence)**
 
 
-###  Validation & Qualité & Test  :
+###  Spécifications & tests  :
 *   **[Spécifications / Tests unitaires](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Sp%C3%A9cifications-et-Tests-unitaires)**
 
 
-### Suivi d’équipe & Réflexion : 
+### Équipe & bilans & IA : 
 *   **[Bilan collaboration équipe](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Bilan-collaboration-%C3%A9quipe)**
 
 *   **[Analyse individuelle](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Analyse-individuelle)**
