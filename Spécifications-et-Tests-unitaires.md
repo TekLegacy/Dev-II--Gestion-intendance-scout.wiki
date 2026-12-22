@@ -8,7 +8,7 @@
 # _Jebbour Hatim_
 ## 1. `Menu.cacul_cout`
 
-### Méthode :
+### Signature :
 ```python
 def calcul_cout(self, recette) -> float
 ```
@@ -65,7 +65,7 @@ Fichier : [`test_unitaire/classeMenu/TestCaculCout.py`](https://github.com/TekLe
 
 ## 2. `Menu.contient_frais`
 
-### Méthode :
+### Signature :
 ```python
 def contient_frais(self, recette) -> bool
 ```
