@@ -16,11 +16,12 @@ Retrouvez ci-dessous l'ensemble de la documentation :
 ### Gestion de projet & échanges client :
 *   **[Cahier des Charges](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Cahier-des-charges)**
 
-*   **[Planning du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Planning-du-projet)**
-
 *   **[Compte‐rendu du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Compte%E2%80%90rendu-du-projet-avec-la-pr%C3%A9sences-de--Mme-Delhaye)**
 
 *   **[Conversation avec Mme Delhaye](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Annexes-%E2%80%90-conversation-avec-Mme-Delhaye)**
+
+*   **[Planning du projet](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Planning-du-projet)**
+
 
 
 ### Modélisation :   
@@ -35,10 +36,10 @@ Retrouvez ci-dessous l'ensemble de la documentation :
 *   **[Spécifications / Tests unitaires](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Sp%C3%A9cifications-et-Tests-unitaires)**
 
 
-### Équipe & bilans & IA : 
-*   **[Bilan collaboration équipe](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Bilan-collaboration-%C3%A9quipe)**
-
+### Équipe & bilans & IA :
 *   **[Analyse individuelle](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Analyse-individuelle)**
+ 
+*   **[Bilan collaboration équipe](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Bilan-collaboration-%C3%A9quipe)**
 
 *   **[Usage IA](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Usage-IA)**
 
