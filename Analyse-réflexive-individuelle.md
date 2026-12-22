@@ -4,4 +4,4 @@
   - Là où j’ai pu donner mon savoir-faire, ça a été au niveau de la mise en page et de la structure du wiki vu qu'en secondaire j'avais des cours par rapport a la structure d'un document  
 
 - De ce que ce projet m’apprit, c’est d’utiliser GitHub pour la première fois surtout à faire la différence entre les commits, les push et les branches mais surtout évite les conflits entre branche
-  - Ensuite, j’ai appris à utiliser les issues qui vont vers une vue, ce qui est extrêmement pratique pour voir l’avancement du projet et des différentes fonctionnalités facilement. 
+  - Ensuite, j’ai appris à utiliser les issues qui vont vers une vue, ce qui est extrêmement pratique pour voir l’avancement du projet ou des différentes fonctionnalités en un coup d'œil. 
