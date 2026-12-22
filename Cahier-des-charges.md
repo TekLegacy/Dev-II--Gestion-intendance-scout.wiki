@@ -134,8 +134,8 @@ Parcourir la liste des recettes disponibles et en choisir une.
 * **EF-01.2:** L’utilisateur doit pouvoir consulter la liste des ingrédients que contient cette recette. 
 * **EF-01.3:** L’application doit permettre de pouvoir sélectionner la recette voulue 
 
-**Données impliquées :**D-02**.
-
+**Données impliquées :** **D-02**.
+ 
 **Critère de validation :**  
 
 Les recettes s'affichent sous forme d'une liste et l'on peut choisir l'une d'entre elles. Suite a ce choix, le coût et les différents aliments frais seront affichées (RM-09, RM-04).
