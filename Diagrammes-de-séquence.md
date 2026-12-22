@@ -54,7 +54,7 @@ Le retour est un `bool` car cela nous retourne False en fonction de la présence
 
 **Ce diagramme suit le scénario nominal de la [fiche use case F-02](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Diagramme-Use-Case-et-fiches#f-02--calculer-le-budget-en-fonction-du-nombre-de-personnes-hatim):**
  
-  - Mme Delhaye saisit le nombre de personne présente, met à jour ou confirme le montant journalier et la durée du camp et pui s le système affiche le budget global. 
+  - Mme Delhaye saisit le nombre de personnes présentes, met à jour ou confirme le montant journalier et la durée du camp et puis le système affiche le budget global. 
 
   - En cas d'échec (valeurs manquantes ou négatives), le calcul est interrompu et un message d'erreur est affiché afin de demander une nouvelle saisie.
 
