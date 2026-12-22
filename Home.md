@@ -37,7 +37,7 @@ Retrouvez ci-dessous l'ensemble de la documentation :
 
 
 ### Équipe & bilans & IA :
-*   **[Analyse individuelle](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Analyse-individuelle)**
+*   **[Analyse individuelle](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Analyse-r%C3%A9flexive-individuelle)**
  
 *   **[Bilan collaboration équipe](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/wiki/Bilan-collaboration-%C3%A9quipe)**
 
