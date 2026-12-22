@@ -1,9 +1,5 @@
 # Wiki : Gestion-Intendance-Scout
 
-Bienvenue sur le wiki officiel du projet **Gestion-Intendance-Scout**
-
----
-
 ## Le Projet en Bref
 
 Cette solution a pour but de résoudre la plus grande problématique logistique et financière de Mme Delhaye :
