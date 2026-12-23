@@ -1,3 +1,10 @@
+# Informations sur le document : 
+
+* **Titre :** Bilan collaboration équipe
+* **Auteurs :** **Fonteyn** Antonin, **Jebbour** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
+* **Usage de l'IA :** Aucune
+* **Usage d'un correcteur grammaticale et d'orthographe :** Grammarly.com
+
 ## Jebbour Hatim
 
 - Au niveau de notre méthodologie et de la gestion du travail, nous avons commencé par créer un groupe pour le projet où l’on s’envoyait les deadlines et la répartition des tâches de la semaine 
