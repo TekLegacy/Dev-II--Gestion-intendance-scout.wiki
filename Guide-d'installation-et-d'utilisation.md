@@ -10,8 +10,8 @@
 Ce projet a été conçu pour remplacer le cahier à spirale et le fichier Excel de Mme Delhaye, afin de tout centraliser comme la supervision du budget nourriture et l'organisation des courses pour limiter le gaspillage.
 
 ## Prérequis de l'installation 
-* **Git** déjà installé 
-* **Python** déjà installé 
+* **Git** déjà préinstallé avant l'installation du program
+* **Python3** déjà préinstallé avant l'installation du program
 
 ## Installation du program
 
