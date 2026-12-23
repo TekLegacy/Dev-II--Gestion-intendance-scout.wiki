@@ -1,9 +1,17 @@
+# Informations sur le document : 
+
+* **Titre :** Analyse réflexive individuelle
+* **Auteurs :** **Fonteyn** Antonin, **Jebbour** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
+* **Usage de l'IA :** Aucune
+* **Usage d'un correcteur grammaticale et d'orthographe :** Grammarly.com
+
+
 ## Jebbour Hatim 
 
-- Dans l’ensemble, nous avons tous été assez polyvalents entre la gestion du code, du wiki et les différents diagrammes a créé dans mon groupe sans qu’une personne ait à faire une tache bien spécifique dans un domaine
-  - Là où j’ai pu donner mon savoir-faire, ça a été au niveau de la mise en page et de la structure du wiki vu qu'en secondaire j'avais des cours par rapport a la structure d'un document  
+- Dans l’ensemble, nous avons tous été assez polyvalents entre la gestion du code, du wiki et les différents diagrammes a créer dans mon groupe, sans qu’une personne ait à faire une tâche bien spécifique dans un domaine.
+  - Là où j’ai pu donner mon savoir-faire, ça a été au niveau de la mise en page et de la structure du wiki, vu qu'en secondaire j'avais des cours par rapport à la structure d'un document.   
 
-- De ce que ce projet m'a apprit, c’est d’utiliser GitHub pour la première fois surtout à faire la différence entre les commits, les push et les branches mais surtout évite les conflits entre branche
+- Ce que ce projet m’a appris, c’est d’utiliser GitHub pour la première fois, surtout de faire la différence entre les commits, les pushes et les branches, mais surtout d’éviter les conflits entre branches.
   - Ensuite, j’ai appris à utiliser les issues qui vont vers une vue, ce qui est extrêmement pratique pour voir l’avancement du projet ou des différentes fonctionnalités en un coup d'œil. 
 
 ## Fonteyn Antonin : 
