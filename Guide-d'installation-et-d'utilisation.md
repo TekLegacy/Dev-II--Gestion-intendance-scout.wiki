@@ -49,9 +49,5 @@ La réalisation de ce produit est créée afin de remplacer le cahier à spiral 
    ```
 
 
-## Exécution des tests unitaires
-
-Ce projet s'appuie principalement sur **unittest** pour les tests unitaires, tandis qu'une partie des tests est codée avec **pytest**.
-
 
  
