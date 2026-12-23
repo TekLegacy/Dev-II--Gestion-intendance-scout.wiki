@@ -1,3 +1,11 @@
+## Informations sur le document : 
+
+* **Titre :** Usage IA
+* **Auteurs :** **Fonteyn** Antonin, **Jebbour** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
+* **Usage de l'IA :** Aucune
+* **Usage d'un correcteur grammaticale et d'orthographe :** Grammarly.com
+
+
 ## Jebbour Hatim
 
 - J’ai utilisé l’IA **(Claude)** comme si c’était un prof auprès de moi, pour qu’elle puisse me débloquer dans certaines situations. 
