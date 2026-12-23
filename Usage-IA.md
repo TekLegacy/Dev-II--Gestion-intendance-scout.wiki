@@ -8,7 +8,7 @@
 
 - Mes principales sources d’erreurs : 
   - **Indexation :** 65 %
-  - **`True` et `False` avec une majuscule au début :** 20 %
+  - **`True` et `False` avec un oubli de mettre la majuscule au début :** 20 %
   - **Mauvaise base de la construction du code :**  15 % 
 
 - Et pour terminer, j’ai demandé à l’IA s’il n’y avait pas moyen de réduire le nombre de lignes de codes de mon fichier **« test unitaire »** en le **découpant en plusieurs sous-fichiers par méthode** que plutôt que de garder un gros fichier avec plusieurs dizaines de ligne de code. Par exemple le `conftest.py`
