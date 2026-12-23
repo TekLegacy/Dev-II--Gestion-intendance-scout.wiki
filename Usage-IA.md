@@ -11,5 +11,5 @@
   - **`True` et `False` avec un oubli de mettre la majuscule au début :** 20 %
   - **Mauvaise base de la construction du code :**  15 % 
 
-- Et pour terminer, j’ai demandé à l’IA s’il n’y avait pas moyen de réduire le nombre de lignes de codes de mon fichier **« test unitaire »** en le **découpant en plusieurs sous-fichiers par méthode** que plutôt que de garder un gros fichier avec plusieurs dizaines de ligne de code. 
+- Et pour terminer, j’ai demandé à l’IA s’il n’y avait pas moyen de réduire le nombre de lignes de codes de mon fichier [**test unitaire**](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/tree/main/test_unitaire/classeMenu) en le **découpant en plusieurs sous-fichiers par méthode** que plutôt que de garder un gros fichier avec plusieurs dizaines de ligne de code. 
   - Par exemple, j'ai crée un fichier `conftest.py` en ajoutant `@pytest.fixture` qui me permet d'avoir une même base pour tous sans devoir les importer ni les réécrire dans chaque fichier.
