@@ -25,7 +25,7 @@ Pour suivre l'avancement du projet, veuillez consulter aux pages dédiées :
 
 ### F-02 : Calcul du budget en fonction du nombre de personnes 
 
-- [ ] **EF-02.1 :** L’application doit utiliser un montant de référence du budget par jour et par personne.
+- [x] **EF-02.1 :** L’application doit utiliser un montant de référence du budget par jour et par personne.
 - [x] **EF-02.2 :** L’application doit tenir compte du nombre de personnes présentes au camp.
 
 ***
@@ -34,7 +34,7 @@ Pour suivre l'avancement du projet, veuillez consulter aux pages dédiées :
 
 - [x] **EF-03.1 :** L’application doit identifier le nombre de personnes mais aussi les tranches d’âge des différents enfants.
 - [x] **EF-03.2 :** L’application doit identifier le bon nombre de portions en fonction de l’âge des personnes.
-- [ ] **EF-03.3 :** L’application doit additionner l’ensemble de ces différentes tailles de portions afin d’afficher à Mme Delhaye le nombre total de portions. Pour ensuite calculer les quantités d’ingrédient à acheter.
+- [x] **EF-03.3 :** L’application doit additionner l’ensemble de ces différentes tailles de portions afin d’afficher à Mme Delhaye le nombre total de portions. Pour ensuite calculer les quantités d’ingrédient à acheter.
 
 ***
 
@@ -47,9 +47,9 @@ Pour suivre l'avancement du projet, veuillez consulter aux pages dédiées :
 
 ### F-05 : Création et modification de recette : 
 
-- [ ] **EF-05.1 :** L’application doit pouvoir insérer une nouvelle recette dans la liste. 
+- [x] **EF-05.1 :** L’application doit pouvoir insérer une nouvelle recette dans la liste. 
 - [x] **EF-05.2 :** Lors d’une création de recette, l’utilisateur doit pouvoir y insérer les ingrédients nécessaires pour la confection de celle-ci  
-- [ ] **EF-05.3 :** L’application doit pouvoir donner la possibilité d’altérer une recette en cas d’ajout/suppression d’un ingrédient.
+- [x] **EF-05.3 :** L’application doit pouvoir donner la possibilité d’altérer une recette en cas d’ajout/suppression d’un ingrédient.
 
 ***
 
