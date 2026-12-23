@@ -1,4 +1,4 @@
-# Informations sur le document : 
+## Informations sur le document : 
 
 * **Titre :** Guide d'installation et d'utilisation
 * **Auteurs :** **Fonteyn** Antonin, **Jebbour** Hatim, **Meeus** Nathan, **Vanlippelvelde** Louis 
