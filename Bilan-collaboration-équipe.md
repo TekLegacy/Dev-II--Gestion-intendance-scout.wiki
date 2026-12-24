@@ -5,15 +5,17 @@
 * **Usage de l'IA :** Aucune
 * **Usage d'un correcteur grammaticale et d'orthographe :** Grammarly.com
 
-## Jebbour Hatim
+---
 
-- Au niveau de notre méthodologie et de la gestion du travail, nous avons commencé par créer un groupe pour le projet où l’on s’envoyait les deadlines et la répartition des tâches de la semaine 
-  - Ensuite, nous avons fait des visios en distancielles pour parler des blocages et de l’orientation du projet,
+- Pour notre méthodologie et gestion du projet, nous avons décidé de faire un groupe Discord afin d'avoir un endroit pour communiquer tous ensemble. Ce groupe a servi à poser nos questions, définir les deadlines pour l'avancement du projet. 
+Nous avons essayé de faire au minimum un appel par semaine afin de se repartir des tâches et rectifier certains points si besoin, cela nous a permis d'être réguliers et d'avoir une bonne communication. Nous discutions également de certains points lorsque nous étions à l'échec durant les pauses. 
 
-- Niveau planning, nous n’avons jamais eu de rush ou de précipitation, car nous étions toujours bien organisés
-  - Par la suite, nous avons commencé à utiliser les issues et les vues directement sur GitHub pour suivre l’avancement et la répartition de chacun d’entre nous
+Nous avons tout de même travaillé , quelques fois à l'école durant le dernier cours de Développement Informatique II. 
 
-- Ce qui a bien fonctionné, c’est que nous arrivions à garder un rythme régulier malgré nos disponibilités différentes
+- Au niveau du planning, nous avons toujours été dans les temps, car nous savions a chaque fois qui devait faire quoi et nos appels permettaient de bien faire avancer le projet. 
+Afin d'être également dans les temps et de suivre l'avancement du projet, nous avons utiliser les `issues` GitHub afin de bien visualiser ce qui était en cour de développement et ce qui était encore a faire. 
 
-- Ce qui a moins bien marché, c’est que j’avais un style de travail complètement différent du reste du groupe, car je préfère travailler en présentiel a l’Ephec plutôt que de faire une vision vu je n’arrive pas à travailler 
-  - Alors nous avons décidé de réduire le nombre de vision et de plus se focalise vers une réunion hebdomadaire avec plus d’échange par message 
+- Nous nous sommes un peu adapter en cours de route par rapport au style de travail d'Hatim, car Hatim préfère travailler en présentiel a l'EPHEC plutôt que de travailler dans un appel ou quelqu'un partage son écran pour que tout le monde voit de quoi on parle. Nous nous sommes donc limités à un appel pour deviser les tâches et ensuite chacun travaillait de son côté. 
+ 
+- Pour un futur projet, nous pourrions peut-être prendre le temps de faire une séance de travail tout ensemble en présentiel, car cela nous aurait aidés sur certains points. 
+En effet, certains membres du groupe travaillaient parfois de leur côté sur des aspects que nous n'avions pas encore abordés collectivement. Cela a entraîné des modifications importantes, car le résultat ne convenait pas toujours à toute l'équipe : il a donc parfois fallu refaire le travail, ce qui a fait perdre du temps à la personne concernée faute de concertation dans le groupe.
