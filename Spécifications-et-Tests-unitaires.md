@@ -485,7 +485,7 @@ Fichier : `classe/classe_camp.py`, classe `Camp`, méthode [`calcule_portion`](h
 | -------------------------- | -------------------------- |
 | `[]` | `ValueError` (la liste ne contient pas trois éléments) |
 | `[2, 3]` | `ValueError` (la liste ne contient pas trois éléments) |
-| `[2, 2, 1]` | `2 * 0.8 + 2 * 1 + 1 * 1.1` = `4.7` |
+| `[2, 2, 1]` | `2 * 0.8 + 2 * 1.1 + 1 * 1` = `4.8` |
 
 Remarque : une tranche négative (par exemple `[-1, 2, 3]`) n'arrive plus jusqu'à `calcule_portion` : elle est refusée dès la création du `Camp` (voir `Camp.__init__`).
 
@@ -495,7 +495,7 @@ Remarque : une tranche négative (par exemple `[-1, 2, 3]`) n'arrive plus jusqu'
   * `nb_pers_tranche` est une liste d'entiers positifs ou nuls représentant le nombre de personnes dans chaque tranche d'âge (valeurs déjà contrôlées par le constructeur).
 
 - **POST :**
-  * Retourne un `float` : `nb_pers_tranche[0] * 0.8 + nb_pers_tranche[1] * 1 + nb_pers_tranche[2] * 1.1`.
+  * Retourne un `float` : `nb_pers_tranche[0] * 0.8 + nb_pers_tranche[1] * 1.1 + nb_pers_tranche[2] * 1`.
   * Lève une `ValueError` si la liste ne contient pas exactement trois valeurs.
   * L'état de l'objet n'est pas modifié.
 
