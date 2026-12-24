@@ -90,7 +90,8 @@ Le retour est un `bool` car cela nous retourne False en fonction de la présence
 
 ## F-03 : Calculer le nombre de portions : (Nathan)
 
-<img width="768" height="681" alt="Diagramme_sequence_F-03" src="https://github.com/user-attachments/assets/b2546d1e-bd09-4be9-a3c0-32d4e6fb28dc" />
+<img width="893" height="754" alt="Capture d&#39;écran 2026-12-24 161248" src="https://github.com/user-attachments/assets/df7e0651-e0be-4211-bc75-9aa61aeab216" />
+
 
 ### Scénario nominal :
 
@@ -110,9 +111,10 @@ Mme Delhaye indique le nombre de personne qu'il y as par tranche d'age. Suite a 
 ### Choix de conception :
 - **Le calcul est dans la classe `Camp` :** Qui possède les nombre de personne totale presente durant le camp.
 - **L’interface ne calcule rien :** Elle transmet les saisies de Mme Delhaye et affiche le résultat final.
-- **Le retour est un `float` :** Comme déclaré dans le diagramme de classes. Le message d’erreur n’a pas de type, car ce n’est pas une valeur directement calculée mais elle sera en `string`.
+- **Le retour est un `float` :** Comme déclaré dans le diagramme de classes. Le message d’erreur seras affichée au niveau de l'interface et une valueError seras levée.
 - **Le bloc `alt` couvre les scénarios alternatifs :** La solution va déclencher la même réaction : le calcule s’arrête et affichera un message d'erreur pour prévenir qu'il n'arrive pas à calculer.
-- **La précondition :** Aucune.
+
+- **La précondition :** Au moins une recette existe.
 
 
 
