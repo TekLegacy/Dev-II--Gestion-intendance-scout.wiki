@@ -24,8 +24,10 @@
 
 ## Nathan Meeùs 
 
-L'IA m'as été utile pour 3 chose :
+L'IA m'a été utile pour plusieurs choses :
 
-- Corriger les fautes d'ortographe.
-- Pour de la documentation (comment fonctionne un bibliotheque ou certaine fonction). 
-- Afin de comprendre certain erreur mais cela n'est arrivée que 2 ou 3 fois.
+- Corriger les fautes d'orthographe.
+- Consulter de la documentation (comprendre le fonctionnement d'une bibliothèque ou de certaines fonctions).
+- Comprendre certaines erreurs, mais cela n'est arrivé que deux ou trois fois.
+- Je l'ai également utilisée pour générer des données dans le JSON ; les 10 premières recettes ont tout de même été réalisées par le groupe.
+- L'autocomplétion a également été utilisée, mais uniquement quand elle proposait ce que je voulais faire ou pour les phrases.
