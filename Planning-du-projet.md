@@ -67,3 +67,20 @@ Pour suivre l'avancement du projet, veuillez consulter aux pages dédiées :
 - [x] **EF-07.2 :** Les ingrédients doivent être disponibles pour les recettes une fois créés.
 - [x] **EF-07.3 :** Un ingrédient doit avoir ses informations au complet et aussi préciser s’il est frais ou non.
 
+***
+
+### F-08 : Suppression d'une recette :
+
+
+- [x] **EF-08.1 :** L’application doit permettre de supprimer une recette depuis la liste.
+- [x] **EF-08.2 :** L'application demande confirmation avant de supprimer la recette. créés.
+
+***
+
+### F-09 : Ajout d'une recette au menu :
+
+
+- [x] **EF-09.1 :** L’application doit permettre d'ajouter la recette sélectionnée au menu. 
+- [x] **EF-09.2 :** L'application doit permettre de visualiser ce menu.
+
+
