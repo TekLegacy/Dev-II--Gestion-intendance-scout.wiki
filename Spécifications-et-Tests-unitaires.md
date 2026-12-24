@@ -420,44 +420,52 @@ def __init__(self, nb_jours : int = 12, nb_personnes_total : int = 0, budget_jou
 
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Camp`, méthode [`__init__`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L4).
+Fichier : `classe/classe_camp.py`, classe `Camp`, méthode [`__init__`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/585e7bee5d1825874c9b946cc666499084b7c0e8/classe/classe_camp.py#L3).
 
 ### Valeurs d'entrée/sortie :
 
-| Entrées | Sortie / Effet |
-| ------- | -------------- |
-| `nb_jours=3`, `nb_personnes_total=10`, `budget_jour_personne=5`, `nb_pers_tranche=[2, 3, 5]` | Crée un objet `Camp` avec un budget de 3 × 10 × 5 = `150` |
-| `nb_jours=-3`, `nb_personnes_total=10`, `budget_jour_personne=5` | `ValueError` |
-| `nb_jours=3`, `nb_personnes_total=-10`, `budget_jour_personne=5` | `ValueError` |
-| `nb_jours=3`, `nb_personnes_total=10`, `budget_jour_personne=-5` | `ValueError` |
-| Valeurs par défaut (`nb_jours=12`, `nb_personnes_total=0`, `budget_jour_personne=6.5`) | Crée un objet `Camp` avec un budget de `0` |
+| `nb_jours` | `nb_personnes_total` | `budget_jour_personne` | `nb_pers_tranche` | Sortie / Effet |
+| ---------- | -------------------- | ---------------------- | ----------------- | -------------- |
+| `3` | `10` | `5` | `[2, 3, 5]` | Objet `Camp` créé : les 5 attributs valent les valeurs données et `budget = 3 × 10 × 5 = 150` |
+| `3` | `10` | `-5` | `[0, 0, 0]` | `ValueError("budget_jour_personne")`, aucun objet créé |
+| `-3` | `10` | `5` | `[0, 0, 0]` | `ValueError("nb_jours")`, aucun objet créé |
+| `3` | `-10` | `5` | `[0, 0, 0]` | `ValueError("nb_personnes_total")`, aucun objet créé |
+| `3` | `0` | `5` | `[0, 0, 0]` | `ValueError("nb_personnes_total")`, aucun objet créé (cas limite : 0 est refusé) |
+| `12` (défaut) | `5` | `6.5` (défaut) | `[-1, 2, 3]` | `ValueError("nb_pers_tranche")`, aucun objet créé |
+| `12` (défaut) | `5` | `6.5` (défaut) | `[1.5, 2, 3]` | `ValueError("nb_pers_tranche")`, aucun objet créé (valeur non entière) |
+
+Remarque : la valeur par défaut de `nb_personnes_total` est `0`, qui est refusée. `Camp()` sans argument lève donc `ValueError("nb_personnes_total")` (c'est le cas de la ligne `nb_personnes_total = 0`).
 
 ### Spécification :
 
 - **PRE :**
-  * `nb_jours` est un entier positif représentant le nombre de jours du camp
-  * `nb_personnes_total` est un entier positif représentant le nombre total de personnes au camp
-  * `budget_jour_personne` est un float positif représentant le budget par jour et par personne
-  * `nb_pers_tranche` est une liste de trois entiers représentant le nombre de personnes dans chaque tranche d'âge
+  * `nb_jours` est un entier strictement positif représentant le nombre de jours du camp
+  * `nb_personnes_total` est un entier strictement positif représentant le nombre total de personnes au camp
+  * `budget_jour_personne` est un nombre strictement positif représentant le budget par jour et par personne
+  * `nb_pers_tranche` est une liste d'entiers positifs ou nuls représentant le nombre de personnes dans chaque tranche d'âge (trois tranches attendues, la longueur est vérifiée par `calcule_portion`)
 
 - **POST :**
   * Un objet `Camp` est créé avec les attributs `nb_jours`, `nb_personnes_total`, `budget_jour_personne`, `nb_pers_tranche` et `budget`.
   * Le budget initial vaut `nb_jours × nb_personnes_total × budget_jour_personne`.
-  * Si `nb_jours`, `nb_personnes_total` ou `budget_jour_personne` est négatif, une `ValueError` est levée et aucun objet n'est créé.
+  * Si `nb_pers_tranche` contient une valeur négative ou non entière, une `ValueError("nb_pers_tranche")` est levée.
+  * Si `nb_personnes_total`, `budget_jour_personne` ou `nb_jours` est inférieur ou égal à 0, une `ValueError` est levée, de message respectivement `"nb_personnes_total"`, `"budget_jour_personne"` ou `"nb_jours"`. Aucun objet n'est créé.
 
 ### Pointeur vers le Test Unitaire :
 
-Fichier : [`test_unitaire_Nathan.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/test_unitaire_Nathan.py), méthodes `test_affichage_variables` et `test_creation_budget` de la classe `TestUnitaireCamp`.
+Fichier : [`test_unitaire_Nathan.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/test_unitaire_Nathan.py), méthodes `test_affichage_variables`, `test_creation_budget`, `test_creation_invalide` et `test_tranche_invalide` de la classe `TestUnitaireCamp`.
 
-**Utilité :** Ces tests vérifient que les attributs du camp sont bien stockés à la création, que le budget initial est correctement calculé et que les valeurs négatives (jours, personnes, budget par personne) sont refusées.
+**Utilité :** Ces tests vérifient que les attributs du camp sont bien stockés à la création, que le budget initial est correctement calculé et que les valeurs invalides sont refusées avec le bon message d'erreur (l'interface utilise ce message pour afficher le texte d'erreur adapté).
 
 | Test | Cas testé | Résultat attendu |
 | ---- | --------- | ---------------- |
-| 1 | Création valide (3 jours, 10 personnes, 5 €, tranches `[2, 3, 5]`) | Les 5 attributs ont les valeurs données, `budget == 150` |
-| 2 | Budget calculé (3 jours, 10 personnes, 5 €) | `budget == 150` |
-| 3 | `budget_jour_personne` négatif (-5) | `ValueError` |
-| 4 | `nb_jours` négatif (-3) | `ValueError` |
-| 5 | `nb_personnes_total` négatif (-10) | `ValueError` |
+| `test_affichage_variables` | Création valide (3 jours, 10 personnes, 5 €, tranches `[2, 3, 5]`) | `nb_jours == 3`, `nb_personnes_total == 10`, `budget == 150`, `nb_pers_tranche == [2, 3, 5]`, `budget_jour_personne == 5` |
+| `test_creation_budget` | Budget calculé (3 jours, 10 personnes, 5 €) | `budget == 150` |
+| `test_creation_invalide` | `budget_jour_personne` négatif (-5) | `ValueError`, message `"budget_jour_personne"` |
+| `test_creation_invalide` | `nb_jours` négatif (-3) | `ValueError`, message `"nb_jours"` |
+| `test_creation_invalide` | `nb_personnes_total` négatif (-10) | `ValueError`, message `"nb_personnes_total"` |
+| `test_creation_invalide` | `nb_personnes_total` égal à 0 | `ValueError`, message `"nb_personnes_total"` |
+| `test_tranche_invalide` | `nb_pers_tranche = [-1, 2, 3]` | `ValueError`, message `"nb_pers_tranche"` |
+| `test_tranche_invalide` | `nb_pers_tranche = [1.5, 2, 3]` | `ValueError`, message `"nb_pers_tranche"` |
 
 ---
 
@@ -469,37 +477,39 @@ def calcule_portion(self) -> float
 
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Camp`, méthode [`calcule_portion`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L24).
+Fichier : `classe/classe_camp.py`, classe `Camp`, méthode [`calcule_portion`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/585e7bee5d1825874c9b946cc666499084b7c0e8/classe/classe_camp.py#L36).
 
 ### Valeurs d'entrée/sortie :
 
 | Entrée : `nb_pers_tranche` | Sortie : `portion` (float) |
 | -------------------------- | -------------------------- |
-| `[]` | `ValueError` |
-| `[-1, 2, 3]` | `ValueError` |
+| `[]` | `ValueError` (la liste ne contient pas trois éléments) |
+| `[2, 3]` | `ValueError` (la liste ne contient pas trois éléments) |
 | `[2, 2, 1]` | `2 * 0.8 + 2 * 1 + 1 * 1.1` = `4.7` |
+
+Remarque : une tranche négative (par exemple `[-1, 2, 3]`) n'arrive plus jusqu'à `calcule_portion` : elle est refusée dès la création du `Camp` (voir `Camp.__init__`).
 
 ### Spécification :
 
 - **PRE :**
-  * `nb_pers_tranche` est une liste de trois entiers positifs ou nuls représentant le nombre de personnes dans chaque tranche d'âge.
+  * `nb_pers_tranche` est une liste d'entiers positifs ou nuls représentant le nombre de personnes dans chaque tranche d'âge (valeurs déjà contrôlées par le constructeur).
 
 - **POST :**
   * Retourne un `float` : `nb_pers_tranche[0] * 0.8 + nb_pers_tranche[1] * 1 + nb_pers_tranche[2] * 1.1`.
-  * Lève une `ValueError` si la liste ne contient pas trois valeurs ou si une valeur est négative.
+  * Lève une `ValueError` si la liste ne contient pas exactement trois valeurs.
   * L'état de l'objet n'est pas modifié.
 
 ### Pointeur vers le Test Unitaire :
 
 Fichier : [`test_unitaire_Nathan.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/test_unitaire_Nathan.py), méthodes `test_portion_invalide` et `test_portion_valide` de la classe `TestUnitaireCamp`.
 
-**Utilité :** Ces tests vérifient le calcul de la portion avec des tranches d'âge valides et le refus des listes invalides (vide ou contenant une valeur négative).
+**Utilité :** Ces tests vérifient le calcul de la portion avec des tranches d'âge valides et le refus des listes qui n'ont pas trois éléments.
 
 | Test | Cas testé | Résultat attendu |
 | ---- | --------- | ---------------- |
-| 1 | Liste de tranches vide `[]` | `ValueError` |
-| 2 | Tranche négative `[-1, 2, 3]` | `ValueError` |
-| 3 | Tranches valides `[2, 2, 1]` | `2 * 0.8 + 2 * 1 + 1 * 1.1` |
+| `test_portion_invalide` | Liste de tranches vide `[]` | `ValueError` |
+| `test_portion_invalide` | Liste de deux tranches `[2, 3]` | `ValueError` |
+| `test_portion_valide` | Tranches valides `[2, 2, 1]` | `4.7` (comparé avec `assertAlmostEqual`, car il s'agit de flottants) |
 
 ---
 
@@ -511,36 +521,37 @@ def deduire_cout(self, cout: float) -> float
 
 ### Pointeur vers le code :
 
-Fichier : `classe.py`, classe `Camp`, méthode [`deduire_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/eba0e48ff33540f9e34b71300b9f5156fa11be8e/classe.py#L45).
+Fichier : `classe/classe_camp.py`, classe `Camp`, méthode [`deduire_cout`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/585e7bee5d1825874c9b946cc666499084b7c0e8/classe/classe_camp.py#L76).
 
 ### Valeurs d'entrée/sortie :
 
-| Cas | Entrées (`self.budget`, `cout`) | Sortie / Effet attendu |
-| --- | ------------------------------- | ---------------------- |
-| Coût négatif | `self.budget = 150`, `cout = -200` | `ValueError` |
-| Budget suffisant | `self.budget = 150`, `cout = 10` | Budget mis à jour et retourné : `140` |
-| Budget égal au coût | `self.budget = 140`, `cout = 140` | Budget mis à jour et retourné : `0` |
-| Budget insuffisant | `self.budget = 0`, `cout = 200.0` | Affiche *"Budget insuffisant pour déduire ce coût."*, le budget reste inchangé |
+| Cas | `self.budget` (avant) | `cout` | Valeur retournée / Exception | `self.budget` (après) |
+| --- | --------------------- | ------ | ---------------------------- | --------------------- |
+| Coût négatif | `150` | `-5` | `ValueError("negatif")` | `150` |
+| Budget suffisant | `150` | `10` | `140` | `140` |
+| Budget égal au coût | `140` | `140` | `0` | `0` |
+| Budget insuffisant | `150` | `200` | `ValueError("positif")` | `150` |
 
 ### Spécification :
 
 - **PRE :**
   * `cout` est un nombre (`float`) positif ou nul représentant le coût d'une recette.
-  * Le budget disponible doit idéalement être supérieur ou égal au coût.
+  * Le budget disponible doit être supérieur ou égal au coût pour que la déduction soit possible.
 
 - **POST :**
-  * Si `cout` est négatif, une `ValueError` est levée et le budget n'est pas modifié.
+  * Si `cout` est négatif, une `ValueError("negatif")` est levée et le budget n'est pas modifié.
   * Si `self.budget >= cout`, le budget est mis à jour en soustrayant le coût et la nouvelle valeur du budget est retournée.
-  * Si `cout > self.budget`, un message d'avertissement est affiché et le budget n'est pas modifié (il ne devient jamais négatif).
+  * Si `cout > self.budget`, une `ValueError("positif")` est levée et le budget n'est pas modifié (il ne devient jamais négatif).
 
 ### Pointeur vers le Test Unitaire :
 
-Fichier : [`test_unitaire_Nathan.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/test_unitaire_Nathan.py), méthode `test_deduire_cout` de la classe `TestUnitaireCamp`.
+Fichier : [`test_unitaire_Nathan.py`](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/blob/main/test_unitaire/test_unitaire_Nathan.py), méthodes `test_deduire_cout` et `test_deduire_cout_negatif` de la classe `TestUnitaireCamp`.
 
-**Utilité :** Ce test vérifie la déduction d'un coût du budget dans le cas normal et dans le cas limite (budget entièrement consommé), ainsi que le refus d'un coût négatif.
+**Utilité :** Ces tests vérifient la déduction d'un coût du budget dans le cas normal et dans le cas limite (budget entièrement consommé), ainsi que le refus d'un coût négatif ou supérieur au budget, sans modification du budget en cas d'erreur.
 
 | Test | Cas testé | Résultat attendu |
 | ---- | --------- | ---------------- |
-| 1 | Coût négatif (-200) | `ValueError` |
-| 2 | Déduction de 10 sur un budget de 150 | `140` |
-| 3 | Déduction de 140 sur un budget de 140 (budget égal au coût) | `0` |
+| `test_deduire_cout_negatif` | Coût négatif (-5) | `ValueError`, message `"negatif"` |
+| `test_deduire_cout` | Coût (200) supérieur au budget (150) | `ValueError`, message `"positif"`, puis `budget == 150` |
+| `test_deduire_cout` | Déduction de 10 sur un budget de 150 | `140` |
+| `test_deduire_cout` | Déduction de 140 sur un budget de 140 (budget égal au coût) | `0` |
