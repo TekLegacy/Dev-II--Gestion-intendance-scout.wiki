@@ -23,3 +23,14 @@
 - J'ai appris à utiliser GitHub, notamment pour les "commits" et la résolution des conflits, des compétences qui me seront utiles pour la suite de mon parcours.  
 
 - J'ai essayé de m'investir au maximum tout au long du projet. Travailler sur un projet concret m'a particulièrement motivé à m'impliquer activement et à aller chercher par moi-même comment fonctionnent les outils et le langage utilisés. 
+
+
+## Nathan Meeùs : 
+
+- Comme Hatim l'a mentionné plus haut, nous avons tous été polyvalents dans le groupe. Chacun a codé ou écrit dans le wiki à peu près la même quantité.
+
+- Je me suis surtout chargée d'avancer dans le code tout en réalisant ma partie du wiki. J'ai également aidé à séparer certains fichiers en deux.
+
+- J'ai appris à utiliser Git et GitHub. J'ai également amélioré mes compétences en Python, que ce soit en découvrant certaines bibliothèques ou en réalisant des projets assez conséquents.
+
+- J'ai essayé de m'investir tout au long du projet, que ce soit en réalisant mes parties dans les temps ou en prenant de l'avance sur le code quand j'avais du temps libre.
