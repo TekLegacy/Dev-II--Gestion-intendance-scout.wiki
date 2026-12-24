@@ -509,7 +509,7 @@ Fichier : [`test_unitaire_Nathan.py`](https://github.com/TekLegacy/Dev-II--Gesti
 | ---- | --------- | ---------------- |
 | `test_portion_invalide` | Liste de tranches vide `[]` | `ValueError` |
 | `test_portion_invalide` | Liste de deux tranches `[2, 3]` | `ValueError` |
-| `test_portion_valide` | Tranches valides `[2, 2, 1]` | `4.7` (comparé avec `assertAlmostEqual`, car il s'agit de flottants) |
+| `test_portion_valide` | Tranches valides `[2, 2, 1]` | `4.8` (comparé avec `assertAlmostEqual`, car il s'agit de flottants) |
 
 ---
 
