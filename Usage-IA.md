@@ -21,3 +21,11 @@
 
 - Et pour terminer, j’ai demandé à l’IA s’il n’y avait pas moyen de réduire le nombre de lignes de codes de mon fichier [**test unitaire**](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/tree/main/test_unitaire/classeMenu) en le **découpant en plusieurs sous-fichiers par méthode** que plutôt que de garder un gros fichier avec plusieurs dizaines de ligne de code. 
   - Par exemple, j'ai crée un fichier **`conftest.py`** en ajoutant **`@pytest.fixture`** qui me permet d'avoir une même base pour tous sans devoir les importer ni les réécrire dans chaque fichier.
+
+## Nathan Meeùs 
+
+L'IA m'as été utile pour 3 chose :
+
+- Corriger les fautes d'ortographe.
+- Pour de la documentation (comment fonctionne un bibliotheque ou certaine fonction). 
+- Afin de comprendre certain erreur mais cela n'est arrivée que 2 ou 3 fois.
