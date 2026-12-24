@@ -21,7 +21,9 @@ En cas de problème, seule la possibilité de voir la recette existante sera pos
 
 ### Déroulement :
 
-Mme Delhaye choisit la recette qu’elle aimerait cuisiner ; une fois choisie, le coût de la recette va être calculé (`calcul_cout(recette)`). Et sera également déduit du budget total affiché dans l’interface (`deduire_cout()`). 
+Le menu affiche la liste des recettes une fois que le camp a été créé. La liste des recettes est donc déjà affichée dans l'interface (Etape 1). 
+Mme Delhaye choisit ensuite la recette qu’elle aimerait cuisiner ; une fois choisie, le coût de la recette va être calculé (`calcul_cout(recette)`). Et sera également déduit du budget total affiché dans l’interface (`deduire_cout()`). 
+Une fois la recette sélectionnée, celle-ci est ajoutée dans un menu afin de pouvoir les visualiser.
 Au niveau du menu, il va aussi y avoir la vérification de la présence d’un aliment frais ou non dans cette recette (`contient_frais(recette)`). Explication dans le diagramme de séquence de la F-04. 
 L’interface va également afficher les quantités exactes à acheter provenant de la F-07 qui calcule les quantités. 
 
