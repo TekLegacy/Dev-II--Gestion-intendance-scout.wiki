@@ -22,7 +22,7 @@
 - Et pour terminer, j’ai demandé à l’IA s’il n’y avait pas moyen de réduire le nombre de lignes de codes de mon fichier [**test unitaire**](https://github.com/TekLegacy/Dev-II--Gestion-intendance-scout/tree/main/test_unitaire/classeMenu) en le **découpant en plusieurs sous-fichiers par méthode** que plutôt que de garder un gros fichier avec plusieurs dizaines de ligne de code. 
   - Par exemple, j'ai crée un fichier **`conftest.py`** en ajoutant **`@pytest.fixture`** qui me permet d'avoir une même base pour tous sans devoir les importer ni les réécrire dans chaque fichier.
 
-## Nathan Meeùs 
+## Meeùs Nathan  
 
 L'IA m'a été utile pour plusieurs choses :
 
@@ -31,3 +31,21 @@ L'IA m'a été utile pour plusieurs choses :
 - Comprendre certaines erreurs, mais cela n'est arrivé que deux ou trois fois.
 - Je l'ai également utilisée pour générer des données dans le JSON ; les 10 premières recettes ont tout de même été réalisées par le groupe.
 - L'autocomplétion a également été utilisée, mais uniquement quand elle proposait ce que je voulais faire ou pour les phrases.
+
+## Fonteyn Antonin 
+
+- J'ai principalement utilisé l'IA (Gemini) afin de comprendre certaines partie du code ou je ne comprenait pas la logique qu'il y avait dernière. La plus part du temps j'essayait de demander a la personne du groupe de m'expliquer mais lorsque l'occasion ne s'y présentait pas et que je comprenait pas tout a fait, je demandais a l'IA de m'expliquer. 
+
+ * Exemple : 
+
+- J'ai aussi utilisé l'IA dans le code afin de gérer la manipulation des imports dans les fichiers. En effet, suite à l'avancement du projet, nous avons fait différents dossiers afin de rendre notre code propre. Cependant nous avions des erreurs de chemin. J'ai simplement montrer l'erreur obtenu et signaler le structure de notre projecteur au niveau du code et l'IA m'a donner la ligne de code a rajouté afin de remonté dans un dossier et pouvoir importer ce que je voulait. 
+
+* Exemple : 
+
+- La plus part du temps lorsque j'avais une erreur, j'ai reussi ales résoudre par moi-même car c'était des petites erreur compréhensible, il m'est parfois arriver de corriger des erreurs avec l'IA. Je prends par exemple, le moment où j'avait un problème avec le `.venv` sur mon pc et ne voulait pas lancer notre programme python.
+
+- J'ai utilisé l'IA, afin de renommer correctement les boutons de notre programme afin que ceux-ci soient clairs et intuitifs. Je me suis aussi inspiré d'un croquis réalisé par l'IA afin de mettre en page notre `GUI`. 
+
+* Exemple :  
+
+   
