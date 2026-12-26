@@ -34,18 +34,45 @@ L'IA m'a été utile pour plusieurs choses :
 
 ## Fonteyn Antonin 
 
-- J'ai principalement utilisé l'IA (Gemini) afin de comprendre certaines partie du code ou je ne comprenait pas la logique qu'il y avait dernière. La plus part du temps j'essayait de demander a la personne du groupe de m'expliquer mais lorsque l'occasion ne s'y présentait pas et que je comprenait pas tout a fait, je demandais a l'IA de m'expliquer. 
+- J'ai principalement utilisé l'IA (Gemini) afin de comprendre certaines parties du code où je ne comprenais pas la logique qu'il y avait. La plupart du temps, j'essayais de demander à la personne du groupe de m'expliquer, mais lorsque l'occasion ne se présentait pas et que je ne comprenais pas tout à fait, je demandais à l'IA de m'expliquer. 
 
- * Exemple : 
-
-- J'ai aussi utilisé l'IA dans le code afin de gérer la manipulation des imports dans les fichiers. En effet, suite à l'avancement du projet, nous avons fait différents dossiers afin de rendre notre code propre. Cependant nous avions des erreurs de chemin. J'ai simplement montrer l'erreur obtenu et signaler le structure de notre projecteur au niveau du code et l'IA m'a donner la ligne de code a rajouté afin de remonté dans un dossier et pouvoir importer ce que je voulait. 
+- J'ai aussi utilisé l'IA dans le code afin de gérer la manipulation des imports dans les fichiers. En effet, suite à l'avancement du projet, nous avons fait différents dossiers afin de rendre notre code propre. Cependant, nous avions des erreurs de chemin. J'ai simplement montré l'erreur obtenue et signalé la structure de notre projet au niveau du code, et l'IA m'a donné la ligne de code à rajouter afin de remonter dans un dossier et pouvoir importer ce que je voulais. 
 
 * Exemple : 
+ `Prompt : Voici l'erreur de chemin rencontrée dans mon projet suite à la création de dossier. Tu a la structure de notre projecteur sur la gauche. Comment régler celui-ci.`  
 
-- La plus part du temps lorsque j'avais une erreur, j'ai reussi ales résoudre par moi-même car c'était des petites erreur compréhensible, il m'est parfois arriver de corriger des erreurs avec l'IA. Je prends par exemple, le moment où j'avait un problème avec le `.venv` sur mon pc et ne voulait pas lancer notre programme python.
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/d27bba2b-61be-4204-8b98-206b67c4ae13" />
 
-- J'ai utilisé l'IA, afin de renommer correctement les boutons de notre programme afin que ceux-ci soient clairs et intuitifs. Je me suis aussi inspiré d'un croquis réalisé par l'IA afin de mettre en page notre `GUI`. 
+`Réponse utilisée afin de résoudre le problème; Tu peux ajouter le dossier parent au sys.path au tout début de ton fichier test_unitaire_Antonin.py (avant d'importer classe) :`  
+
+`# Ajoute le dossier racine (parent de test_unitaire) au chemin de recherche Python
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))`
+
+- La plupart du temps, lorsque j'avais une erreur, j'ai réussi à la résoudre par moi-même car c'étaient de petites erreurs compréhensibles; il m'est parfois arrivé de corriger des erreurs avec l'IA. Je prends par exemple le moment où j'avais un problème avec le `.venv` sur mon pc et ne voulais pas lancer notre programme Python.
+
+- J'ai utilisé l'IA afin de renommer correctement les boutons de notre programme afin que ceux-ci soient clairs et intuitifs. Je me suis également inspiré d'un croquis réalisé par l'IA afin de mettre en page notre `GUI`. 
 
 * Exemple :  
+`Prompt : Sais-tu sans modifier les fonctionnalités m’aider à faire une GUI clair en modifiant le nom de bouton ou emplacement. (Avec le code de notre GUI donné afin que l'IA sache de quoi je parle.)`
 
-   
+`Partie retenue :`
+Nom actuel | Nouveau nom
+-- | --
+Valider | Créer le camp
+Auto remplisage | Remplir automatiquement
+Informations recette | Voir la recette
+Ajouter au menu | Ajouter cette recette
+Gérer les recettes | Modifier les recettes
+Afficher les recettes choisies | Voir mon menu
+Recommencer | Nouveau camp
+Quitter | Quitter l'application
+
+`Prompt 2 : Avec le code donné, serais-tu me faire un croquis de notre Gui simple et épuré.` 
+
+`Image utilisée comme modèle : photo ci-dessous.` 
+
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/1ef19af5-a824-4968-b035-56e1382392dc" /> 
+
+Je me suis inspiré de cette image afin d'ajouter un peu de couleur et de style à notre interface.
+
+## Vanlippelvelde Louis 
